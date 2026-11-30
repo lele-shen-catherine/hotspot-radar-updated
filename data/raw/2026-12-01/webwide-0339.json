@@ -1,0 +1,3091 @@
+{
+  "code": "200",
+  "data": {
+    "dayHotSum": 589280,
+    "dayHotLevel": "高",
+    "rankDay": [
+      {
+        "time": "2026-11-24",
+        "sumH": 1626465,
+        "info": [
+          {
+            "eventId": "908a814a625bb3c810180825",
+            "img": "11.png",
+            "pointPro": 100,
+            "firstType": "企业",
+            "name": "黄仁勋重返英伟达",
+            "startTime": 1795363200000,
+            "oldPoint": 0,
+            "pro": 25.88,
+            "hE": 420999,
+            "tags": [
+              "黄仁勋",
+              "英伟达",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "676677a9cc12533d10180644",
+            "img": "1794275654403.png",
+            "pointPro": 99.99,
+            "firstType": "娱乐",
+            "name": "综艺《后会友期》",
+            "startTime": 1792598400000,
+            "oldPoint": 0,
+            "pro": 17.82,
+            "hE": 289790,
+            "tags": [
+              "芒果TV",
+              "综艺节目"
+            ]
+          },
+          {
+            "eventId": "28633489c94733b510180835",
+            "img": "4.jpg",
+            "pointPro": 99.98,
+            "firstType": "社会",
+            "name": "神舟24号发射圆满成功",
+            "startTime": 1795449600000,
+            "oldPoint": 0,
+            "pro": 15.86,
+            "hE": 258032,
+            "tags": [
+              "神舟二十四号"
+            ]
+          },
+          {
+            "eventId": "a978642a82022c7610180862",
+            "img": "5.png",
+            "pointPro": 99.97,
+            "firstType": "娱乐",
+            "name": "电视剧《两京十五日》",
+            "startTime": 1795104000000,
+            "oldPoint": 0,
+            "pro": 8.64,
+            "hE": 140449,
+            "tags": [
+              "电视剧",
+              "《两京十五日》"
+            ]
+          },
+          {
+            "eventId": "ca27e66d33bcda7b10180758",
+            "img": "1794887894738.png",
+            "pointPro": 99.96,
+            "firstType": "政务",
+            "name": "2026 APEC深圳峰会",
+            "startTime": 1794758400000,
+            "oldPoint": 0,
+            "pro": 5.62,
+            "hE": 91347,
+            "tags": [
+              "APEC会议"
+            ]
+          },
+          {
+            "eventId": "4b917edeede4730410180793",
+            "img": "1.jpg",
+            "pointPro": 99.95,
+            "firstType": "企业",
+            "name": "爱奇艺退市警告",
+            "startTime": 1795017600000,
+            "oldPoint": 0,
+            "pro": 5.61,
+            "hE": 91240,
+            "tags": [
+              "爱奇艺",
+              "退市警告"
+            ]
+          },
+          {
+            "eventId": "79687d7003ec77a910180837",
+            "img": "6.jpg",
+            "pointPro": 99.93,
+            "firstType": "政务",
+            "name": "上海市委书记陈吉宁被查",
+            "startTime": 1795449600000,
+            "oldPoint": 0,
+            "pro": 3.06,
+            "hE": 49733,
+            "tags": [
+              "陈吉宁",
+              "被查"
+            ]
+          },
+          {
+            "eventId": "089597e97d71c62210180832",
+            "img": "1.jpg",
+            "pointPro": 99.92,
+            "firstType": "企业",
+            "name": "豆包小豆公测",
+            "startTime": 1795449600000,
+            "oldPoint": 0,
+            "pro": 2.09,
+            "hE": 33919,
+            "tags": [
+              "豆包",
+              "公测"
+            ]
+          },
+          {
+            "eventId": "80418e3785b5ae3c10180841",
+            "img": "33.png",
+            "pointPro": 99.91,
+            "firstType": "企业",
+            "name": "红果短剧上线“时间锁”",
+            "startTime": 1795449600000,
+            "oldPoint": 0,
+            "pro": 1.39,
+            "hE": 22544,
+            "tags": [
+              "红果"
+            ]
+          },
+          {
+            "eventId": "db73d16b3864d31110180834",
+            "img": "3.jpg",
+            "pointPro": 99.9,
+            "firstType": "违法犯罪",
+            "name": "吴胜华受贿1.13亿被判无期",
+            "startTime": 1795449600000,
+            "oldPoint": 0,
+            "pro": 1.29,
+            "hE": 20955,
+            "tags": [
+              "吴胜华",
+              "判刑"
+            ]
+          },
+          {
+            "eventId": "otherEventId",
+            "name": "其他",
+            "hE": 207457
+          }
+        ]
+      },
+      {
+        "time": "2026-11-25",
+        "sumH": 1186702,
+        "info": [
+          {
+            "eventId": "28633489c94733b510180835",
+            "img": "4.jpg",
+            "pointPro": 100,
+            "firstType": "社会",
+            "name": "神舟24号发射圆满成功",
+            "startTime": 1795449600000,
+            "oldPoint": 2,
+            "pro": 36.73,
+            "hE": 435853,
+            "tags": [
+              "神舟二十四号"
+            ]
+          },
+          {
+            "eventId": "676677a9cc12533d10180644",
+            "img": "1794275654403.png",
+            "pointPro": 99.99,
+            "firstType": "娱乐",
+            "name": "综艺《后会友期》",
+            "startTime": 1792598400000,
+            "oldPoint": 1,
+            "pro": 10.27,
+            "hE": 121823,
+            "tags": [
+              "芒果TV",
+              "综艺节目"
+            ]
+          },
+          {
+            "eventId": "908a814a625bb3c810180825",
+            "img": "11.png",
+            "pointPro": 99.98,
+            "firstType": "企业",
+            "name": "黄仁勋重返英伟达",
+            "startTime": 1795363200000,
+            "oldPoint": 0,
+            "pro": 9.78,
+            "hE": 116119,
+            "tags": [
+              "黄仁勋",
+              "英伟达",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "a978642a82022c7610180862",
+            "img": "5.png",
+            "pointPro": 99.97,
+            "firstType": "娱乐",
+            "name": "电视剧《两京十五日》",
+            "startTime": 1795104000000,
+            "oldPoint": 3,
+            "pro": 7.25,
+            "hE": 86043,
+            "tags": [
+              "电视剧",
+              "《两京十五日》"
+            ]
+          },
+          {
+            "eventId": "ca27e66d33bcda7b10180758",
+            "img": "1794887894738.png",
+            "pointPro": 99.96,
+            "firstType": "政务",
+            "name": "2026 APEC深圳峰会",
+            "startTime": 1794758400000,
+            "oldPoint": 4,
+            "pro": 5.6,
+            "hE": 66495,
+            "tags": [
+              "APEC会议"
+            ]
+          },
+          {
+            "eventId": "4e6e903cea95913a10180846",
+            "img": "1.jpg",
+            "pointPro": 99.94,
+            "firstType": "企业",
+            "name": "可口可乐不再标生产日期",
+            "startTime": 1795449600000,
+            "oldPoint": 27,
+            "pro": 5.23,
+            "hE": 62051,
+            "tags": [
+              "可口可乐",
+              "生产日期"
+            ]
+          },
+          {
+            "eventId": "bb68481978b8e7e210180849",
+            "img": "3.jpg",
+            "pointPro": 99.93,
+            "firstType": "违法犯罪",
+            "name": "央视揭秘走私孕妇血样大案",
+            "startTime": 1795536000000,
+            "oldPoint": 98,
+            "pro": 2.21,
+            "hE": 26219,
+            "tags": [
+              "走私案",
+              "央视曝光"
+            ]
+          },
+          {
+            "eventId": "934450e3e964165010180785",
+            "img": "44.png",
+            "pointPro": 99.92,
+            "firstType": "企业",
+            "name": "史上最大IPO：Anthropic每股定价83美元",
+            "startTime": 1794931200000,
+            "oldPoint": 11,
+            "pro": 2.11,
+            "hE": 25004,
+            "tags": [
+              "Anthropic",
+              "IPO",
+              "上市"
+            ]
+          },
+          {
+            "eventId": "c9e10b3d393beea110180851",
+            "img": "5.jpg",
+            "pointPro": 99.91,
+            "firstType": "企业",
+            "name": "斗鱼及创始人陈少杰被执行1.9亿余元",
+            "startTime": 1795536000000,
+            "oldPoint": 99,
+            "pro": 2.02,
+            "hE": 23976,
+            "tags": [
+              "陈少杰",
+              "斗鱼直播",
+              "执行",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "65c10d44619c74b210180847",
+            "img": "2.jpg",
+            "pointPro": 99.9,
+            "firstType": "企业",
+            "name": "旺旺中期净利下滑近四成，旺仔牛奶受渠道分流",
+            "startTime": 1795363200000,
+            "oldPoint": 19,
+            "pro": 1.52,
+            "hE": 18024,
+            "tags": [
+              "旺旺",
+              "利润",
+              "下滑",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "otherEventId",
+            "name": "其他",
+            "hE": 205095
+          }
+        ]
+      },
+      {
+        "time": "2026-11-26",
+        "sumH": 1106832,
+        "info": [
+          {
+            "eventId": "676677a9cc12533d10180644",
+            "img": "1794275654403.png",
+            "pointPro": 100,
+            "firstType": "娱乐",
+            "name": "综艺《后会友期》",
+            "startTime": 1792598400000,
+            "oldPoint": 1,
+            "pro": 36.99,
+            "hE": 409393,
+            "tags": [
+              "芒果TV",
+              "综艺节目"
+            ]
+          },
+          {
+            "eventId": "2a1d0b1cd649bcb710180855",
+            "img": "44.png",
+            "pointPro": 99.99,
+            "firstType": "社会",
+            "name": "蔡磊已进入渐冻症终末期",
+            "startTime": 1795536000000,
+            "oldPoint": 44,
+            "pro": 12.68,
+            "hE": 140377,
+            "tags": [
+              "蔡磊",
+              "渐冻症"
+            ]
+          },
+          {
+            "eventId": "ca27e66d33bcda7b10180758",
+            "img": "1794887894738.png",
+            "pointPro": 99.98,
+            "firstType": "政务",
+            "name": "2026 APEC深圳峰会",
+            "startTime": 1794758400000,
+            "oldPoint": 4,
+            "pro": 7.34,
+            "hE": 81226,
+            "tags": [
+              "APEC会议"
+            ]
+          },
+          {
+            "eventId": "28633489c94733b510180835",
+            "img": "4.jpg",
+            "pointPro": 99.97,
+            "firstType": "社会",
+            "name": "神舟24号发射圆满成功",
+            "startTime": 1795449600000,
+            "oldPoint": 0,
+            "pro": 6.53,
+            "hE": 72295,
+            "tags": [
+              "神舟二十四号"
+            ]
+          },
+          {
+            "eventId": "a978642a82022c7610180862",
+            "img": "5.png",
+            "pointPro": 99.95,
+            "firstType": "娱乐",
+            "name": "电视剧《两京十五日》",
+            "startTime": 1795104000000,
+            "oldPoint": 3,
+            "pro": 5.26,
+            "hE": 58203,
+            "tags": [
+              "电视剧",
+              "《两京十五日》"
+            ]
+          },
+          {
+            "eventId": "22c419973668bbcb10180852",
+            "img": "11.png",
+            "pointPro": 99.94,
+            "firstType": "娱乐",
+            "name": "网友抵制王玉雯代言皮革",
+            "startTime": 1795536000000,
+            "oldPoint": 10,
+            "pro": 3.55,
+            "hE": 39308,
+            "tags": [
+              "王玉雯",
+              "皮革"
+            ]
+          },
+          {
+            "eventId": "908a814a625bb3c810180825",
+            "img": "11.png",
+            "pointPro": 99.93,
+            "firstType": "企业",
+            "name": "黄仁勋重返英伟达",
+            "startTime": 1795363200000,
+            "oldPoint": 2,
+            "pro": 3.42,
+            "hE": 37854,
+            "tags": [
+              "黄仁勋",
+              "英伟达",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "982b7c553167da2810180871",
+            "img": "1.jpg",
+            "pointPro": 99.92,
+            "firstType": "体育",
+            "name": "中国男篮周琦肘击对手遭驱逐",
+            "startTime": 1795622400000,
+            "oldPoint": 50,
+            "pro": 3.16,
+            "hE": 34941,
+            "tags": [
+              "周琦",
+              "中国男篮",
+              "犯规"
+            ]
+          },
+          {
+            "eventId": "4e6e903cea95913a10180846",
+            "img": "1.jpg",
+            "pointPro": 99.91,
+            "firstType": "企业",
+            "name": "可口可乐不再标生产日期",
+            "startTime": 1795449600000,
+            "oldPoint": 5,
+            "pro": 2.17,
+            "hE": 23987,
+            "tags": [
+              "可口可乐",
+              "生产日期"
+            ]
+          },
+          {
+            "eventId": "6a364aaae540b3a210180869",
+            "img": "5.png",
+            "pointPro": 99.9,
+            "firstType": "企业",
+            "name": "三只松鼠致歉",
+            "startTime": 1795536000000,
+            "oldPoint": 63,
+            "pro": 1.81,
+            "hE": 20017,
+            "tags": [
+              "三只松鼠",
+              "致歉",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "otherEventId",
+            "name": "其他",
+            "hE": 189231
+          }
+        ]
+      },
+      {
+        "time": "2026-11-27",
+        "sumH": 826733,
+        "info": [
+          {
+            "eventId": "676677a9cc12533d10180644",
+            "img": "1794275654403.png",
+            "pointPro": 100,
+            "firstType": "娱乐",
+            "name": "综艺《后会友期》",
+            "startTime": 1792598400000,
+            "oldPoint": 0,
+            "pro": 36.59,
+            "hE": 302498,
+            "tags": [
+              "芒果TV",
+              "综艺节目"
+            ]
+          },
+          {
+            "eventId": "6a364aaae540b3a210180869",
+            "img": "5.png",
+            "pointPro": 99.99,
+            "firstType": "企业",
+            "name": "三只松鼠致歉",
+            "startTime": 1795536000000,
+            "oldPoint": 9,
+            "pro": 11.35,
+            "hE": 93866,
+            "tags": [
+              "三只松鼠",
+              "致歉",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "a978642a82022c7610180862",
+            "img": "5.png",
+            "pointPro": 99.98,
+            "firstType": "娱乐",
+            "name": "电视剧《两京十五日》",
+            "startTime": 1795104000000,
+            "oldPoint": 4,
+            "pro": 6.99,
+            "hE": 57758,
+            "tags": [
+              "电视剧",
+              "《两京十五日》"
+            ]
+          },
+          {
+            "eventId": "817399319debc1e810180882",
+            "img": "4.jpg",
+            "pointPro": 99.97,
+            "firstType": "企业",
+            "name": "海康威视取消大小周遭员工抵制",
+            "startTime": 1795622400000,
+            "oldPoint": 48,
+            "pro": 5,
+            "hE": 41366,
+            "tags": [
+              "海康威视",
+              "回应",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "982b7c553167da2810180871",
+            "img": "1.jpg",
+            "pointPro": 99.96,
+            "firstType": "体育",
+            "name": "中国男篮周琦肘击对手遭驱逐",
+            "startTime": 1795622400000,
+            "oldPoint": 7,
+            "pro": 4.86,
+            "hE": 40193,
+            "tags": [
+              "周琦",
+              "中国男篮",
+              "犯规"
+            ]
+          },
+          {
+            "eventId": "ca27e66d33bcda7b10180758",
+            "img": "1794887894738.png",
+            "pointPro": 99.95,
+            "firstType": "政务",
+            "name": "2026 APEC深圳峰会",
+            "startTime": 1794758400000,
+            "oldPoint": 2,
+            "pro": 4.85,
+            "hE": 40070,
+            "tags": [
+              "APEC会议"
+            ]
+          },
+          {
+            "eventId": "133b341030ea182d10180883",
+            "img": "5.png",
+            "pointPro": 99.93,
+            "firstType": "社会",
+            "name": "医保局工作人员直播间辱骂咨询者",
+            "startTime": 1795708800000,
+            "oldPoint": 93,
+            "pro": 4.27,
+            "hE": 35272,
+            "tags": [
+              "医保局",
+              "工作人员",
+              "辱骂"
+            ]
+          },
+          {
+            "eventId": "dd917de773ac956210180880",
+            "img": "2.jpg",
+            "pointPro": 99.92,
+            "firstType": "违法犯罪",
+            "name": "蓝天立受贿5.87亿被判死缓",
+            "startTime": 1795708800000,
+            "oldPoint": 95,
+            "pro": 3.78,
+            "hE": 31256,
+            "tags": [
+              "蓝天立",
+              "判刑"
+            ]
+          },
+          {
+            "eventId": "28633489c94733b510180835",
+            "img": "4.jpg",
+            "pointPro": 99.91,
+            "firstType": "社会",
+            "name": "神舟24号发射圆满成功",
+            "startTime": 1795449600000,
+            "oldPoint": 3,
+            "pro": 2.83,
+            "hE": 23373,
+            "tags": [
+              "神舟二十四号"
+            ]
+          },
+          {
+            "eventId": "c0d46c56c7c2827210180879",
+            "img": "1.jpg",
+            "pointPro": 99.9,
+            "firstType": "企业",
+            "name": "大疆前员工爆料竞业争议",
+            "startTime": 1795708800000,
+            "oldPoint": 97,
+            "pro": 2.49,
+            "hE": 20583,
+            "tags": [
+              "大疆",
+              "危机",
+              "争议"
+            ]
+          },
+          {
+            "eventId": "otherEventId",
+            "name": "其他",
+            "hE": 140498
+          }
+        ]
+      },
+      {
+        "time": "2026-11-28",
+        "sumH": 464179,
+        "info": [
+          {
+            "eventId": "676677a9cc12533d10180644",
+            "img": "1794275654403.png",
+            "pointPro": 100,
+            "firstType": "娱乐",
+            "name": "综艺《后会友期》",
+            "startTime": 1792598400000,
+            "oldPoint": 0,
+            "pro": 34.52,
+            "hE": 160254,
+            "tags": [
+              "芒果TV",
+              "综艺节目"
+            ]
+          },
+          {
+            "eventId": "a978642a82022c7610180862",
+            "img": "5.png",
+            "pointPro": 99.99,
+            "firstType": "娱乐",
+            "name": "电视剧《两京十五日》",
+            "startTime": 1795104000000,
+            "oldPoint": 2,
+            "pro": 14.81,
+            "hE": 68734,
+            "tags": [
+              "电视剧",
+              "《两京十五日》"
+            ]
+          },
+          {
+            "eventId": "28633489c94733b510180835",
+            "img": "4.jpg",
+            "pointPro": 99.98,
+            "firstType": "社会",
+            "name": "神舟24号发射圆满成功",
+            "startTime": 1795449600000,
+            "oldPoint": 8,
+            "pro": 11.42,
+            "hE": 53004,
+            "tags": [
+              "神舟二十四号"
+            ]
+          },
+          {
+            "eventId": "ca27e66d33bcda7b10180758",
+            "img": "1794887894738.png",
+            "pointPro": 99.96,
+            "firstType": "政务",
+            "name": "2026 APEC深圳峰会",
+            "startTime": 1794758400000,
+            "oldPoint": 5,
+            "pro": 8.54,
+            "hE": 39618,
+            "tags": [
+              "APEC会议"
+            ]
+          },
+          {
+            "eventId": "b3a90dc00725a8c210180884",
+            "img": "11.png",
+            "pointPro": 99.95,
+            "firstType": "国际",
+            "name": "日本长崎核爆资料馆启动把南京大屠杀改称“南京事件”",
+            "startTime": 1795708800000,
+            "oldPoint": 45,
+            "pro": 4.78,
+            "hE": 22179,
+            "tags": [
+              "南京大屠杀",
+              "日本"
+            ]
+          },
+          {
+            "eventId": "e511e4a04db8c75410180892",
+            "img": "77.png",
+            "pointPro": 99.94,
+            "firstType": "企业",
+            "name": "董明珠现场发火魏建军解围",
+            "startTime": 1795622400000,
+            "oldPoint": 49,
+            "pro": 4.16,
+            "hE": 19311,
+            "tags": [
+              "董明珠"
+            ]
+          },
+          {
+            "eventId": "7318c92dad8a182e10180886",
+            "img": "33.png",
+            "pointPro": 99.93,
+            "firstType": "企业",
+            "name": "新规落地小米电视开机仍有广告",
+            "startTime": 1795795200000,
+            "oldPoint": 66,
+            "pro": 2.73,
+            "hE": 12682,
+            "tags": [
+              "小米",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "6a364aaae540b3a210180869",
+            "img": "5.png",
+            "pointPro": 99.91,
+            "firstType": "企业",
+            "name": "三只松鼠致歉",
+            "startTime": 1795536000000,
+            "oldPoint": 1,
+            "pro": 2.2,
+            "hE": 10209,
+            "tags": [
+              "三只松鼠",
+              "致歉",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "9845334b3c31c92210180885",
+            "img": "22.png",
+            "pointPro": 99.9,
+            "firstType": "企业",
+            "name": "OpenAI反诉苹果窃密",
+            "startTime": 1795708800000,
+            "oldPoint": 50,
+            "pro": 1.95,
+            "hE": 9073,
+            "tags": [
+              "苹果",
+              " OpenAI",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "908a814a625bb3c810180825",
+            "img": "11.png",
+            "pointPro": 99.89,
+            "firstType": "企业",
+            "name": "黄仁勋重返英伟达",
+            "startTime": 1795363200000,
+            "oldPoint": 14,
+            "pro": 1.5,
+            "hE": 6955,
+            "tags": [
+              "黄仁勋",
+              "英伟达",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "otherEventId",
+            "name": "其他",
+            "hE": 62160
+          }
+        ]
+      },
+      {
+        "time": "2026-11-29",
+        "sumH": 308261,
+        "info": [
+          {
+            "eventId": "676677a9cc12533d10180644",
+            "img": "1794275654403.png",
+            "pointPro": 100,
+            "firstType": "娱乐",
+            "name": "综艺《后会友期》",
+            "startTime": 1792598400000,
+            "oldPoint": 0,
+            "pro": 37.17,
+            "hE": 114576,
+            "tags": [
+              "芒果TV",
+              "综艺节目"
+            ]
+          },
+          {
+            "eventId": "a978642a82022c7610180862",
+            "img": "5.png",
+            "pointPro": 99.99,
+            "firstType": "娱乐",
+            "name": "电视剧《两京十五日》",
+            "startTime": 1795104000000,
+            "oldPoint": 1,
+            "pro": 21.71,
+            "hE": 66936,
+            "tags": [
+              "电视剧",
+              "《两京十五日》"
+            ]
+          },
+          {
+            "eventId": "28633489c94733b510180835",
+            "img": "4.jpg",
+            "pointPro": 99.97,
+            "firstType": "社会",
+            "name": "神舟24号发射圆满成功",
+            "startTime": 1795449600000,
+            "oldPoint": 2,
+            "pro": 5.11,
+            "hE": 15742,
+            "tags": [
+              "神舟二十四号"
+            ]
+          },
+          {
+            "eventId": "ca27e66d33bcda7b10180758",
+            "img": "1794887894738.png",
+            "pointPro": 99.96,
+            "firstType": "政务",
+            "name": "2026 APEC深圳峰会",
+            "startTime": 1794758400000,
+            "oldPoint": 3,
+            "pro": 4.36,
+            "hE": 13441,
+            "tags": [
+              "APEC会议"
+            ]
+          },
+          {
+            "eventId": "b3a90dc00725a8c210180884",
+            "img": "11.png",
+            "pointPro": 99.95,
+            "firstType": "国际",
+            "name": "日本长崎核爆资料馆启动把南京大屠杀改称“南京事件”",
+            "startTime": 1795708800000,
+            "oldPoint": 4,
+            "pro": 3.33,
+            "hE": 10273,
+            "tags": [
+              "南京大屠杀",
+              "日本"
+            ]
+          },
+          {
+            "eventId": "aa51a62d5e9cbac510180856",
+            "img": "66.jpg",
+            "pointPro": 99.93,
+            "firstType": "娱乐",
+            "name": "电视剧《今天是太阳雨》",
+            "startTime": 1793894400000,
+            "oldPoint": 16,
+            "pro": 3.19,
+            "hE": 9830,
+            "tags": [
+              "电视剧",
+              "《今天是太阳雨》"
+            ]
+          },
+          {
+            "eventId": "473be5099d5da08a10180891",
+            "img": "66.png",
+            "pointPro": 99.92,
+            "firstType": "社会",
+            "name": "女生捡十四万戒指归还后酬谢纠纷",
+            "startTime": 1795708800000,
+            "oldPoint": 50,
+            "pro": 3.06,
+            "hE": 9435,
+            "tags": [
+              "迪士尼",
+              "民事纠纷"
+            ]
+          },
+          {
+            "eventId": "4b917edeede4730410180793",
+            "img": "1.jpg",
+            "pointPro": 99.91,
+            "firstType": "企业",
+            "name": "爱奇艺退市警告",
+            "startTime": 1795017600000,
+            "oldPoint": 12,
+            "pro": 2.49,
+            "hE": 7672,
+            "tags": [
+              "爱奇艺",
+              "退市警告"
+            ]
+          },
+          {
+            "eventId": "908a814a625bb3c810180825",
+            "img": "11.png",
+            "pointPro": 99.89,
+            "firstType": "企业",
+            "name": "黄仁勋重返英伟达",
+            "startTime": 1795363200000,
+            "oldPoint": 9,
+            "pro": 2.45,
+            "hE": 7541,
+            "tags": [
+              "黄仁勋",
+              "英伟达",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "7318c92dad8a182e10180886",
+            "img": "33.png",
+            "pointPro": 99.88,
+            "firstType": "企业",
+            "name": "新规落地小米电视开机仍有广告",
+            "startTime": 1795795200000,
+            "oldPoint": 6,
+            "pro": 2.27,
+            "hE": 6993,
+            "tags": [
+              "小米",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "otherEventId",
+            "name": "其他",
+            "hE": 45822
+          }
+        ]
+      },
+      {
+        "time": "2026-11-30",
+        "sumH": 582616,
+        "info": [
+          {
+            "eventId": "676677a9cc12533d10180644",
+            "img": "1794275654403.png",
+            "pointPro": 100,
+            "firstType": "娱乐",
+            "name": "综艺《后会友期》",
+            "startTime": 1792598400000,
+            "oldPoint": 0,
+            "pro": 27.69,
+            "hE": 161305,
+            "tags": [
+              "芒果TV",
+              "综艺节目"
+            ]
+          },
+          {
+            "eventId": "a978642a82022c7610180862",
+            "img": "5.png",
+            "pointPro": 99.99,
+            "firstType": "娱乐",
+            "name": "电视剧《两京十五日》",
+            "startTime": 1795104000000,
+            "oldPoint": 1,
+            "pro": 13.31,
+            "hE": 77560,
+            "tags": [
+              "电视剧",
+              "《两京十五日》"
+            ]
+          },
+          {
+            "eventId": "375831dabe1a745410180912",
+            "img": "2.jpg",
+            "pointPro": 99.98,
+            "firstType": "企业",
+            "name": "2026中国企业500强发布",
+            "startTime": 1795968000000,
+            "oldPoint": 80,
+            "pro": 11.8,
+            "hE": 68731,
+            "tags": [
+              "2026中国企业500强"
+            ]
+          },
+          {
+            "eventId": "7662ced4d6db3ee510180914",
+            "img": "4.jpg",
+            "pointPro": 99.97,
+            "firstType": "社会",
+            "name": "张雪计划年底给所有员工发1瓶茅台",
+            "startTime": 1795968000000,
+            "oldPoint": 81,
+            "pro": 9.42,
+            "hE": 54881,
+            "tags": [
+              "张雪",
+              "茅台",
+              "员工福利"
+            ]
+          },
+          {
+            "eventId": "578cb8600300a6e310180911",
+            "img": "1.jpg",
+            "pointPro": 99.96,
+            "firstType": "企业",
+            "name": "华为被曝将发音频AI芯片",
+            "startTime": 1795968000000,
+            "oldPoint": 68,
+            "pro": 3.77,
+            "hE": 21954,
+            "tags": [
+              "华为",
+              "芯片",
+              "发布会"
+            ]
+          },
+          {
+            "eventId": "7318c92dad8a182e10180886",
+            "img": "33.png",
+            "pointPro": 99.94,
+            "firstType": "企业",
+            "name": "新规落地小米电视开机仍有广告",
+            "startTime": 1795795200000,
+            "oldPoint": 9,
+            "pro": 3.66,
+            "hE": 21312,
+            "tags": [
+              "小米",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "982b7c553167da2810180871",
+            "img": "1.jpg",
+            "pointPro": 99.93,
+            "firstType": "体育",
+            "name": "中国男篮周琦肘击对手遭驱逐",
+            "startTime": 1795622400000,
+            "oldPoint": 13,
+            "pro": 3.59,
+            "hE": 20930,
+            "tags": [
+              "周琦",
+              "中国男篮",
+              "犯规"
+            ]
+          },
+          {
+            "eventId": "908a814a625bb3c810180825",
+            "img": "11.png",
+            "pointPro": 99.92,
+            "firstType": "企业",
+            "name": "黄仁勋重返英伟达",
+            "startTime": 1795363200000,
+            "oldPoint": 8,
+            "pro": 3.07,
+            "hE": 17858,
+            "tags": [
+              "黄仁勋",
+              "英伟达",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "ca27e66d33bcda7b10180758",
+            "img": "1794887894738.png",
+            "pointPro": 99.91,
+            "firstType": "政务",
+            "name": "2026 APEC深圳峰会",
+            "startTime": 1794758400000,
+            "oldPoint": 3,
+            "pro": 2.93,
+            "hE": 17097,
+            "tags": [
+              "APEC会议"
+            ]
+          },
+          {
+            "eventId": "4b917edeede4730410180793",
+            "img": "1.jpg",
+            "pointPro": 99.9,
+            "firstType": "企业",
+            "name": "爱奇艺退市警告",
+            "startTime": 1795017600000,
+            "oldPoint": 7,
+            "pro": 2.28,
+            "hE": 13282,
+            "tags": [
+              "爱奇艺",
+              "退市警告"
+            ]
+          },
+          {
+            "eventId": "otherEventId",
+            "name": "其他",
+            "hE": 107706
+          }
+        ]
+      }
+    ],
+    "rankHour": [
+      {
+        "time": "2026-11-30 15",
+        "sumH": 46132,
+        "info": [
+          {
+            "eventId": "676677a9cc12533d10180644",
+            "img": "1794275654403.png",
+            "pointPro": 100,
+            "firstType": "娱乐",
+            "name": "综艺《后会友期》",
+            "startTime": 1792598400000,
+            "oldPoint": 0,
+            "pro": 28.2,
+            "hE": 13008,
+            "tags": [
+              "芒果TV",
+              "综艺节目"
+            ]
+          },
+          {
+            "eventId": "375831dabe1a745410180912",
+            "img": "2.jpg",
+            "pointPro": 99.98,
+            "firstType": "企业",
+            "name": "2026中国企业500强发布",
+            "startTime": 1795968000000,
+            "oldPoint": 0,
+            "pro": 15.42,
+            "hE": 7115,
+            "tags": [
+              "2026中国企业500强"
+            ]
+          },
+          {
+            "eventId": "7662ced4d6db3ee510180914",
+            "img": "4.jpg",
+            "pointPro": 99.96,
+            "firstType": "社会",
+            "name": "张雪计划年底给所有员工发1瓶茅台",
+            "startTime": 1795968000000,
+            "oldPoint": 0,
+            "pro": 15.15,
+            "hE": 6990,
+            "tags": [
+              "张雪",
+              "茅台",
+              "员工福利"
+            ]
+          },
+          {
+            "eventId": "578cb8600300a6e310180911",
+            "img": "1.jpg",
+            "pointPro": 99.94,
+            "firstType": "企业",
+            "name": "华为被曝将发音频AI芯片",
+            "startTime": 1795968000000,
+            "oldPoint": 0,
+            "pro": 9.58,
+            "hE": 4419,
+            "tags": [
+              "华为",
+              "芯片",
+              "发布会"
+            ]
+          },
+          {
+            "eventId": "a978642a82022c7610180862",
+            "img": "5.png",
+            "pointPro": 99.92,
+            "firstType": "娱乐",
+            "name": "电视剧《两京十五日》",
+            "startTime": 1795104000000,
+            "oldPoint": 0,
+            "pro": 9.38,
+            "hE": 4329,
+            "tags": [
+              "电视剧",
+              "《两京十五日》"
+            ]
+          },
+          {
+            "eventId": "994333d61d7be58010180913",
+            "img": "3.jpg",
+            "pointPro": 99.9,
+            "firstType": "企业",
+            "name": "小米自建5C充电桩实物图曝光",
+            "startTime": 1795968000000,
+            "oldPoint": 0,
+            "pro": 4.1,
+            "hE": 1891,
+            "tags": [
+              "小米",
+              "充电桩"
+            ]
+          },
+          {
+            "eventId": "7318c92dad8a182e10180886",
+            "img": "33.png",
+            "pointPro": 99.88,
+            "firstType": "企业",
+            "name": "新规落地小米电视开机仍有广告",
+            "startTime": 1795795200000,
+            "oldPoint": 0,
+            "pro": 2.64,
+            "hE": 1218,
+            "tags": [
+              "小米",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "ca27e66d33bcda7b10180758",
+            "img": "1794887894738.png",
+            "pointPro": 99.85,
+            "firstType": "政务",
+            "name": "2026 APEC深圳峰会",
+            "startTime": 1794758400000,
+            "oldPoint": 0,
+            "pro": 2.31,
+            "hE": 1065,
+            "tags": [
+              "APEC会议"
+            ]
+          },
+          {
+            "eventId": "908a814a625bb3c810180825",
+            "img": "11.png",
+            "pointPro": 99.83,
+            "firstType": "企业",
+            "name": "黄仁勋重返英伟达",
+            "startTime": 1795363200000,
+            "oldPoint": 0,
+            "pro": 2.24,
+            "hE": 1035,
+            "tags": [
+              "黄仁勋",
+              "英伟达",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "2167da08e256aa5010180810",
+            "img": "5.jpg",
+            "pointPro": 99.81,
+            "firstType": "企业",
+            "name": "华为全新子品牌星芒正式发布",
+            "startTime": 1795104000000,
+            "oldPoint": 0,
+            "pro": 1.66,
+            "hE": 766,
+            "tags": [
+              "华为",
+              "发布会"
+            ]
+          },
+          {
+            "eventId": "otherEventId",
+            "name": "其他",
+            "hE": 4296
+          }
+        ]
+      },
+      {
+        "time": "2026-11-30 16",
+        "sumH": 70781,
+        "info": [
+          {
+            "eventId": "375831dabe1a745410180912",
+            "img": "2.jpg",
+            "pointPro": 100,
+            "firstType": "企业",
+            "name": "2026中国企业500强发布",
+            "startTime": 1795968000000,
+            "oldPoint": 1,
+            "pro": 26.42,
+            "hE": 18700,
+            "tags": [
+              "2026中国企业500强"
+            ]
+          },
+          {
+            "eventId": "676677a9cc12533d10180644",
+            "img": "1794275654403.png",
+            "pointPro": 99.98,
+            "firstType": "娱乐",
+            "name": "综艺《后会友期》",
+            "startTime": 1792598400000,
+            "oldPoint": 0,
+            "pro": 20.36,
+            "hE": 14407,
+            "tags": [
+              "芒果TV",
+              "综艺节目"
+            ]
+          },
+          {
+            "eventId": "7662ced4d6db3ee510180914",
+            "img": "4.jpg",
+            "pointPro": 99.96,
+            "firstType": "社会",
+            "name": "张雪计划年底给所有员工发1瓶茅台",
+            "startTime": 1795968000000,
+            "oldPoint": 2,
+            "pro": 16.01,
+            "hE": 11333,
+            "tags": [
+              "张雪",
+              "茅台",
+              "员工福利"
+            ]
+          },
+          {
+            "eventId": "578cb8600300a6e310180911",
+            "img": "1.jpg",
+            "pointPro": 99.94,
+            "firstType": "企业",
+            "name": "华为被曝将发音频AI芯片",
+            "startTime": 1795968000000,
+            "oldPoint": 3,
+            "pro": 8.04,
+            "hE": 5689,
+            "tags": [
+              "华为",
+              "芯片",
+              "发布会"
+            ]
+          },
+          {
+            "eventId": "a978642a82022c7610180862",
+            "img": "5.png",
+            "pointPro": 99.93,
+            "firstType": "娱乐",
+            "name": "电视剧《两京十五日》",
+            "startTime": 1795104000000,
+            "oldPoint": 4,
+            "pro": 6.88,
+            "hE": 4870,
+            "tags": [
+              "电视剧",
+              "《两京十五日》"
+            ]
+          },
+          {
+            "eventId": "ca27e66d33bcda7b10180758",
+            "img": "1794887894738.png",
+            "pointPro": 99.91,
+            "firstType": "政务",
+            "name": "2026 APEC深圳峰会",
+            "startTime": 1794758400000,
+            "oldPoint": 7,
+            "pro": 3.99,
+            "hE": 2827,
+            "tags": [
+              "APEC会议"
+            ]
+          },
+          {
+            "eventId": "473be5099d5da08a10180891",
+            "img": "66.png",
+            "pointPro": 99.89,
+            "firstType": "社会",
+            "name": "女生捡十四万戒指归还后酬谢纠纷",
+            "startTime": 1795708800000,
+            "oldPoint": 16,
+            "pro": 2.77,
+            "hE": 1957,
+            "tags": [
+              "迪士尼",
+              "民事纠纷"
+            ]
+          },
+          {
+            "eventId": "994333d61d7be58010180913",
+            "img": "3.jpg",
+            "pointPro": 99.87,
+            "firstType": "企业",
+            "name": "小米自建5C充电桩实物图曝光",
+            "startTime": 1795968000000,
+            "oldPoint": 5,
+            "pro": 2.65,
+            "hE": 1878,
+            "tags": [
+              "小米",
+              "充电桩"
+            ]
+          },
+          {
+            "eventId": "28633489c94733b510180835",
+            "img": "4.jpg",
+            "pointPro": 99.85,
+            "firstType": "社会",
+            "name": "神舟24号发射圆满成功",
+            "startTime": 1795449600000,
+            "oldPoint": 10,
+            "pro": 1.81,
+            "hE": 1284,
+            "tags": [
+              "神舟二十四号"
+            ]
+          },
+          {
+            "eventId": "908a814a625bb3c810180825",
+            "img": "11.png",
+            "pointPro": 99.83,
+            "firstType": "企业",
+            "name": "黄仁勋重返英伟达",
+            "startTime": 1795363200000,
+            "oldPoint": 8,
+            "pro": 1.27,
+            "hE": 900,
+            "tags": [
+              "黄仁勋",
+              "英伟达",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "otherEventId",
+            "name": "其他",
+            "hE": 6936
+          }
+        ]
+      },
+      {
+        "time": "2026-11-30 17",
+        "sumH": 52841,
+        "info": [
+          {
+            "eventId": "7662ced4d6db3ee510180914",
+            "img": "4.jpg",
+            "pointPro": 100,
+            "firstType": "社会",
+            "name": "张雪计划年底给所有员工发1瓶茅台",
+            "startTime": 1795968000000,
+            "oldPoint": 2,
+            "pro": 22.47,
+            "hE": 11872,
+            "tags": [
+              "张雪",
+              "茅台",
+              "员工福利"
+            ]
+          },
+          {
+            "eventId": "676677a9cc12533d10180644",
+            "img": "1794275654403.png",
+            "pointPro": 99.98,
+            "firstType": "娱乐",
+            "name": "综艺《后会友期》",
+            "startTime": 1792598400000,
+            "oldPoint": 1,
+            "pro": 21.35,
+            "hE": 11281,
+            "tags": [
+              "芒果TV",
+              "综艺节目"
+            ]
+          },
+          {
+            "eventId": "375831dabe1a745410180912",
+            "img": "2.jpg",
+            "pointPro": 99.96,
+            "firstType": "企业",
+            "name": "2026中国企业500强发布",
+            "startTime": 1795968000000,
+            "oldPoint": 0,
+            "pro": 18.89,
+            "hE": 9983,
+            "tags": [
+              "2026中国企业500强"
+            ]
+          },
+          {
+            "eventId": "a978642a82022c7610180862",
+            "img": "5.png",
+            "pointPro": 99.94,
+            "firstType": "娱乐",
+            "name": "电视剧《两京十五日》",
+            "startTime": 1795104000000,
+            "oldPoint": 4,
+            "pro": 6.72,
+            "hE": 3553,
+            "tags": [
+              "电视剧",
+              "《两京十五日》"
+            ]
+          },
+          {
+            "eventId": "578cb8600300a6e310180911",
+            "img": "1.jpg",
+            "pointPro": 99.93,
+            "firstType": "企业",
+            "name": "华为被曝将发音频AI芯片",
+            "startTime": 1795968000000,
+            "oldPoint": 3,
+            "pro": 5.54,
+            "hE": 2926,
+            "tags": [
+              "华为",
+              "芯片",
+              "发布会"
+            ]
+          },
+          {
+            "eventId": "aa51a62d5e9cbac510180856",
+            "img": "66.jpg",
+            "pointPro": 99.91,
+            "firstType": "娱乐",
+            "name": "电视剧《今天是太阳雨》",
+            "startTime": 1793894400000,
+            "oldPoint": 12,
+            "pro": 3.19,
+            "hE": 1686,
+            "tags": [
+              "电视剧",
+              "《今天是太阳雨》"
+            ]
+          },
+          {
+            "eventId": "473be5099d5da08a10180891",
+            "img": "66.png",
+            "pointPro": 99.89,
+            "firstType": "社会",
+            "name": "女生捡十四万戒指归还后酬谢纠纷",
+            "startTime": 1795708800000,
+            "oldPoint": 6,
+            "pro": 2.92,
+            "hE": 1545,
+            "tags": [
+              "迪士尼",
+              "民事纠纷"
+            ]
+          },
+          {
+            "eventId": "994333d61d7be58010180913",
+            "img": "3.jpg",
+            "pointPro": 99.87,
+            "firstType": "企业",
+            "name": "小米自建5C充电桩实物图曝光",
+            "startTime": 1795968000000,
+            "oldPoint": 7,
+            "pro": 2.83,
+            "hE": 1495,
+            "tags": [
+              "小米",
+              "充电桩"
+            ]
+          },
+          {
+            "eventId": "ca27e66d33bcda7b10180758",
+            "img": "1794887894738.png",
+            "pointPro": 99.85,
+            "firstType": "政务",
+            "name": "2026 APEC深圳峰会",
+            "startTime": 1794758400000,
+            "oldPoint": 5,
+            "pro": 1.86,
+            "hE": 984,
+            "tags": [
+              "APEC会议"
+            ]
+          },
+          {
+            "eventId": "28633489c94733b510180835",
+            "img": "4.jpg",
+            "pointPro": 99.83,
+            "firstType": "社会",
+            "name": "神舟24号发射圆满成功",
+            "startTime": 1795449600000,
+            "oldPoint": 8,
+            "pro": 1.76,
+            "hE": 928,
+            "tags": [
+              "神舟二十四号"
+            ]
+          },
+          {
+            "eventId": "otherEventId",
+            "name": "其他",
+            "hE": 6588
+          }
+        ]
+      },
+      {
+        "time": "2026-11-30 18",
+        "sumH": 36441,
+        "info": [
+          {
+            "eventId": "375831dabe1a745410180912",
+            "img": "2.jpg",
+            "pointPro": 100,
+            "firstType": "企业",
+            "name": "2026中国企业500强发布",
+            "startTime": 1795968000000,
+            "oldPoint": 2,
+            "pro": 17.73,
+            "hE": 6459,
+            "tags": [
+              "2026中国企业500强"
+            ]
+          },
+          {
+            "eventId": "7662ced4d6db3ee510180914",
+            "img": "4.jpg",
+            "pointPro": 99.98,
+            "firstType": "社会",
+            "name": "张雪计划年底给所有员工发1瓶茅台",
+            "startTime": 1795968000000,
+            "oldPoint": 0,
+            "pro": 15.01,
+            "hE": 5469,
+            "tags": [
+              "张雪",
+              "茅台",
+              "员工福利"
+            ]
+          },
+          {
+            "eventId": "676677a9cc12533d10180644",
+            "img": "1794275654403.png",
+            "pointPro": 99.96,
+            "firstType": "娱乐",
+            "name": "综艺《后会友期》",
+            "startTime": 1792598400000,
+            "oldPoint": 1,
+            "pro": 14.69,
+            "hE": 5352,
+            "tags": [
+              "芒果TV",
+              "综艺节目"
+            ]
+          },
+          {
+            "eventId": "a978642a82022c7610180862",
+            "img": "5.png",
+            "pointPro": 99.94,
+            "firstType": "娱乐",
+            "name": "电视剧《两京十五日》",
+            "startTime": 1795104000000,
+            "oldPoint": 3,
+            "pro": 12.52,
+            "hE": 4563,
+            "tags": [
+              "电视剧",
+              "《两京十五日》"
+            ]
+          },
+          {
+            "eventId": "578cb8600300a6e310180911",
+            "img": "1.jpg",
+            "pointPro": 99.92,
+            "firstType": "企业",
+            "name": "华为被曝将发音频AI芯片",
+            "startTime": 1795968000000,
+            "oldPoint": 4,
+            "pro": 7.77,
+            "hE": 2831,
+            "tags": [
+              "华为",
+              "芯片",
+              "发布会"
+            ]
+          },
+          {
+            "eventId": "473be5099d5da08a10180891",
+            "img": "66.png",
+            "pointPro": 99.9,
+            "firstType": "社会",
+            "name": "女生捡十四万戒指归还后酬谢纠纷",
+            "startTime": 1795708800000,
+            "oldPoint": 6,
+            "pro": 4.11,
+            "hE": 1496,
+            "tags": [
+              "迪士尼",
+              "民事纠纷"
+            ]
+          },
+          {
+            "eventId": "21738acb1ce0878710180850",
+            "img": "4.jpg",
+            "pointPro": 99.88,
+            "firstType": "企业",
+            "name": "鸿蒙积分兑换断货 客服回应",
+            "startTime": 1795536000000,
+            "oldPoint": 28,
+            "pro": 2.99,
+            "hE": 1088,
+            "tags": [
+              "华为",
+              "积分兑换",
+              "断货",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "ca27e66d33bcda7b10180758",
+            "img": "1794887894738.png",
+            "pointPro": 99.86,
+            "firstType": "政务",
+            "name": "2026 APEC深圳峰会",
+            "startTime": 1794758400000,
+            "oldPoint": 8,
+            "pro": 2.82,
+            "hE": 1026,
+            "tags": [
+              "APEC会议"
+            ]
+          },
+          {
+            "eventId": "b3a90dc00725a8c210180884",
+            "img": "11.png",
+            "pointPro": 99.84,
+            "firstType": "国际",
+            "name": "日本长崎核爆资料馆启动把南京大屠杀改称“南京事件”",
+            "startTime": 1795708800000,
+            "oldPoint": 19,
+            "pro": 2.36,
+            "hE": 861,
+            "tags": [
+              "南京大屠杀",
+              "日本"
+            ]
+          },
+          {
+            "eventId": "4b917edeede4730410180793",
+            "img": "1.jpg",
+            "pointPro": 99.82,
+            "firstType": "企业",
+            "name": "爱奇艺退市警告",
+            "startTime": 1795017600000,
+            "oldPoint": 11,
+            "pro": 2.16,
+            "hE": 788,
+            "tags": [
+              "爱奇艺",
+              "退市警告"
+            ]
+          },
+          {
+            "eventId": "otherEventId",
+            "name": "其他",
+            "hE": 6508
+          }
+        ]
+      },
+      {
+        "time": "2026-11-30 19",
+        "sumH": 26671,
+        "info": [
+          {
+            "eventId": "676677a9cc12533d10180644",
+            "img": "1794275654403.png",
+            "pointPro": 100,
+            "firstType": "娱乐",
+            "name": "综艺《后会友期》",
+            "startTime": 1792598400000,
+            "oldPoint": 2,
+            "pro": 29.89,
+            "hE": 7973,
+            "tags": [
+              "芒果TV",
+              "综艺节目"
+            ]
+          },
+          {
+            "eventId": "375831dabe1a745410180912",
+            "img": "2.jpg",
+            "pointPro": 99.98,
+            "firstType": "企业",
+            "name": "2026中国企业500强发布",
+            "startTime": 1795968000000,
+            "oldPoint": 0,
+            "pro": 15.07,
+            "hE": 4019,
+            "tags": [
+              "2026中国企业500强"
+            ]
+          },
+          {
+            "eventId": "7662ced4d6db3ee510180914",
+            "img": "4.jpg",
+            "pointPro": 99.96,
+            "firstType": "社会",
+            "name": "张雪计划年底给所有员工发1瓶茅台",
+            "startTime": 1795968000000,
+            "oldPoint": 1,
+            "pro": 12.54,
+            "hE": 3343,
+            "tags": [
+              "张雪",
+              "茅台",
+              "员工福利"
+            ]
+          },
+          {
+            "eventId": "a978642a82022c7610180862",
+            "img": "5.png",
+            "pointPro": 99.94,
+            "firstType": "娱乐",
+            "name": "电视剧《两京十五日》",
+            "startTime": 1795104000000,
+            "oldPoint": 3,
+            "pro": 10.27,
+            "hE": 2740,
+            "tags": [
+              "电视剧",
+              "《两京十五日》"
+            ]
+          },
+          {
+            "eventId": "578cb8600300a6e310180911",
+            "img": "1.jpg",
+            "pointPro": 99.92,
+            "firstType": "企业",
+            "name": "华为被曝将发音频AI芯片",
+            "startTime": 1795968000000,
+            "oldPoint": 4,
+            "pro": 5.7,
+            "hE": 1521,
+            "tags": [
+              "华为",
+              "芯片",
+              "发布会"
+            ]
+          },
+          {
+            "eventId": "473be5099d5da08a10180891",
+            "img": "66.png",
+            "pointPro": 99.9,
+            "firstType": "社会",
+            "name": "女生捡十四万戒指归还后酬谢纠纷",
+            "startTime": 1795708800000,
+            "oldPoint": 5,
+            "pro": 3.49,
+            "hE": 932,
+            "tags": [
+              "迪士尼",
+              "民事纠纷"
+            ]
+          },
+          {
+            "eventId": "4b917edeede4730410180793",
+            "img": "1.jpg",
+            "pointPro": 99.88,
+            "firstType": "企业",
+            "name": "爱奇艺退市警告",
+            "startTime": 1795017600000,
+            "oldPoint": 9,
+            "pro": 2.9,
+            "hE": 772,
+            "tags": [
+              "爱奇艺",
+              "退市警告"
+            ]
+          },
+          {
+            "eventId": "ca27e66d33bcda7b10180758",
+            "img": "1794887894738.png",
+            "pointPro": 99.87,
+            "firstType": "政务",
+            "name": "2026 APEC深圳峰会",
+            "startTime": 1794758400000,
+            "oldPoint": 7,
+            "pro": 2.3,
+            "hE": 612,
+            "tags": [
+              "APEC会议"
+            ]
+          },
+          {
+            "eventId": "7d6194112380944710180812",
+            "img": "11.png",
+            "pointPro": 99.85,
+            "firstType": "国际",
+            "name": "AI作弊引发韩国高考混乱 韩国教育部长引咎辞职",
+            "startTime": 1795276800000,
+            "oldPoint": 28,
+            "pro": 1.87,
+            "hE": 498,
+            "tags": [
+              "高考",
+              "AI",
+              "韩国",
+              "作弊"
+            ]
+          },
+          {
+            "eventId": "aa51a62d5e9cbac510180856",
+            "img": "66.jpg",
+            "pointPro": 99.83,
+            "firstType": "娱乐",
+            "name": "电视剧《今天是太阳雨》",
+            "startTime": 1793894400000,
+            "oldPoint": 10,
+            "pro": 1.78,
+            "hE": 475,
+            "tags": [
+              "电视剧",
+              "《今天是太阳雨》"
+            ]
+          },
+          {
+            "eventId": "otherEventId",
+            "name": "其他",
+            "hE": 3786
+          }
+        ]
+      },
+      {
+        "time": "2026-11-30 20",
+        "sumH": 35113,
+        "info": [
+          {
+            "eventId": "a978642a82022c7610180862",
+            "img": "5.png",
+            "pointPro": 100,
+            "firstType": "娱乐",
+            "name": "电视剧《两京十五日》",
+            "startTime": 1795104000000,
+            "oldPoint": 3,
+            "pro": 31.63,
+            "hE": 11106,
+            "tags": [
+              "电视剧",
+              "《两京十五日》"
+            ]
+          },
+          {
+            "eventId": "375831dabe1a745410180912",
+            "img": "2.jpg",
+            "pointPro": 99.98,
+            "firstType": "企业",
+            "name": "2026中国企业500强发布",
+            "startTime": 1795968000000,
+            "oldPoint": 1,
+            "pro": 21.5,
+            "hE": 7550,
+            "tags": [
+              "2026中国企业500强"
+            ]
+          },
+          {
+            "eventId": "676677a9cc12533d10180644",
+            "img": "1794275654403.png",
+            "pointPro": 99.95,
+            "firstType": "娱乐",
+            "name": "综艺《后会友期》",
+            "startTime": 1792598400000,
+            "oldPoint": 0,
+            "pro": 20.44,
+            "hE": 7178,
+            "tags": [
+              "芒果TV",
+              "综艺节目"
+            ]
+          },
+          {
+            "eventId": "7662ced4d6db3ee510180914",
+            "img": "4.jpg",
+            "pointPro": 99.93,
+            "firstType": "社会",
+            "name": "张雪计划年底给所有员工发1瓶茅台",
+            "startTime": 1795968000000,
+            "oldPoint": 2,
+            "pro": 5.82,
+            "hE": 2044,
+            "tags": [
+              "张雪",
+              "茅台",
+              "员工福利"
+            ]
+          },
+          {
+            "eventId": "7d6194112380944710180812",
+            "img": "11.png",
+            "pointPro": 99.9,
+            "firstType": "国际",
+            "name": "AI作弊引发韩国高考混乱 韩国教育部长引咎辞职",
+            "startTime": 1795276800000,
+            "oldPoint": 8,
+            "pro": 2.45,
+            "hE": 859,
+            "tags": [
+              "高考",
+              "AI",
+              "韩国",
+              "作弊"
+            ]
+          },
+          {
+            "eventId": "473be5099d5da08a10180891",
+            "img": "66.png",
+            "pointPro": 99.88,
+            "firstType": "社会",
+            "name": "女生捡十四万戒指归还后酬谢纠纷",
+            "startTime": 1795708800000,
+            "oldPoint": 5,
+            "pro": 2.12,
+            "hE": 745,
+            "tags": [
+              "迪士尼",
+              "民事纠纷"
+            ]
+          },
+          {
+            "eventId": "ca27e66d33bcda7b10180758",
+            "img": "1794887894738.png",
+            "pointPro": 99.85,
+            "firstType": "政务",
+            "name": "2026 APEC深圳峰会",
+            "startTime": 1794758400000,
+            "oldPoint": 7,
+            "pro": 2.05,
+            "hE": 721,
+            "tags": [
+              "APEC会议"
+            ]
+          },
+          {
+            "eventId": "4b917edeede4730410180793",
+            "img": "1.jpg",
+            "pointPro": 99.83,
+            "firstType": "企业",
+            "name": "爱奇艺退市警告",
+            "startTime": 1795017600000,
+            "oldPoint": 6,
+            "pro": 1.81,
+            "hE": 635,
+            "tags": [
+              "爱奇艺",
+              "退市警告"
+            ]
+          },
+          {
+            "eventId": "578cb8600300a6e310180911",
+            "img": "1.jpg",
+            "pointPro": 99.8,
+            "firstType": "企业",
+            "name": "华为被曝将发音频AI芯片",
+            "startTime": 1795968000000,
+            "oldPoint": 4,
+            "pro": 1.59,
+            "hE": 560,
+            "tags": [
+              "华为",
+              "芯片",
+              "发布会"
+            ]
+          },
+          {
+            "eventId": "aa51a62d5e9cbac510180856",
+            "img": "66.jpg",
+            "pointPro": 99.78,
+            "firstType": "娱乐",
+            "name": "电视剧《今天是太阳雨》",
+            "startTime": 1793894400000,
+            "oldPoint": 9,
+            "pro": 1.47,
+            "hE": 517,
+            "tags": [
+              "电视剧",
+              "《今天是太阳雨》"
+            ]
+          },
+          {
+            "eventId": "otherEventId",
+            "name": "其他",
+            "hE": 3198
+          }
+        ]
+      },
+      {
+        "time": "2026-11-30 21",
+        "sumH": 28441,
+        "info": [
+          {
+            "eventId": "375831dabe1a745410180912",
+            "img": "2.jpg",
+            "pointPro": 100,
+            "firstType": "企业",
+            "name": "2026中国企业500强发布",
+            "startTime": 1795968000000,
+            "oldPoint": 1,
+            "pro": 24.9,
+            "hE": 7080,
+            "tags": [
+              "2026中国企业500强"
+            ]
+          },
+          {
+            "eventId": "676677a9cc12533d10180644",
+            "img": "1794275654403.png",
+            "pointPro": 99.98,
+            "firstType": "娱乐",
+            "name": "综艺《后会友期》",
+            "startTime": 1792598400000,
+            "oldPoint": 2,
+            "pro": 22.74,
+            "hE": 6467,
+            "tags": [
+              "芒果TV",
+              "综艺节目"
+            ]
+          },
+          {
+            "eventId": "a978642a82022c7610180862",
+            "img": "5.png",
+            "pointPro": 99.95,
+            "firstType": "娱乐",
+            "name": "电视剧《两京十五日》",
+            "startTime": 1795104000000,
+            "oldPoint": 0,
+            "pro": 17.23,
+            "hE": 4899,
+            "tags": [
+              "电视剧",
+              "《两京十五日》"
+            ]
+          },
+          {
+            "eventId": "7662ced4d6db3ee510180914",
+            "img": "4.jpg",
+            "pointPro": 99.93,
+            "firstType": "社会",
+            "name": "张雪计划年底给所有员工发1瓶茅台",
+            "startTime": 1795968000000,
+            "oldPoint": 3,
+            "pro": 11.18,
+            "hE": 3180,
+            "tags": [
+              "张雪",
+              "茅台",
+              "员工福利"
+            ]
+          },
+          {
+            "eventId": "473be5099d5da08a10180891",
+            "img": "66.png",
+            "pointPro": 99.9,
+            "firstType": "社会",
+            "name": "女生捡十四万戒指归还后酬谢纠纷",
+            "startTime": 1795708800000,
+            "oldPoint": 5,
+            "pro": 3.7,
+            "hE": 1051,
+            "tags": [
+              "迪士尼",
+              "民事纠纷"
+            ]
+          },
+          {
+            "eventId": "5ed0be1066484aca10180222",
+            "img": "1790575629597.png",
+            "pointPro": 99.88,
+            "firstType": "娱乐",
+            "name": "电影《神探之痕迹》",
+            "startTime": 1789488000000,
+            "oldPoint": 13,
+            "pro": 2.02,
+            "hE": 576,
+            "tags": [
+              "电影"
+            ]
+          },
+          {
+            "eventId": "578cb8600300a6e310180911",
+            "img": "1.jpg",
+            "pointPro": 99.85,
+            "firstType": "企业",
+            "name": "华为被曝将发音频AI芯片",
+            "startTime": 1795968000000,
+            "oldPoint": 8,
+            "pro": 1.79,
+            "hE": 510,
+            "tags": [
+              "华为",
+              "芯片",
+              "发布会"
+            ]
+          },
+          {
+            "eventId": "4b917edeede4730410180793",
+            "img": "1.jpg",
+            "pointPro": 99.83,
+            "firstType": "企业",
+            "name": "爱奇艺退市警告",
+            "startTime": 1795017600000,
+            "oldPoint": 7,
+            "pro": 1.72,
+            "hE": 489,
+            "tags": [
+              "爱奇艺",
+              "退市警告"
+            ]
+          },
+          {
+            "eventId": "aa51a62d5e9cbac510180856",
+            "img": "66.jpg",
+            "pointPro": 99.8,
+            "firstType": "娱乐",
+            "name": "电视剧《今天是太阳雨》",
+            "startTime": 1793894400000,
+            "oldPoint": 9,
+            "pro": 1.65,
+            "hE": 470,
+            "tags": [
+              "电视剧",
+              "《今天是太阳雨》"
+            ]
+          },
+          {
+            "eventId": "7318c92dad8a182e10180886",
+            "img": "33.png",
+            "pointPro": 99.78,
+            "firstType": "企业",
+            "name": "新规落地小米电视开机仍有广告",
+            "startTime": 1795795200000,
+            "oldPoint": 10,
+            "pro": 1.5,
+            "hE": 428,
+            "tags": [
+              "小米",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "otherEventId",
+            "name": "其他",
+            "hE": 3291
+          }
+        ]
+      },
+      {
+        "time": "2026-11-30 22",
+        "sumH": 23597,
+        "info": [
+          {
+            "eventId": "676677a9cc12533d10180644",
+            "img": "1794275654403.png",
+            "pointPro": 100,
+            "firstType": "娱乐",
+            "name": "综艺《后会友期》",
+            "startTime": 1792598400000,
+            "oldPoint": 1,
+            "pro": 22.34,
+            "hE": 5271,
+            "tags": [
+              "芒果TV",
+              "综艺节目"
+            ]
+          },
+          {
+            "eventId": "a978642a82022c7610180862",
+            "img": "5.png",
+            "pointPro": 99.98,
+            "firstType": "娱乐",
+            "name": "电视剧《两京十五日》",
+            "startTime": 1795104000000,
+            "oldPoint": 2,
+            "pro": 20.67,
+            "hE": 4877,
+            "tags": [
+              "电视剧",
+              "《两京十五日》"
+            ]
+          },
+          {
+            "eventId": "375831dabe1a745410180912",
+            "img": "2.jpg",
+            "pointPro": 99.96,
+            "firstType": "企业",
+            "name": "2026中国企业500强发布",
+            "startTime": 1795968000000,
+            "oldPoint": 0,
+            "pro": 19.39,
+            "hE": 4575,
+            "tags": [
+              "2026中国企业500强"
+            ]
+          },
+          {
+            "eventId": "7662ced4d6db3ee510180914",
+            "img": "4.jpg",
+            "pointPro": 99.93,
+            "firstType": "社会",
+            "name": "张雪计划年底给所有员工发1瓶茅台",
+            "startTime": 1795968000000,
+            "oldPoint": 3,
+            "pro": 5.86,
+            "hE": 1382,
+            "tags": [
+              "张雪",
+              "茅台",
+              "员工福利"
+            ]
+          },
+          {
+            "eventId": "908a814a625bb3c810180825",
+            "img": "11.png",
+            "pointPro": 99.91,
+            "firstType": "企业",
+            "name": "黄仁勋重返英伟达",
+            "startTime": 1795363200000,
+            "oldPoint": 20,
+            "pro": 4.97,
+            "hE": 1173,
+            "tags": [
+              "黄仁勋",
+              "英伟达",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "7d6194112380944710180812",
+            "img": "11.png",
+            "pointPro": 99.89,
+            "firstType": "国际",
+            "name": "AI作弊引发韩国高考混乱 韩国教育部长引咎辞职",
+            "startTime": 1795276800000,
+            "oldPoint": 12,
+            "pro": 3,
+            "hE": 707,
+            "tags": [
+              "高考",
+              "AI",
+              "韩国",
+              "作弊"
+            ]
+          },
+          {
+            "eventId": "4b917edeede4730410180793",
+            "img": "1.jpg",
+            "pointPro": 99.87,
+            "firstType": "企业",
+            "name": "爱奇艺退市警告",
+            "startTime": 1795017600000,
+            "oldPoint": 7,
+            "pro": 2.83,
+            "hE": 668,
+            "tags": [
+              "爱奇艺",
+              "退市警告"
+            ]
+          },
+          {
+            "eventId": "578cb8600300a6e310180911",
+            "img": "1.jpg",
+            "pointPro": 99.85,
+            "firstType": "企业",
+            "name": "华为被曝将发音频AI芯片",
+            "startTime": 1795968000000,
+            "oldPoint": 6,
+            "pro": 1.93,
+            "hE": 455,
+            "tags": [
+              "华为",
+              "芯片",
+              "发布会"
+            ]
+          },
+          {
+            "eventId": "7318c92dad8a182e10180886",
+            "img": "33.png",
+            "pointPro": 99.83,
+            "firstType": "企业",
+            "name": "新规落地小米电视开机仍有广告",
+            "startTime": 1795795200000,
+            "oldPoint": 9,
+            "pro": 1.84,
+            "hE": 435,
+            "tags": [
+              "小米",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "ca27e66d33bcda7b10180758",
+            "img": "1794887894738.png",
+            "pointPro": 99.8,
+            "firstType": "政务",
+            "name": "2026 APEC深圳峰会",
+            "startTime": 1794758400000,
+            "oldPoint": 10,
+            "pro": 1.76,
+            "hE": 416,
+            "tags": [
+              "APEC会议"
+            ]
+          },
+          {
+            "eventId": "otherEventId",
+            "name": "其他",
+            "hE": 3638
+          }
+        ]
+      },
+      {
+        "time": "2026-11-30 23",
+        "sumH": 17864,
+        "info": [
+          {
+            "eventId": "676677a9cc12533d10180644",
+            "img": "1794275654403.png",
+            "pointPro": 100,
+            "firstType": "娱乐",
+            "name": "综艺《后会友期》",
+            "startTime": 1792598400000,
+            "oldPoint": 0,
+            "pro": 38.31,
+            "hE": 6844,
+            "tags": [
+              "芒果TV",
+              "综艺节目"
+            ]
+          },
+          {
+            "eventId": "375831dabe1a745410180912",
+            "img": "2.jpg",
+            "pointPro": 99.97,
+            "firstType": "企业",
+            "name": "2026中国企业500强发布",
+            "startTime": 1795968000000,
+            "oldPoint": 2,
+            "pro": 18.18,
+            "hE": 3248,
+            "tags": [
+              "2026中国企业500强"
+            ]
+          },
+          {
+            "eventId": "a978642a82022c7610180862",
+            "img": "5.png",
+            "pointPro": 99.94,
+            "firstType": "娱乐",
+            "name": "电视剧《两京十五日》",
+            "startTime": 1795104000000,
+            "oldPoint": 1,
+            "pro": 13.17,
+            "hE": 2353,
+            "tags": [
+              "电视剧",
+              "《两京十五日》"
+            ]
+          },
+          {
+            "eventId": "4b917edeede4730410180793",
+            "img": "1.jpg",
+            "pointPro": 99.91,
+            "firstType": "企业",
+            "name": "爱奇艺退市警告",
+            "startTime": 1795017600000,
+            "oldPoint": 6,
+            "pro": 8.8,
+            "hE": 1571,
+            "tags": [
+              "爱奇艺",
+              "退市警告"
+            ]
+          },
+          {
+            "eventId": "908a814a625bb3c810180825",
+            "img": "11.png",
+            "pointPro": 99.89,
+            "firstType": "企业",
+            "name": "黄仁勋重返英伟达",
+            "startTime": 1795363200000,
+            "oldPoint": 4,
+            "pro": 5.23,
+            "hE": 935,
+            "tags": [
+              "黄仁勋",
+              "英伟达",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "7662ced4d6db3ee510180914",
+            "img": "4.jpg",
+            "pointPro": 99.86,
+            "firstType": "社会",
+            "name": "张雪计划年底给所有员工发1瓶茅台",
+            "startTime": 1795968000000,
+            "oldPoint": 3,
+            "pro": 2.24,
+            "hE": 400,
+            "tags": [
+              "张雪",
+              "茅台",
+              "员工福利"
+            ]
+          },
+          {
+            "eventId": "ca27e66d33bcda7b10180758",
+            "img": "1794887894738.png",
+            "pointPro": 99.83,
+            "firstType": "政务",
+            "name": "2026 APEC深圳峰会",
+            "startTime": 1794758400000,
+            "oldPoint": 9,
+            "pro": 2.06,
+            "hE": 369,
+            "tags": [
+              "APEC会议"
+            ]
+          },
+          {
+            "eventId": "473be5099d5da08a10180891",
+            "img": "66.png",
+            "pointPro": 99.8,
+            "firstType": "社会",
+            "name": "女生捡十四万戒指归还后酬谢纠纷",
+            "startTime": 1795708800000,
+            "oldPoint": 12,
+            "pro": 1.69,
+            "hE": 301,
+            "tags": [
+              "迪士尼",
+              "民事纠纷"
+            ]
+          },
+          {
+            "eventId": "28633489c94733b510180835",
+            "img": "4.jpg",
+            "pointPro": 99.77,
+            "firstType": "社会",
+            "name": "神舟24号发射圆满成功",
+            "startTime": 1795449600000,
+            "oldPoint": 15,
+            "pro": 1.64,
+            "hE": 292,
+            "tags": [
+              "神舟二十四号"
+            ]
+          },
+          {
+            "eventId": "dcbb804a07d888b210180840",
+            "img": "22.png",
+            "pointPro": 99.74,
+            "firstType": "企业",
+            "name": "小米发布第三季度财报 营收超千亿元",
+            "startTime": 1795449600000,
+            "oldPoint": 18,
+            "pro": 1.25,
+            "hE": 223,
+            "tags": [
+              "小米",
+              "财报"
+            ]
+          },
+          {
+            "eventId": "otherEventId",
+            "name": "其他",
+            "hE": 1328
+          }
+        ]
+      },
+      {
+        "time": "2026-12-01 00",
+        "sumH": 10661,
+        "info": [
+          {
+            "eventId": "a978642a82022c7610180862",
+            "img": "5.png",
+            "pointPro": 100,
+            "firstType": "娱乐",
+            "name": "电视剧《两京十五日》",
+            "startTime": 1795104000000,
+            "oldPoint": 2,
+            "pro": 35.9,
+            "hE": 3828,
+            "tags": [
+              "电视剧",
+              "《两京十五日》"
+            ]
+          },
+          {
+            "eventId": "676677a9cc12533d10180644",
+            "img": "1794275654403.png",
+            "pointPro": 99.97,
+            "firstType": "娱乐",
+            "name": "综艺《后会友期》",
+            "startTime": 1792598400000,
+            "oldPoint": 0,
+            "pro": 24.47,
+            "hE": 2609,
+            "tags": [
+              "芒果TV",
+              "综艺节目"
+            ]
+          },
+          {
+            "eventId": "4b917edeede4730410180793",
+            "img": "1.jpg",
+            "pointPro": 99.95,
+            "firstType": "企业",
+            "name": "爱奇艺退市警告",
+            "startTime": 1795017600000,
+            "oldPoint": 3,
+            "pro": 10.61,
+            "hE": 1131,
+            "tags": [
+              "爱奇艺",
+              "退市警告"
+            ]
+          },
+          {
+            "eventId": "7d40332ca255966d10180670",
+            "img": "55.png",
+            "pointPro": 99.92,
+            "firstType": "社会",
+            "name": "第九届中国国际进口博览会",
+            "startTime": 1793548800000,
+            "oldPoint": 18,
+            "pro": 5.19,
+            "hE": 553,
+            "tags": [
+              "进博会"
+            ]
+          },
+          {
+            "eventId": "375831dabe1a745410180912",
+            "img": "2.jpg",
+            "pointPro": 99.89,
+            "firstType": "企业",
+            "name": "2026中国企业500强发布",
+            "startTime": 1795968000000,
+            "oldPoint": 1,
+            "pro": 4.74,
+            "hE": 505,
+            "tags": [
+              "2026中国企业500强"
+            ]
+          },
+          {
+            "eventId": "908a814a625bb3c810180825",
+            "img": "11.png",
+            "pointPro": 99.86,
+            "firstType": "企业",
+            "name": "黄仁勋重返英伟达",
+            "startTime": 1795363200000,
+            "oldPoint": 4,
+            "pro": 2.5,
+            "hE": 266,
+            "tags": [
+              "黄仁勋",
+              "英伟达",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "473be5099d5da08a10180891",
+            "img": "66.png",
+            "pointPro": 99.84,
+            "firstType": "社会",
+            "name": "女生捡十四万戒指归还后酬谢纠纷",
+            "startTime": 1795708800000,
+            "oldPoint": 7,
+            "pro": 2.18,
+            "hE": 232,
+            "tags": [
+              "迪士尼",
+              "民事纠纷"
+            ]
+          },
+          {
+            "eventId": "7318c92dad8a182e10180886",
+            "img": "33.png",
+            "pointPro": 99.81,
+            "firstType": "企业",
+            "name": "新规落地小米电视开机仍有广告",
+            "startTime": 1795795200000,
+            "oldPoint": 14,
+            "pro": 1.88,
+            "hE": 200,
+            "tags": [
+              "小米",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "ca27e66d33bcda7b10180758",
+            "img": "1794887894738.png",
+            "pointPro": 99.78,
+            "firstType": "政务",
+            "name": "2026 APEC深圳峰会",
+            "startTime": 1794758400000,
+            "oldPoint": 6,
+            "pro": 1.52,
+            "hE": 162,
+            "tags": [
+              "APEC会议"
+            ]
+          },
+          {
+            "eventId": "578cb8600300a6e310180911",
+            "img": "1.jpg",
+            "pointPro": 99.76,
+            "firstType": "企业",
+            "name": "华为被曝将发音频AI芯片",
+            "startTime": 1795968000000,
+            "oldPoint": 11,
+            "pro": 1.23,
+            "hE": 131,
+            "tags": [
+              "华为",
+              "芯片",
+              "发布会"
+            ]
+          },
+          {
+            "eventId": "otherEventId",
+            "name": "其他",
+            "hE": 1044
+          }
+        ]
+      },
+      {
+        "time": "2026-12-01 01",
+        "sumH": 5038,
+        "info": [
+          {
+            "eventId": "a978642a82022c7610180862",
+            "img": "5.png",
+            "pointPro": 100,
+            "firstType": "娱乐",
+            "name": "电视剧《两京十五日》",
+            "startTime": 1795104000000,
+            "oldPoint": 0,
+            "pro": 37.57,
+            "hE": 1893,
+            "tags": [
+              "电视剧",
+              "《两京十五日》"
+            ]
+          },
+          {
+            "eventId": "676677a9cc12533d10180644",
+            "img": "1794275654403.png",
+            "pointPro": 99.96,
+            "firstType": "娱乐",
+            "name": "综艺《后会友期》",
+            "startTime": 1792598400000,
+            "oldPoint": 1,
+            "pro": 22.71,
+            "hE": 1144,
+            "tags": [
+              "芒果TV",
+              "综艺节目"
+            ]
+          },
+          {
+            "eventId": "4b917edeede4730410180793",
+            "img": "1.jpg",
+            "pointPro": 99.93,
+            "firstType": "企业",
+            "name": "爱奇艺退市警告",
+            "startTime": 1795017600000,
+            "oldPoint": 2,
+            "pro": 17.83,
+            "hE": 898,
+            "tags": [
+              "爱奇艺",
+              "退市警告"
+            ]
+          },
+          {
+            "eventId": "982b7c553167da2810180871",
+            "img": "1.jpg",
+            "pointPro": 99.89,
+            "firstType": "体育",
+            "name": "中国男篮周琦肘击对手遭驱逐",
+            "startTime": 1795622400000,
+            "oldPoint": 12,
+            "pro": 4.8,
+            "hE": 242,
+            "tags": [
+              "周琦",
+              "中国男篮",
+              "犯规"
+            ]
+          },
+          {
+            "eventId": "375831dabe1a745410180912",
+            "img": "2.jpg",
+            "pointPro": 99.86,
+            "firstType": "企业",
+            "name": "2026中国企业500强发布",
+            "startTime": 1795968000000,
+            "oldPoint": 4,
+            "pro": 3.83,
+            "hE": 193,
+            "tags": [
+              "2026中国企业500强"
+            ]
+          },
+          {
+            "eventId": "908a814a625bb3c810180825",
+            "img": "11.png",
+            "pointPro": 99.82,
+            "firstType": "企业",
+            "name": "黄仁勋重返英伟达",
+            "startTime": 1795363200000,
+            "oldPoint": 5,
+            "pro": 3.45,
+            "hE": 174,
+            "tags": [
+              "黄仁勋",
+              "英伟达",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "7662ced4d6db3ee510180914",
+            "img": "4.jpg",
+            "pointPro": 99.79,
+            "firstType": "社会",
+            "name": "张雪计划年底给所有员工发1瓶茅台",
+            "startTime": 1795968000000,
+            "oldPoint": 13,
+            "pro": 1.49,
+            "hE": 75,
+            "tags": [
+              "张雪",
+              "茅台",
+              "员工福利"
+            ]
+          },
+          {
+            "eventId": "2582e03744e0375110180872",
+            "img": "11.png",
+            "pointPro": 99.75,
+            "firstType": "企业",
+            "name": "英伟达暂停向东南亚四国交付AI服务器",
+            "startTime": 1795622400000,
+            "oldPoint": 11,
+            "pro": 1.11,
+            "hE": 56,
+            "tags": [
+              "英伟达"
+            ]
+          },
+          {
+            "eventId": "9845334b3c31c92210180885",
+            "img": "22.png",
+            "pointPro": 99.71,
+            "firstType": "企业",
+            "name": "OpenAI反诉苹果窃密",
+            "startTime": 1795708800000,
+            "oldPoint": 17,
+            "pro": 1.08,
+            "hE": 54,
+            "tags": [
+              "苹果",
+              " OpenAI",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "8c566538c85b516710180875",
+            "img": "44.png",
+            "pointPro": 99.68,
+            "firstType": "社会",
+            "name": "美团、淘宝闪购全面取消超时扣款处罚",
+            "startTime": 1795622400000,
+            "oldPoint": 27,
+            "pro": 1.06,
+            "hE": 53,
+            "tags": [
+              "美团",
+              "淘宝闪购",
+              "骑手"
+            ]
+          },
+          {
+            "eventId": "otherEventId",
+            "name": "其他",
+            "hE": 256
+          }
+        ]
+      },
+      {
+        "time": "2026-12-01 02",
+        "sumH": 4560,
+        "info": [
+          {
+            "eventId": "a978642a82022c7610180862",
+            "img": "5.png",
+            "pointPro": 100,
+            "firstType": "娱乐",
+            "name": "电视剧《两京十五日》",
+            "startTime": 1795104000000,
+            "oldPoint": 0,
+            "pro": 33.36,
+            "hE": 1521,
+            "tags": [
+              "电视剧",
+              "《两京十五日》"
+            ]
+          },
+          {
+            "eventId": "676677a9cc12533d10180644",
+            "img": "1794275654403.png",
+            "pointPro": 99.96,
+            "firstType": "娱乐",
+            "name": "综艺《后会友期》",
+            "startTime": 1792598400000,
+            "oldPoint": 1,
+            "pro": 31.52,
+            "hE": 1437,
+            "tags": [
+              "芒果TV",
+              "综艺节目"
+            ]
+          },
+          {
+            "eventId": "4b917edeede4730410180793",
+            "img": "1.jpg",
+            "pointPro": 99.92,
+            "firstType": "企业",
+            "name": "爱奇艺退市警告",
+            "startTime": 1795017600000,
+            "oldPoint": 2,
+            "pro": 22.34,
+            "hE": 1018,
+            "tags": [
+              "爱奇艺",
+              "退市警告"
+            ]
+          },
+          {
+            "eventId": "9845334b3c31c92210180885",
+            "img": "22.png",
+            "pointPro": 99.88,
+            "firstType": "企业",
+            "name": "OpenAI反诉苹果窃密",
+            "startTime": 1795708800000,
+            "oldPoint": 8,
+            "pro": 2.02,
+            "hE": 92,
+            "tags": [
+              "苹果",
+              " OpenAI",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "375831dabe1a745410180912",
+            "img": "2.jpg",
+            "pointPro": 99.83,
+            "firstType": "企业",
+            "name": "2026中国企业500强发布",
+            "startTime": 1795968000000,
+            "oldPoint": 4,
+            "pro": 1.87,
+            "hE": 85,
+            "tags": [
+              "2026中国企业500强"
+            ]
+          },
+          {
+            "eventId": "908a814a625bb3c810180825",
+            "img": "11.png",
+            "pointPro": 99.79,
+            "firstType": "企业",
+            "name": "黄仁勋重返英伟达",
+            "startTime": 1795363200000,
+            "oldPoint": 5,
+            "pro": 1.7,
+            "hE": 78,
+            "tags": [
+              "黄仁勋",
+              "英伟达",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "4dcd3c3251d8ab6c10178799",
+            "img": "ScreenShot_2026-05-21_100430_708.png",
+            "pointPro": 99.75,
+            "firstType": "体育",
+            "name": " 2026“苏超”开赛",
+            "startTime": 1775836800000,
+            "oldPoint": 28,
+            "pro": 1.68,
+            "hE": 77,
+            "tags": [
+              "苏超",
+              "足球"
+            ]
+          },
+          {
+            "eventId": "7662ced4d6db3ee510180914",
+            "img": "4.jpg",
+            "pointPro": 99.71,
+            "firstType": "社会",
+            "name": "张雪计划年底给所有员工发1瓶茅台",
+            "startTime": 1795968000000,
+            "oldPoint": 6,
+            "pro": 1.64,
+            "hE": 75,
+            "tags": [
+              "张雪",
+              "茅台",
+              "员工福利"
+            ]
+          },
+          {
+            "eventId": "dcbb804a07d888b210180840",
+            "img": "22.png",
+            "pointPro": 99.67,
+            "firstType": "企业",
+            "name": "小米发布第三季度财报 营收超千亿元",
+            "startTime": 1795449600000,
+            "oldPoint": 19,
+            "pro": 1.52,
+            "hE": 69,
+            "tags": [
+              "小米",
+              "财报"
+            ]
+          },
+          {
+            "eventId": "aa51a62d5e9cbac510180856",
+            "img": "66.jpg",
+            "pointPro": 99.63,
+            "firstType": "娱乐",
+            "name": "电视剧《今天是太阳雨》",
+            "startTime": 1793894400000,
+            "oldPoint": 15,
+            "pro": 1.07,
+            "hE": 49,
+            "tags": [
+              "电视剧",
+              "《今天是太阳雨》"
+            ]
+          },
+          {
+            "eventId": "otherEventId",
+            "name": "其他",
+            "hE": 59
+          }
+        ]
+      }
+    ]
+  },
+  "message": "操作成功",
+  "state": true
+}
