@@ -1,0 +1,3083 @@
+{
+  "code": "200",
+  "data": {
+    "dayHotSum": 261463,
+    "dayHotLevel": "中等",
+    "rankDay": [
+      {
+        "time": "2026-11-28",
+        "sumH": 482412,
+        "info": [
+          {
+            "eventId": "676677a9cc12533d10180644",
+            "img": "1794275654403.png",
+            "pointPro": 100,
+            "firstType": "娱乐",
+            "name": "综艺《后会友期》",
+            "startTime": 1792598400000,
+            "oldPoint": 0,
+            "pro": 33.22,
+            "hE": 160254,
+            "tags": [
+              "芒果TV",
+              "综艺节目"
+            ]
+          },
+          {
+            "eventId": "a978642a82022c7610180862",
+            "img": "5.png",
+            "pointPro": 99.99,
+            "firstType": "娱乐",
+            "name": "电视剧《两京十五日》",
+            "startTime": 1795104000000,
+            "oldPoint": 0,
+            "pro": 14.25,
+            "hE": 68734,
+            "tags": [
+              "电视剧",
+              "《两京十五日》"
+            ]
+          },
+          {
+            "eventId": "28633489c94733b510180835",
+            "img": "4.jpg",
+            "pointPro": 99.98,
+            "firstType": "社会",
+            "name": "神舟24号发射圆满成功",
+            "startTime": 1795449600000,
+            "oldPoint": 0,
+            "pro": 10.99,
+            "hE": 53004,
+            "tags": [
+              "神舟二十四号"
+            ]
+          },
+          {
+            "eventId": "ca27e66d33bcda7b10180758",
+            "img": "1794887894738.png",
+            "pointPro": 99.96,
+            "firstType": "政务",
+            "name": "2026 APEC深圳峰会",
+            "startTime": 1794758400000,
+            "oldPoint": 0,
+            "pro": 8.21,
+            "hE": 39618,
+            "tags": [
+              "APEC会议"
+            ]
+          },
+          {
+            "eventId": "b3a90dc00725a8c210180884",
+            "img": "11.png",
+            "pointPro": 99.95,
+            "firstType": "国际",
+            "name": "日本长崎核爆资料馆启动把南京大屠杀改称“南京事件”",
+            "startTime": 1795708800000,
+            "oldPoint": 0,
+            "pro": 4.6,
+            "hE": 22179,
+            "tags": [
+              "南京大屠杀",
+              "日本"
+            ]
+          },
+          {
+            "eventId": "e511e4a04db8c75410180892",
+            "img": "77.png",
+            "pointPro": 99.94,
+            "firstType": "企业",
+            "name": "董明珠现场发火魏建军解围",
+            "startTime": 1795622400000,
+            "oldPoint": 0,
+            "pro": 4,
+            "hE": 19311,
+            "tags": [
+              "董明珠"
+            ]
+          },
+          {
+            "eventId": "529c15b4824de52a10180948",
+            "img": "ScreenShot_2026-12-02_170723_639.png",
+            "pointPro": 99.93,
+            "firstType": "企业",
+            "name": "11月华为乾崑生态大会",
+            "startTime": 1795104000000,
+            "oldPoint": 0,
+            "pro": 3.37,
+            "hE": 16241,
+            "tags": [
+              "华为",
+              "乾坤"
+            ]
+          },
+          {
+            "eventId": "7318c92dad8a182e10180886",
+            "img": "33.png",
+            "pointPro": 99.92,
+            "firstType": "企业",
+            "name": "新规落地小米电视开机仍有广告",
+            "startTime": 1795795200000,
+            "oldPoint": 0,
+            "pro": 2.63,
+            "hE": 12682,
+            "tags": [
+              "小米",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "6a364aaae540b3a210180869",
+            "img": "5.png",
+            "pointPro": 99.9,
+            "firstType": "企业",
+            "name": "三只松鼠致歉",
+            "startTime": 1795536000000,
+            "oldPoint": 0,
+            "pro": 2.12,
+            "hE": 10209,
+            "tags": [
+              "三只松鼠",
+              "致歉",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "9845334b3c31c92210180885",
+            "img": "22.png",
+            "pointPro": 99.89,
+            "firstType": "企业",
+            "name": "OpenAI反诉苹果窃密",
+            "startTime": 1795708800000,
+            "oldPoint": 0,
+            "pro": 1.88,
+            "hE": 9073,
+            "tags": [
+              "苹果",
+              " OpenAI",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "otherEventId",
+            "name": "其他",
+            "hE": 71107
+          }
+        ]
+      },
+      {
+        "time": "2026-11-29",
+        "sumH": 328223,
+        "info": [
+          {
+            "eventId": "676677a9cc12533d10180644",
+            "img": "1794275654403.png",
+            "pointPro": 100,
+            "firstType": "娱乐",
+            "name": "综艺《后会友期》",
+            "startTime": 1792598400000,
+            "oldPoint": 0,
+            "pro": 34.91,
+            "hE": 114576,
+            "tags": [
+              "芒果TV",
+              "综艺节目"
+            ]
+          },
+          {
+            "eventId": "a978642a82022c7610180862",
+            "img": "5.png",
+            "pointPro": 99.99,
+            "firstType": "娱乐",
+            "name": "电视剧《两京十五日》",
+            "startTime": 1795104000000,
+            "oldPoint": 1,
+            "pro": 20.39,
+            "hE": 66936,
+            "tags": [
+              "电视剧",
+              "《两京十五日》"
+            ]
+          },
+          {
+            "eventId": "28633489c94733b510180835",
+            "img": "4.jpg",
+            "pointPro": 99.98,
+            "firstType": "社会",
+            "name": "神舟24号发射圆满成功",
+            "startTime": 1795449600000,
+            "oldPoint": 2,
+            "pro": 4.8,
+            "hE": 15742,
+            "tags": [
+              "神舟二十四号"
+            ]
+          },
+          {
+            "eventId": "ca27e66d33bcda7b10180758",
+            "img": "1794887894738.png",
+            "pointPro": 99.96,
+            "firstType": "政务",
+            "name": "2026 APEC深圳峰会",
+            "startTime": 1794758400000,
+            "oldPoint": 3,
+            "pro": 4.09,
+            "hE": 13441,
+            "tags": [
+              "APEC会议"
+            ]
+          },
+          {
+            "eventId": "b3a90dc00725a8c210180884",
+            "img": "11.png",
+            "pointPro": 99.95,
+            "firstType": "国际",
+            "name": "日本长崎核爆资料馆启动把南京大屠杀改称“南京事件”",
+            "startTime": 1795708800000,
+            "oldPoint": 4,
+            "pro": 3.13,
+            "hE": 10273,
+            "tags": [
+              "南京大屠杀",
+              "日本"
+            ]
+          },
+          {
+            "eventId": "aa51a62d5e9cbac510180856",
+            "img": "66.jpg",
+            "pointPro": 99.94,
+            "firstType": "娱乐",
+            "name": "电视剧《今天是太阳雨》",
+            "startTime": 1793894400000,
+            "oldPoint": 17,
+            "pro": 2.99,
+            "hE": 9830,
+            "tags": [
+              "电视剧",
+              "《今天是太阳雨》"
+            ]
+          },
+          {
+            "eventId": "473be5099d5da08a10180891",
+            "img": "66.png",
+            "pointPro": 99.93,
+            "firstType": "社会",
+            "name": "女生捡十四万戒指归还后酬谢纠纷",
+            "startTime": 1795708800000,
+            "oldPoint": 52,
+            "pro": 2.87,
+            "hE": 9435,
+            "tags": [
+              "迪士尼",
+              "民事纠纷"
+            ]
+          },
+          {
+            "eventId": "529c15b4824de52a10180948",
+            "img": "ScreenShot_2026-12-02_170723_639.png",
+            "pointPro": 99.92,
+            "firstType": "企业",
+            "name": "11月华为乾崑生态大会",
+            "startTime": 1795104000000,
+            "oldPoint": 6,
+            "pro": 2.53,
+            "hE": 8316,
+            "tags": [
+              "华为",
+              "乾坤"
+            ]
+          },
+          {
+            "eventId": "4b917edeede4730410180793",
+            "img": "1.jpg",
+            "pointPro": 99.9,
+            "firstType": "企业",
+            "name": "爱奇艺退市警告",
+            "startTime": 1795017600000,
+            "oldPoint": 13,
+            "pro": 2.34,
+            "hE": 7672,
+            "tags": [
+              "爱奇艺",
+              "退市警告"
+            ]
+          },
+          {
+            "eventId": "908a814a625bb3c810180825",
+            "img": "11.png",
+            "pointPro": 99.89,
+            "firstType": "企业",
+            "name": "黄仁勋重返英伟达",
+            "startTime": 1795363200000,
+            "oldPoint": 10,
+            "pro": 2.3,
+            "hE": 7541,
+            "tags": [
+              "黄仁勋",
+              "英伟达",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "otherEventId",
+            "name": "其他",
+            "hE": 64461
+          }
+        ]
+      },
+      {
+        "time": "2026-11-30",
+        "sumH": 972272,
+        "info": [
+          {
+            "eventId": "dc91171b55594b9110180918",
+            "img": "22.png",
+            "pointPro": 100,
+            "firstType": "社会",
+            "name": "神舟二十三号3名航天员平安抵京",
+            "startTime": 1795968000000,
+            "oldPoint": 18,
+            "pro": 21.5,
+            "hE": 209034,
+            "tags": [
+              "神舟二十三号",
+              "航天"
+            ]
+          },
+          {
+            "eventId": "676677a9cc12533d10180644",
+            "img": "1794275654403.png",
+            "pointPro": 99.99,
+            "firstType": "娱乐",
+            "name": "综艺《后会友期》",
+            "startTime": 1792598400000,
+            "oldPoint": 0,
+            "pro": 16.59,
+            "hE": 161305,
+            "tags": [
+              "芒果TV",
+              "综艺节目"
+            ]
+          },
+          {
+            "eventId": "a4e33426e78c2e3c10180925",
+            "img": "fmg7OV5dA.png",
+            "pointPro": 99.98,
+            "firstType": "国际",
+            "name": "第21届非遗大会开幕",
+            "startTime": 1795968000000,
+            "oldPoint": 21,
+            "pro": 8.02,
+            "hE": 78003,
+            "tags": [
+              "非遗",
+              "大会"
+            ]
+          },
+          {
+            "eventId": "a978642a82022c7610180862",
+            "img": "5.png",
+            "pointPro": 99.97,
+            "firstType": "娱乐",
+            "name": "电视剧《两京十五日》",
+            "startTime": 1795104000000,
+            "oldPoint": 1,
+            "pro": 7.98,
+            "hE": 77560,
+            "tags": [
+              "电视剧",
+              "《两京十五日》"
+            ]
+          },
+          {
+            "eventId": "375831dabe1a745410180912",
+            "img": "2.jpg",
+            "pointPro": 99.96,
+            "firstType": "企业",
+            "name": "2026中国企业500强发布",
+            "startTime": 1795968000000,
+            "oldPoint": 83,
+            "pro": 7.07,
+            "hE": 68731,
+            "tags": [
+              "2026中国企业500强"
+            ]
+          },
+          {
+            "eventId": "7662ced4d6db3ee510180914",
+            "img": "4.jpg",
+            "pointPro": 99.95,
+            "firstType": "社会",
+            "name": "张雪计划年底给所有员工发1瓶茅台",
+            "startTime": 1795968000000,
+            "oldPoint": 86,
+            "pro": 5.64,
+            "hE": 54881,
+            "tags": [
+              "张雪",
+              "茅台",
+              "员工福利"
+            ]
+          },
+          {
+            "eventId": "96e682152d66ba2010180917",
+            "img": "11.png",
+            "pointPro": 99.94,
+            "firstType": "国际",
+            "name": "金正恩将访华",
+            "startTime": 1795968000000,
+            "oldPoint": 87,
+            "pro": 4.85,
+            "hE": 47174,
+            "tags": [
+              "金正恩",
+              "访华"
+            ]
+          },
+          {
+            "eventId": "578cb8600300a6e310180911",
+            "img": "1.jpg",
+            "pointPro": 99.94,
+            "firstType": "企业",
+            "name": "华为被曝将发音频AI芯片",
+            "startTime": 1795968000000,
+            "oldPoint": 74,
+            "pro": 2.26,
+            "hE": 21954,
+            "tags": [
+              "华为",
+              "芯片",
+              "发布会"
+            ]
+          },
+          {
+            "eventId": "7318c92dad8a182e10180886",
+            "img": "33.png",
+            "pointPro": 99.93,
+            "firstType": "企业",
+            "name": "新规落地小米电视开机仍有广告",
+            "startTime": 1795795200000,
+            "oldPoint": 11,
+            "pro": 2.19,
+            "hE": 21312,
+            "tags": [
+              "小米",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "982b7c553167da2810180871",
+            "img": "1.jpg",
+            "pointPro": 99.92,
+            "firstType": "体育",
+            "name": "中国男篮周琦肘击对手遭驱逐",
+            "startTime": 1795622400000,
+            "oldPoint": 15,
+            "pro": 2.15,
+            "hE": 20930,
+            "tags": [
+              "周琦",
+              "中国男篮",
+              "犯规"
+            ]
+          },
+          {
+            "eventId": "otherEventId",
+            "name": "其他",
+            "hE": 211388
+          }
+        ]
+      },
+      {
+        "time": "2026-12-01",
+        "sumH": 1203693,
+        "info": [
+          {
+            "eventId": "78b36a50067d4e9c10180936",
+            "img": "11.png",
+            "pointPro": 100,
+            "firstType": "国际",
+            "name": "“中餐”申遗成功",
+            "startTime": 1796054400000,
+            "oldPoint": 110,
+            "pro": 17.58,
+            "hE": 211653,
+            "tags": [
+              "非遗",
+              "申遗"
+            ]
+          },
+          {
+            "eventId": "676677a9cc12533d10180644",
+            "img": "1794275654403.png",
+            "pointPro": 99.99,
+            "firstType": "娱乐",
+            "name": "综艺《后会友期》",
+            "startTime": 1792598400000,
+            "oldPoint": 1,
+            "pro": 10.22,
+            "hE": 122963,
+            "tags": [
+              "芒果TV",
+              "综艺节目"
+            ]
+          },
+          {
+            "eventId": "331d2da67ee844d010180927",
+            "img": "ScreenShot_2026-12-01_151124_477.png",
+            "pointPro": 99.98,
+            "firstType": "娱乐",
+            "name": "星光大赏首批阵容官宣",
+            "startTime": 1796054400000,
+            "oldPoint": 42,
+            "pro": 7.04,
+            "hE": 84721,
+            "tags": [
+              "星光大赏"
+            ]
+          },
+          {
+            "eventId": "ad57d9a757bd0de010180935",
+            "img": "1.jpg",
+            "pointPro": 99.97,
+            "firstType": "企业",
+            "name": "曝红果被约谈了",
+            "startTime": 1796054400000,
+            "oldPoint": 91,
+            "pro": 6.13,
+            "hE": 73810,
+            "tags": [
+              "红果",
+              "约谈",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "a978642a82022c7610180862",
+            "img": "5.png",
+            "pointPro": 99.96,
+            "firstType": "娱乐",
+            "name": "电视剧《两京十五日》",
+            "startTime": 1795104000000,
+            "oldPoint": 3,
+            "pro": 5.29,
+            "hE": 63722,
+            "tags": [
+              "电视剧",
+              "《两京十五日》"
+            ]
+          },
+          {
+            "eventId": "a4e33426e78c2e3c10180925",
+            "img": "fmg7OV5dA.png",
+            "pointPro": 99.95,
+            "firstType": "国际",
+            "name": "第21届非遗大会开幕",
+            "startTime": 1795968000000,
+            "oldPoint": 2,
+            "pro": 4.52,
+            "hE": 54355,
+            "tags": [
+              "非遗",
+              "大会"
+            ]
+          },
+          {
+            "eventId": "bc130b92aacad80a10180930",
+            "img": "1.jpg",
+            "pointPro": 99.94,
+            "firstType": "企业",
+            "name": "曝追觅业务停摆近两月，旗下MOVA商城停服",
+            "startTime": 1795968000000,
+            "oldPoint": 25,
+            "pro": 4.01,
+            "hE": 48225,
+            "tags": [
+              "追觅",
+              "停服",
+              "停摆",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "8b60ee9a10cb6b4b10180954",
+            "img": "6.jpg",
+            "pointPro": 99.93,
+            "firstType": "娱乐",
+            "name": "曝王耀庆已离婚",
+            "startTime": 1796054400000,
+            "oldPoint": 116,
+            "pro": 3.69,
+            "hE": 44431,
+            "tags": [
+              "王耀庆",
+              "离婚"
+            ]
+          },
+          {
+            "eventId": "e3a2c842a4a4050110180926",
+            "img": "ScreenShot_2026-12-01_150406_807.png",
+            "pointPro": 99.93,
+            "firstType": "社会",
+            "name": "41岁HIV感染者全网征婚想生子",
+            "startTime": 1796054400000,
+            "oldPoint": 115,
+            "pro": 3.62,
+            "hE": 43573,
+            "tags": [
+              "HIV"
+            ]
+          },
+          {
+            "eventId": "375831dabe1a745410180912",
+            "img": "2.jpg",
+            "pointPro": 99.92,
+            "firstType": "企业",
+            "name": "2026中国企业500强发布",
+            "startTime": 1795968000000,
+            "oldPoint": 4,
+            "pro": 2.89,
+            "hE": 34777,
+            "tags": [
+              "2026中国企业500强"
+            ]
+          },
+          {
+            "eventId": "otherEventId",
+            "name": "其他",
+            "hE": 421463
+          }
+        ]
+      },
+      {
+        "time": "2026-12-02",
+        "sumH": 1405671,
+        "info": [
+          {
+            "eventId": "867ca1d66e95b5e210180937",
+            "img": "22.png",
+            "pointPro": 100,
+            "firstType": "国际",
+            "name": "巴菲特去世",
+            "startTime": 1796054400000,
+            "oldPoint": 53,
+            "pro": 33.48,
+            "hE": 470670,
+            "tags": [
+              "巴菲特",
+              "去世"
+            ]
+          },
+          {
+            "eventId": "78b36a50067d4e9c10180936",
+            "img": "11.png",
+            "pointPro": 99.99,
+            "firstType": "国际",
+            "name": "“中餐”申遗成功",
+            "startTime": 1796054400000,
+            "oldPoint": 0,
+            "pro": 10.58,
+            "hE": 148728,
+            "tags": [
+              "非遗",
+              "申遗"
+            ]
+          },
+          {
+            "eventId": "573a22b5d59435d710180958",
+            "img": "33.png",
+            "pointPro": 99.98,
+            "firstType": "娱乐",
+            "name": "广电总局部署微短剧专项治理：降低“霸总”“重生”等内容占比",
+            "startTime": 1796054400000,
+            "oldPoint": 27,
+            "pro": 8.38,
+            "hE": 117838,
+            "tags": [
+              "广电总局",
+              "短剧"
+            ]
+          },
+          {
+            "eventId": "676677a9cc12533d10180644",
+            "img": "1794275654403.png",
+            "pointPro": 99.97,
+            "firstType": "娱乐",
+            "name": "综艺《后会友期》",
+            "startTime": 1792598400000,
+            "oldPoint": 1,
+            "pro": 7,
+            "hE": 98351,
+            "tags": [
+              "芒果TV",
+              "综艺节目"
+            ]
+          },
+          {
+            "eventId": "a978642a82022c7610180862",
+            "img": "5.png",
+            "pointPro": 99.96,
+            "firstType": "娱乐",
+            "name": "电视剧《两京十五日》",
+            "startTime": 1795104000000,
+            "oldPoint": 4,
+            "pro": 5.55,
+            "hE": 78072,
+            "tags": [
+              "电视剧",
+              "《两京十五日》"
+            ]
+          },
+          {
+            "eventId": "ad57d9a757bd0de010180935",
+            "img": "1.jpg",
+            "pointPro": 99.95,
+            "firstType": "企业",
+            "name": "曝红果被约谈了",
+            "startTime": 1796054400000,
+            "oldPoint": 3,
+            "pro": 3.78,
+            "hE": 53123,
+            "tags": [
+              "红果",
+              "约谈",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "8b5c489ac33a295410180959",
+            "img": "44.png",
+            "pointPro": 99.94,
+            "firstType": "企业",
+            "name": "中国特种化工集团正式组建",
+            "startTime": 1796140800000,
+            "oldPoint": 110,
+            "pro": 3.26,
+            "hE": 45892,
+            "tags": [
+              "央企"
+            ]
+          },
+          {
+            "eventId": "908a814a625bb3c810180825",
+            "img": "11.png",
+            "pointPro": 99.93,
+            "firstType": "企业",
+            "name": "黄仁勋重返英伟达",
+            "startTime": 1795363200000,
+            "oldPoint": 21,
+            "pro": 3.16,
+            "hE": 44387,
+            "tags": [
+              "黄仁勋",
+              "英伟达",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "175979b0da65ee7610180957",
+            "img": "22.png",
+            "pointPro": 99.92,
+            "firstType": "娱乐",
+            "name": "谢娜港风照被指AI换脸盗图 摄影师道歉删图",
+            "startTime": 1796140800000,
+            "oldPoint": 114,
+            "pro": 2.81,
+            "hE": 39480,
+            "tags": [
+              "谢娜",
+              "AI",
+              "盗图"
+            ]
+          },
+          {
+            "eventId": "81752b925999ab3d10180952",
+            "img": "4.jpg",
+            "pointPro": 99.92,
+            "firstType": "娱乐",
+            "name": "迈克尔凯恩去世",
+            "startTime": 1796140800000,
+            "oldPoint": 104,
+            "pro": 2.54,
+            "hE": 35734,
+            "tags": [
+              "迈克尔·凯恩",
+              "去世"
+            ]
+          },
+          {
+            "eventId": "otherEventId",
+            "name": "其他",
+            "hE": 273396
+          }
+        ]
+      },
+      {
+        "time": "2026-12-03",
+        "sumH": 979903,
+        "info": [
+          {
+            "eventId": "676677a9cc12533d10180644",
+            "img": "1794275654403.png",
+            "pointPro": 100,
+            "firstType": "娱乐",
+            "name": "综艺《后会友期》",
+            "startTime": 1792598400000,
+            "oldPoint": 3,
+            "pro": 33.63,
+            "hE": 329534,
+            "tags": [
+              "芒果TV",
+              "综艺节目"
+            ]
+          },
+          {
+            "eventId": "78b36a50067d4e9c10180936",
+            "img": "11.png",
+            "pointPro": 99.99,
+            "firstType": "国际",
+            "name": "“中餐”申遗成功",
+            "startTime": 1796054400000,
+            "oldPoint": 1,
+            "pro": 6.24,
+            "hE": 61153,
+            "tags": [
+              "非遗",
+              "申遗"
+            ]
+          },
+          {
+            "eventId": "a978642a82022c7610180862",
+            "img": "5.png",
+            "pointPro": 99.98,
+            "firstType": "娱乐",
+            "name": "电视剧《两京十五日》",
+            "startTime": 1795104000000,
+            "oldPoint": 4,
+            "pro": 4.74,
+            "hE": 46400,
+            "tags": [
+              "电视剧",
+              "《两京十五日》"
+            ]
+          },
+          {
+            "eventId": "8b5c489ac33a295410180959",
+            "img": "44.png",
+            "pointPro": 99.97,
+            "firstType": "企业",
+            "name": "中国特种化工集团正式组建",
+            "startTime": 1796140800000,
+            "oldPoint": 6,
+            "pro": 4.67,
+            "hE": 45732,
+            "tags": [
+              "央企"
+            ]
+          },
+          {
+            "eventId": "451305bb1b6e7e9a10180979",
+            "img": "22.png",
+            "pointPro": 99.96,
+            "firstType": "企业",
+            "name": "黄仁勋现身英伟达GTC大会",
+            "startTime": 1796140800000,
+            "oldPoint": 17,
+            "pro": 4.09,
+            "hE": 40038,
+            "tags": [
+              "黄仁勋",
+              "英伟达"
+            ]
+          },
+          {
+            "eventId": "908a814a625bb3c810180825",
+            "img": "11.png",
+            "pointPro": 99.95,
+            "firstType": "企业",
+            "name": "黄仁勋重返英伟达",
+            "startTime": 1795363200000,
+            "oldPoint": 7,
+            "pro": 4.07,
+            "hE": 39886,
+            "tags": [
+              "黄仁勋",
+              "英伟达",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "175979b0da65ee7610180957",
+            "img": "22.png",
+            "pointPro": 99.94,
+            "firstType": "娱乐",
+            "name": "谢娜港风照被指AI换脸盗图 摄影师道歉删图",
+            "startTime": 1796140800000,
+            "oldPoint": 8,
+            "pro": 3.73,
+            "hE": 36514,
+            "tags": [
+              "谢娜",
+              "AI",
+              "盗图"
+            ]
+          },
+          {
+            "eventId": "573a22b5d59435d710180958",
+            "img": "33.png",
+            "pointPro": 99.94,
+            "firstType": "娱乐",
+            "name": "广电总局部署微短剧专项治理：降低“霸总”“重生”等内容占比",
+            "startTime": 1796054400000,
+            "oldPoint": 2,
+            "pro": 3.52,
+            "hE": 34541,
+            "tags": [
+              "广电总局",
+              "短剧"
+            ]
+          },
+          {
+            "eventId": "204d9a97244621b410180976",
+            "img": "5.jpg",
+            "pointPro": 99.93,
+            "firstType": "企业",
+            "name": "央视披露中国人形机器兵",
+            "startTime": 1796227200000,
+            "oldPoint": 113,
+            "pro": 2.66,
+            "hE": 26076,
+            "tags": [
+              "人形机器兵",
+              "央视曝光"
+            ]
+          },
+          {
+            "eventId": "ad57d9a757bd0de010180935",
+            "img": "1.jpg",
+            "pointPro": 99.92,
+            "firstType": "企业",
+            "name": "曝红果被约谈了",
+            "startTime": 1796054400000,
+            "oldPoint": 5,
+            "pro": 2.64,
+            "hE": 25861,
+            "tags": [
+              "红果",
+              "约谈",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "otherEventId",
+            "name": "其他",
+            "hE": 294168
+          }
+        ]
+      },
+      {
+        "time": "2026-12-04",
+        "sumH": 705622,
+        "info": [
+          {
+            "eventId": "676677a9cc12533d10180644",
+            "img": "1794275654403.png",
+            "pointPro": 100,
+            "firstType": "娱乐",
+            "name": "综艺《后会友期》",
+            "startTime": 1792598400000,
+            "oldPoint": 0,
+            "pro": 27.78,
+            "hE": 196054,
+            "tags": [
+              "芒果TV",
+              "综艺节目"
+            ]
+          },
+          {
+            "eventId": "a978642a82022c7610180862",
+            "img": "5.png",
+            "pointPro": 99.99,
+            "firstType": "娱乐",
+            "name": "电视剧《两京十五日》",
+            "startTime": 1795104000000,
+            "oldPoint": 2,
+            "pro": 9.29,
+            "hE": 65530,
+            "tags": [
+              "电视剧",
+              "《两京十五日》"
+            ]
+          },
+          {
+            "eventId": "908a814a625bb3c810180825",
+            "img": "11.png",
+            "pointPro": 99.98,
+            "firstType": "企业",
+            "name": "黄仁勋重返英伟达",
+            "startTime": 1795363200000,
+            "oldPoint": 5,
+            "pro": 7.46,
+            "hE": 52667,
+            "tags": [
+              "黄仁勋",
+              "英伟达",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "78b36a50067d4e9c10180936",
+            "img": "11.png",
+            "pointPro": 99.97,
+            "firstType": "国际",
+            "name": "“中餐”申遗成功",
+            "startTime": 1796054400000,
+            "oldPoint": 1,
+            "pro": 6.87,
+            "hE": 48457,
+            "tags": [
+              "非遗",
+              "申遗"
+            ]
+          },
+          {
+            "eventId": "193a1c3215224a9510180983",
+            "img": "ScreenShot_2026-12-04_143006_923.png",
+            "pointPro": 99.96,
+            "firstType": "社会",
+            "name": "蔡天凤案宣判",
+            "startTime": 1796313600000,
+            "oldPoint": 115,
+            "pro": 6.07,
+            "hE": 42826,
+            "tags": [
+              "蔡天凤",
+              "香港"
+            ]
+          },
+          {
+            "eventId": "31196ea613031b0010180970",
+            "img": "ScreenShot_2026-12-03_175043_299.png",
+            "pointPro": 99.95,
+            "firstType": "社会",
+            "name": "颜宁团队Nature论文被指篡改数据",
+            "startTime": 1796227200000,
+            "oldPoint": 18,
+            "pro": 5.82,
+            "hE": 41046,
+            "tags": [
+              "颜宁",
+              "论文"
+            ]
+          },
+          {
+            "eventId": "3643e93a72859a0a10180997",
+            "img": "6.jpg",
+            "pointPro": 99.94,
+            "firstType": "企业",
+            "name": "微信禁止账号多开",
+            "startTime": 1796227200000,
+            "oldPoint": 26,
+            "pro": 5.67,
+            "hE": 40043,
+            "tags": [
+              "微信",
+              "外挂",
+              "禁止"
+            ]
+          },
+          {
+            "eventId": "0de6eb459921e6e010180995",
+            "img": "4.jpg",
+            "pointPro": 99.93,
+            "firstType": "国际",
+            "name": "俄罗斯核中心事故致5人死亡",
+            "startTime": 1796313600000,
+            "oldPoint": 120,
+            "pro": 3.19,
+            "hE": 22521,
+            "tags": [
+              "核研究所",
+              "事故",
+              "俄罗斯"
+            ]
+          },
+          {
+            "eventId": "e52030e99a40946410180987",
+            "img": "ScreenShot_2026-12-04_160305_132.png",
+            "pointPro": 99.92,
+            "firstType": "企业",
+            "name": "梁文锋身价近1.1万亿",
+            "startTime": 1796313600000,
+            "oldPoint": 62,
+            "pro": 3.03,
+            "hE": 21378,
+            "tags": [
+              "梁文锋",
+              "deepseek"
+            ]
+          },
+          {
+            "eventId": "6332025a40a62a3110180950",
+            "img": "2.jpg",
+            "pointPro": 99.91,
+            "firstType": "违法犯罪",
+            "name": "24岁女主播深夜遭人入室杀害",
+            "startTime": 1796054400000,
+            "oldPoint": 67,
+            "pro": 2.56,
+            "hE": 18084,
+            "tags": [
+              "主播",
+              "长沙",
+              "杀害"
+            ]
+          },
+          {
+            "eventId": "otherEventId",
+            "name": "其他",
+            "hE": 157016
+          }
+        ]
+      }
+    ],
+    "rankHour": [
+      {
+        "time": "2026-12-05 11",
+        "sumH": 18606,
+        "info": [
+          {
+            "eventId": "676677a9cc12533d10180644",
+            "img": "1794275654403.png",
+            "pointPro": 100,
+            "firstType": "娱乐",
+            "name": "综艺《后会友期》",
+            "startTime": 1792598400000,
+            "oldPoint": 0,
+            "pro": 39.11,
+            "hE": 7275,
+            "tags": [
+              "芒果TV",
+              "综艺节目"
+            ]
+          },
+          {
+            "eventId": "78b36a50067d4e9c10180936",
+            "img": "11.png",
+            "pointPro": 99.98,
+            "firstType": "国际",
+            "name": "“中餐”申遗成功",
+            "startTime": 1796054400000,
+            "oldPoint": 0,
+            "pro": 10.78,
+            "hE": 2006,
+            "tags": [
+              "非遗",
+              "申遗"
+            ]
+          },
+          {
+            "eventId": "908a814a625bb3c810180825",
+            "img": "11.png",
+            "pointPro": 99.97,
+            "firstType": "企业",
+            "name": "黄仁勋重返英伟达",
+            "startTime": 1795363200000,
+            "oldPoint": 0,
+            "pro": 9.55,
+            "hE": 1776,
+            "tags": [
+              "黄仁勋",
+              "英伟达",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "a978642a82022c7610180862",
+            "img": "5.png",
+            "pointPro": 99.95,
+            "firstType": "娱乐",
+            "name": "电视剧《两京十五日》",
+            "startTime": 1795104000000,
+            "oldPoint": 0,
+            "pro": 8.14,
+            "hE": 1514,
+            "tags": [
+              "电视剧",
+              "《两京十五日》"
+            ]
+          },
+          {
+            "eventId": "ca27e66d33bcda7b10180758",
+            "img": "1794887894738.png",
+            "pointPro": 99.93,
+            "firstType": "政务",
+            "name": "2026 APEC深圳峰会",
+            "startTime": 1794758400000,
+            "oldPoint": 0,
+            "pro": 5.24,
+            "hE": 975,
+            "tags": [
+              "APEC会议"
+            ]
+          },
+          {
+            "eventId": "8c847a12a6a1e8e410180972",
+            "img": "1.jpg",
+            "pointPro": 99.91,
+            "firstType": "企业",
+            "name": "转转就5090显卡回收道歉",
+            "startTime": 1796054400000,
+            "oldPoint": 0,
+            "pro": 2.47,
+            "hE": 460,
+            "tags": [
+              "转转",
+              "道歉",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "193a1c3215224a9510180983",
+            "img": "ScreenShot_2026-12-04_143006_923.png",
+            "pointPro": 99.9,
+            "firstType": "社会",
+            "name": "蔡天凤案宣判",
+            "startTime": 1796313600000,
+            "oldPoint": 0,
+            "pro": 2.16,
+            "hE": 402,
+            "tags": [
+              "蔡天凤",
+              "香港"
+            ]
+          },
+          {
+            "eventId": "a4e33426e78c2e3c10180925",
+            "img": "fmg7OV5dA.png",
+            "pointPro": 99.88,
+            "firstType": "国际",
+            "name": "第21届非遗大会开幕",
+            "startTime": 1795968000000,
+            "oldPoint": 0,
+            "pro": 1.99,
+            "hE": 371,
+            "tags": [
+              "非遗",
+              "大会"
+            ]
+          },
+          {
+            "eventId": "573a22b5d59435d710180958",
+            "img": "33.png",
+            "pointPro": 99.86,
+            "firstType": "娱乐",
+            "name": "广电总局部署微短剧专项治理：降低“霸总”“重生”等内容占比",
+            "startTime": 1796054400000,
+            "oldPoint": 0,
+            "pro": 1.79,
+            "hE": 334,
+            "tags": [
+              "广电总局",
+              "短剧"
+            ]
+          },
+          {
+            "eventId": "e4d396a2943ed55310180969",
+            "img": "ScreenShot_2026-12-03_173540_022.png",
+            "pointPro": 99.84,
+            "firstType": "社会",
+            "name": "槟榔行业停收风波",
+            "startTime": 1795968000000,
+            "oldPoint": 0,
+            "pro": 1.49,
+            "hE": 278,
+            "tags": [
+              "槟榔"
+            ]
+          },
+          {
+            "eventId": "otherEventId",
+            "name": "其他",
+            "hE": 3215
+          }
+        ]
+      },
+      {
+        "time": "2026-12-05 12",
+        "sumH": 12518,
+        "info": [
+          {
+            "eventId": "676677a9cc12533d10180644",
+            "img": "1794275654403.png",
+            "pointPro": 100,
+            "firstType": "娱乐",
+            "name": "综艺《后会友期》",
+            "startTime": 1792598400000,
+            "oldPoint": 0,
+            "pro": 31.44,
+            "hE": 3936,
+            "tags": [
+              "芒果TV",
+              "综艺节目"
+            ]
+          },
+          {
+            "eventId": "a978642a82022c7610180862",
+            "img": "5.png",
+            "pointPro": 99.98,
+            "firstType": "娱乐",
+            "name": "电视剧《两京十五日》",
+            "startTime": 1795104000000,
+            "oldPoint": 3,
+            "pro": 15.79,
+            "hE": 1977,
+            "tags": [
+              "电视剧",
+              "《两京十五日》"
+            ]
+          },
+          {
+            "eventId": "78b36a50067d4e9c10180936",
+            "img": "11.png",
+            "pointPro": 99.96,
+            "firstType": "国际",
+            "name": "“中餐”申遗成功",
+            "startTime": 1796054400000,
+            "oldPoint": 1,
+            "pro": 10.99,
+            "hE": 1375,
+            "tags": [
+              "非遗",
+              "申遗"
+            ]
+          },
+          {
+            "eventId": "908a814a625bb3c810180825",
+            "img": "11.png",
+            "pointPro": 99.93,
+            "firstType": "企业",
+            "name": "黄仁勋重返英伟达",
+            "startTime": 1795363200000,
+            "oldPoint": 2,
+            "pro": 7.64,
+            "hE": 957,
+            "tags": [
+              "黄仁勋",
+              "英伟达",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "193a1c3215224a9510180983",
+            "img": "ScreenShot_2026-12-04_143006_923.png",
+            "pointPro": 99.91,
+            "firstType": "社会",
+            "name": "蔡天凤案宣判",
+            "startTime": 1796313600000,
+            "oldPoint": 6,
+            "pro": 5.38,
+            "hE": 674,
+            "tags": [
+              "蔡天凤",
+              "香港"
+            ]
+          },
+          {
+            "eventId": "ad57d9a757bd0de010180935",
+            "img": "1.jpg",
+            "pointPro": 99.89,
+            "firstType": "企业",
+            "name": "曝红果被约谈了",
+            "startTime": 1796054400000,
+            "oldPoint": 17,
+            "pro": 3.97,
+            "hE": 497,
+            "tags": [
+              "红果",
+              "约谈",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "573a22b5d59435d710180958",
+            "img": "33.png",
+            "pointPro": 99.87,
+            "firstType": "娱乐",
+            "name": "广电总局部署微短剧专项治理：降低“霸总”“重生”等内容占比",
+            "startTime": 1796054400000,
+            "oldPoint": 8,
+            "pro": 3.85,
+            "hE": 482,
+            "tags": [
+              "广电总局",
+              "短剧"
+            ]
+          },
+          {
+            "eventId": "bcd4b44591b2789110180978",
+            "img": "11.png",
+            "pointPro": 99.84,
+            "firstType": "企业",
+            "name": "红果下架女尊剧",
+            "startTime": 1796227200000,
+            "oldPoint": 43,
+            "pro": 3.67,
+            "hE": 460,
+            "tags": [
+              "红果",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "ca27e66d33bcda7b10180758",
+            "img": "1794887894738.png",
+            "pointPro": 99.82,
+            "firstType": "政务",
+            "name": "2026 APEC深圳峰会",
+            "startTime": 1794758400000,
+            "oldPoint": 4,
+            "pro": 2.24,
+            "hE": 280,
+            "tags": [
+              "APEC会议"
+            ]
+          },
+          {
+            "eventId": "8c847a12a6a1e8e410180972",
+            "img": "1.jpg",
+            "pointPro": 99.8,
+            "firstType": "企业",
+            "name": "转转就5090显卡回收道歉",
+            "startTime": 1796054400000,
+            "oldPoint": 5,
+            "pro": 1.84,
+            "hE": 231,
+            "tags": [
+              "转转",
+              "道歉",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "otherEventId",
+            "name": "其他",
+            "hE": 1649
+          }
+        ]
+      },
+      {
+        "time": "2026-12-05 13",
+        "sumH": 9093,
+        "info": [
+          {
+            "eventId": "676677a9cc12533d10180644",
+            "img": "1794275654403.png",
+            "pointPro": 100,
+            "firstType": "娱乐",
+            "name": "综艺《后会友期》",
+            "startTime": 1792598400000,
+            "oldPoint": 0,
+            "pro": 33.25,
+            "hE": 3022,
+            "tags": [
+              "芒果TV",
+              "综艺节目"
+            ]
+          },
+          {
+            "eventId": "908a814a625bb3c810180825",
+            "img": "11.png",
+            "pointPro": 99.98,
+            "firstType": "企业",
+            "name": "黄仁勋重返英伟达",
+            "startTime": 1795363200000,
+            "oldPoint": 3,
+            "pro": 15.2,
+            "hE": 1382,
+            "tags": [
+              "黄仁勋",
+              "英伟达",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "a978642a82022c7610180862",
+            "img": "5.png",
+            "pointPro": 99.96,
+            "firstType": "娱乐",
+            "name": "电视剧《两京十五日》",
+            "startTime": 1795104000000,
+            "oldPoint": 1,
+            "pro": 13.52,
+            "hE": 1230,
+            "tags": [
+              "电视剧",
+              "《两京十五日》"
+            ]
+          },
+          {
+            "eventId": "78b36a50067d4e9c10180936",
+            "img": "11.png",
+            "pointPro": 99.93,
+            "firstType": "国际",
+            "name": "“中餐”申遗成功",
+            "startTime": 1796054400000,
+            "oldPoint": 2,
+            "pro": 12.18,
+            "hE": 1108,
+            "tags": [
+              "非遗",
+              "申遗"
+            ]
+          },
+          {
+            "eventId": "193a1c3215224a9510180983",
+            "img": "ScreenShot_2026-12-04_143006_923.png",
+            "pointPro": 99.91,
+            "firstType": "社会",
+            "name": "蔡天凤案宣判",
+            "startTime": 1796313600000,
+            "oldPoint": 4,
+            "pro": 3.52,
+            "hE": 320,
+            "tags": [
+              "蔡天凤",
+              "香港"
+            ]
+          },
+          {
+            "eventId": "418a33aa090a695410180996",
+            "img": "5.jpg",
+            "pointPro": 99.89,
+            "firstType": "企业",
+            "name": "九阳股份否认收购腾讯阿里",
+            "startTime": 1796313600000,
+            "oldPoint": 32,
+            "pro": 1.73,
+            "hE": 157,
+            "tags": [
+              "九阳豆浆",
+              "收购",
+              "否认"
+            ]
+          },
+          {
+            "eventId": "2e230a1ab329e34210180909",
+            "pointPro": 99.87,
+            "firstType": "企业",
+            "name": "曝黄仁勋曾登门请教DeepSeek团队",
+            "startTime": 1795968000000,
+            "oldPoint": 17,
+            "pro": 1.62,
+            "hE": 148,
+            "tags": [
+              "黄仁勋",
+              "deepseek"
+            ]
+          },
+          {
+            "eventId": "8b5c489ac33a295410180959",
+            "img": "44.png",
+            "pointPro": 99.85,
+            "firstType": "企业",
+            "name": "中国特种化工集团正式组建",
+            "startTime": 1796140800000,
+            "oldPoint": 44,
+            "pro": 1.5,
+            "hE": 136,
+            "tags": [
+              "央企"
+            ]
+          },
+          {
+            "eventId": "ad5445166694aeb810180897",
+            "img": "22.png",
+            "pointPro": 99.83,
+            "firstType": "企业",
+            "name": "雅迪副总裁送外卖",
+            "startTime": 1795622400000,
+            "oldPoint": 42,
+            "pro": 1.41,
+            "hE": 129,
+            "tags": [
+              "雅迪"
+            ]
+          },
+          {
+            "eventId": "8c847a12a6a1e8e410180972",
+            "img": "1.jpg",
+            "pointPro": 99.8,
+            "firstType": "企业",
+            "name": "转转就5090显卡回收道歉",
+            "startTime": 1796054400000,
+            "oldPoint": 9,
+            "pro": 1.28,
+            "hE": 116,
+            "tags": [
+              "转转",
+              "道歉",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "otherEventId",
+            "name": "其他",
+            "hE": 1345
+          }
+        ]
+      },
+      {
+        "time": "2026-12-05 14",
+        "sumH": 9267,
+        "info": [
+          {
+            "eventId": "676677a9cc12533d10180644",
+            "img": "1794275654403.png",
+            "pointPro": 100,
+            "firstType": "娱乐",
+            "name": "综艺《后会友期》",
+            "startTime": 1792598400000,
+            "oldPoint": 0,
+            "pro": 21.79,
+            "hE": 2019,
+            "tags": [
+              "芒果TV",
+              "综艺节目"
+            ]
+          },
+          {
+            "eventId": "a978642a82022c7610180862",
+            "img": "5.png",
+            "pointPro": 99.98,
+            "firstType": "娱乐",
+            "name": "电视剧《两京十五日》",
+            "startTime": 1795104000000,
+            "oldPoint": 2,
+            "pro": 20.12,
+            "hE": 1864,
+            "tags": [
+              "电视剧",
+              "《两京十五日》"
+            ]
+          },
+          {
+            "eventId": "a4e33426e78c2e3c10180925",
+            "img": "fmg7OV5dA.png",
+            "pointPro": 99.95,
+            "firstType": "国际",
+            "name": "第21届非遗大会开幕",
+            "startTime": 1795968000000,
+            "oldPoint": 19,
+            "pro": 9.61,
+            "hE": 891,
+            "tags": [
+              "非遗",
+              "大会"
+            ]
+          },
+          {
+            "eventId": "78b36a50067d4e9c10180936",
+            "img": "11.png",
+            "pointPro": 99.93,
+            "firstType": "国际",
+            "name": "“中餐”申遗成功",
+            "startTime": 1796054400000,
+            "oldPoint": 3,
+            "pro": 9.19,
+            "hE": 851,
+            "tags": [
+              "非遗",
+              "申遗"
+            ]
+          },
+          {
+            "eventId": "908a814a625bb3c810180825",
+            "img": "11.png",
+            "pointPro": 99.91,
+            "firstType": "企业",
+            "name": "黄仁勋重返英伟达",
+            "startTime": 1795363200000,
+            "oldPoint": 1,
+            "pro": 5.48,
+            "hE": 508,
+            "tags": [
+              "黄仁勋",
+              "英伟达",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "6332025a40a62a3110180950",
+            "img": "2.jpg",
+            "pointPro": 99.88,
+            "firstType": "违法犯罪",
+            "name": "24岁女主播深夜遭人入室杀害",
+            "startTime": 1796054400000,
+            "oldPoint": 78,
+            "pro": 4.8,
+            "hE": 445,
+            "tags": [
+              "主播",
+              "长沙",
+              "杀害"
+            ]
+          },
+          {
+            "eventId": "418a33aa090a695410180996",
+            "img": "5.jpg",
+            "pointPro": 99.86,
+            "firstType": "企业",
+            "name": "九阳股份否认收购腾讯阿里",
+            "startTime": 1796313600000,
+            "oldPoint": 5,
+            "pro": 3.05,
+            "hE": 282,
+            "tags": [
+              "九阳豆浆",
+              "收购",
+              "否认"
+            ]
+          },
+          {
+            "eventId": "ca27e66d33bcda7b10180758",
+            "img": "1794887894738.png",
+            "pointPro": 99.84,
+            "firstType": "政务",
+            "name": "2026 APEC深圳峰会",
+            "startTime": 1794758400000,
+            "oldPoint": 10,
+            "pro": 2.98,
+            "hE": 276,
+            "tags": [
+              "APEC会议"
+            ]
+          },
+          {
+            "eventId": "573a22b5d59435d710180958",
+            "img": "33.png",
+            "pointPro": 99.81,
+            "firstType": "娱乐",
+            "name": "广电总局部署微短剧专项治理：降低“霸总”“重生”等内容占比",
+            "startTime": 1796054400000,
+            "oldPoint": 31,
+            "pro": 2.61,
+            "hE": 241,
+            "tags": [
+              "广电总局",
+              "短剧"
+            ]
+          },
+          {
+            "eventId": "8c847a12a6a1e8e410180972",
+            "img": "1.jpg",
+            "pointPro": 99.79,
+            "firstType": "企业",
+            "name": "转转就5090显卡回收道歉",
+            "startTime": 1796054400000,
+            "oldPoint": 9,
+            "pro": 2.41,
+            "hE": 223,
+            "tags": [
+              "转转",
+              "道歉",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "otherEventId",
+            "name": "其他",
+            "hE": 1667
+          }
+        ]
+      },
+      {
+        "time": "2026-12-05 15",
+        "sumH": 18286,
+        "info": [
+          {
+            "eventId": "a978642a82022c7610180862",
+            "img": "5.png",
+            "pointPro": 100,
+            "firstType": "娱乐",
+            "name": "电视剧《两京十五日》",
+            "startTime": 1795104000000,
+            "oldPoint": 1,
+            "pro": 37.89,
+            "hE": 6928,
+            "tags": [
+              "电视剧",
+              "《两京十五日》"
+            ]
+          },
+          {
+            "eventId": "676677a9cc12533d10180644",
+            "img": "1794275654403.png",
+            "pointPro": 99.98,
+            "firstType": "娱乐",
+            "name": "综艺《后会友期》",
+            "startTime": 1792598400000,
+            "oldPoint": 0,
+            "pro": 16.81,
+            "hE": 3074,
+            "tags": [
+              "芒果TV",
+              "综艺节目"
+            ]
+          },
+          {
+            "eventId": "78b36a50067d4e9c10180936",
+            "img": "11.png",
+            "pointPro": 99.95,
+            "firstType": "国际",
+            "name": "“中餐”申遗成功",
+            "startTime": 1796054400000,
+            "oldPoint": 3,
+            "pro": 12.1,
+            "hE": 2213,
+            "tags": [
+              "非遗",
+              "申遗"
+            ]
+          },
+          {
+            "eventId": "908a814a625bb3c810180825",
+            "img": "11.png",
+            "pointPro": 99.93,
+            "firstType": "企业",
+            "name": "黄仁勋重返英伟达",
+            "startTime": 1795363200000,
+            "oldPoint": 4,
+            "pro": 5.42,
+            "hE": 991,
+            "tags": [
+              "黄仁勋",
+              "英伟达",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "a4e33426e78c2e3c10180925",
+            "img": "fmg7OV5dA.png",
+            "pointPro": 99.91,
+            "firstType": "国际",
+            "name": "第21届非遗大会开幕",
+            "startTime": 1795968000000,
+            "oldPoint": 2,
+            "pro": 5.39,
+            "hE": 985,
+            "tags": [
+              "非遗",
+              "大会"
+            ]
+          },
+          {
+            "eventId": "573a22b5d59435d710180958",
+            "img": "33.png",
+            "pointPro": 99.88,
+            "firstType": "娱乐",
+            "name": "广电总局部署微短剧专项治理：降低“霸总”“重生”等内容占比",
+            "startTime": 1796054400000,
+            "oldPoint": 8,
+            "pro": 2.12,
+            "hE": 388,
+            "tags": [
+              "广电总局",
+              "短剧"
+            ]
+          },
+          {
+            "eventId": "6332025a40a62a3110180950",
+            "img": "2.jpg",
+            "pointPro": 99.86,
+            "firstType": "违法犯罪",
+            "name": "24岁女主播深夜遭人入室杀害",
+            "startTime": 1796054400000,
+            "oldPoint": 5,
+            "pro": 1.84,
+            "hE": 337,
+            "tags": [
+              "主播",
+              "长沙",
+              "杀害"
+            ]
+          },
+          {
+            "eventId": "3643e93a72859a0a10180997",
+            "img": "6.jpg",
+            "pointPro": 99.84,
+            "firstType": "企业",
+            "name": "微信禁止账号多开",
+            "startTime": 1796227200000,
+            "oldPoint": 11,
+            "pro": 1.69,
+            "hE": 310,
+            "tags": [
+              "微信",
+              "外挂",
+              "禁止"
+            ]
+          },
+          {
+            "eventId": "8c847a12a6a1e8e410180972",
+            "img": "1.jpg",
+            "pointPro": 99.81,
+            "firstType": "企业",
+            "name": "转转就5090显卡回收道歉",
+            "startTime": 1796054400000,
+            "oldPoint": 9,
+            "pro": 1.36,
+            "hE": 249,
+            "tags": [
+              "转转",
+              "道歉",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "193a1c3215224a9510180983",
+            "img": "ScreenShot_2026-12-04_143006_923.png",
+            "pointPro": 99.79,
+            "firstType": "社会",
+            "name": "蔡天凤案宣判",
+            "startTime": 1796313600000,
+            "oldPoint": 14,
+            "pro": 1.35,
+            "hE": 247,
+            "tags": [
+              "蔡天凤",
+              "香港"
+            ]
+          },
+          {
+            "eventId": "otherEventId",
+            "name": "其他",
+            "hE": 2564
+          }
+        ]
+      },
+      {
+        "time": "2026-12-05 16",
+        "sumH": 15561,
+        "info": [
+          {
+            "eventId": "676677a9cc12533d10180644",
+            "img": "1794275654403.png",
+            "pointPro": 100,
+            "firstType": "娱乐",
+            "name": "综艺《后会友期》",
+            "startTime": 1792598400000,
+            "oldPoint": 1,
+            "pro": 31.65,
+            "hE": 4925,
+            "tags": [
+              "芒果TV",
+              "综艺节目"
+            ]
+          },
+          {
+            "eventId": "a978642a82022c7610180862",
+            "img": "5.png",
+            "pointPro": 99.98,
+            "firstType": "娱乐",
+            "name": "电视剧《两京十五日》",
+            "startTime": 1795104000000,
+            "oldPoint": 0,
+            "pro": 29.59,
+            "hE": 4604,
+            "tags": [
+              "电视剧",
+              "《两京十五日》"
+            ]
+          },
+          {
+            "eventId": "78b36a50067d4e9c10180936",
+            "img": "11.png",
+            "pointPro": 99.96,
+            "firstType": "国际",
+            "name": "“中餐”申遗成功",
+            "startTime": 1796054400000,
+            "oldPoint": 2,
+            "pro": 9.81,
+            "hE": 1526,
+            "tags": [
+              "非遗",
+              "申遗"
+            ]
+          },
+          {
+            "eventId": "908a814a625bb3c810180825",
+            "img": "11.png",
+            "pointPro": 99.93,
+            "firstType": "企业",
+            "name": "黄仁勋重返英伟达",
+            "startTime": 1795363200000,
+            "oldPoint": 3,
+            "pro": 2.84,
+            "hE": 442,
+            "tags": [
+              "黄仁勋",
+              "英伟达",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "e4d396a2943ed55310180969",
+            "img": "ScreenShot_2026-12-03_173540_022.png",
+            "pointPro": 99.91,
+            "firstType": "社会",
+            "name": "槟榔行业停收风波",
+            "startTime": 1795968000000,
+            "oldPoint": 12,
+            "pro": 2.4,
+            "hE": 374,
+            "tags": [
+              "槟榔"
+            ]
+          },
+          {
+            "eventId": "a4e33426e78c2e3c10180925",
+            "img": "fmg7OV5dA.png",
+            "pointPro": 99.89,
+            "firstType": "国际",
+            "name": "第21届非遗大会开幕",
+            "startTime": 1795968000000,
+            "oldPoint": 4,
+            "pro": 2.36,
+            "hE": 368,
+            "tags": [
+              "非遗",
+              "大会"
+            ]
+          },
+          {
+            "eventId": "3643e93a72859a0a10180997",
+            "img": "6.jpg",
+            "pointPro": 99.87,
+            "firstType": "企业",
+            "name": "微信禁止账号多开",
+            "startTime": 1796227200000,
+            "oldPoint": 7,
+            "pro": 2.03,
+            "hE": 315,
+            "tags": [
+              "微信",
+              "外挂",
+              "禁止"
+            ]
+          },
+          {
+            "eventId": "193a1c3215224a9510180983",
+            "img": "ScreenShot_2026-12-04_143006_923.png",
+            "pointPro": 99.85,
+            "firstType": "社会",
+            "name": "蔡天凤案宣判",
+            "startTime": 1796313600000,
+            "oldPoint": 9,
+            "pro": 1.98,
+            "hE": 308,
+            "tags": [
+              "蔡天凤",
+              "香港"
+            ]
+          },
+          {
+            "eventId": "867ca1d66e95b5e210180937",
+            "img": "22.png",
+            "pointPro": 99.83,
+            "firstType": "国际",
+            "name": "巴菲特去世",
+            "startTime": 1796054400000,
+            "oldPoint": 19,
+            "pro": 1.93,
+            "hE": 300,
+            "tags": [
+              "巴菲特",
+              "去世"
+            ]
+          },
+          {
+            "eventId": "573a22b5d59435d710180958",
+            "img": "33.png",
+            "pointPro": 99.8,
+            "firstType": "娱乐",
+            "name": "广电总局部署微短剧专项治理：降低“霸总”“重生”等内容占比",
+            "startTime": 1796054400000,
+            "oldPoint": 5,
+            "pro": 1.64,
+            "hE": 256,
+            "tags": [
+              "广电总局",
+              "短剧"
+            ]
+          },
+          {
+            "eventId": "otherEventId",
+            "name": "其他",
+            "hE": 2143
+          }
+        ]
+      },
+      {
+        "time": "2026-12-05 17",
+        "sumH": 13544,
+        "info": [
+          {
+            "eventId": "676677a9cc12533d10180644",
+            "img": "1794275654403.png",
+            "pointPro": 100,
+            "firstType": "娱乐",
+            "name": "综艺《后会友期》",
+            "startTime": 1792598400000,
+            "oldPoint": 0,
+            "pro": 32.35,
+            "hE": 4382,
+            "tags": [
+              "芒果TV",
+              "综艺节目"
+            ]
+          },
+          {
+            "eventId": "a978642a82022c7610180862",
+            "img": "5.png",
+            "pointPro": 99.97,
+            "firstType": "娱乐",
+            "name": "电视剧《两京十五日》",
+            "startTime": 1795104000000,
+            "oldPoint": 1,
+            "pro": 26.9,
+            "hE": 3644,
+            "tags": [
+              "电视剧",
+              "《两京十五日》"
+            ]
+          },
+          {
+            "eventId": "78b36a50067d4e9c10180936",
+            "img": "11.png",
+            "pointPro": 99.95,
+            "firstType": "国际",
+            "name": "“中餐”申遗成功",
+            "startTime": 1796054400000,
+            "oldPoint": 2,
+            "pro": 9.26,
+            "hE": 1254,
+            "tags": [
+              "非遗",
+              "申遗"
+            ]
+          },
+          {
+            "eventId": "ca27e66d33bcda7b10180758",
+            "img": "1794887894738.png",
+            "pointPro": 99.92,
+            "firstType": "政务",
+            "name": "2026 APEC深圳峰会",
+            "startTime": 1794758400000,
+            "oldPoint": 13,
+            "pro": 4.76,
+            "hE": 645,
+            "tags": [
+              "APEC会议"
+            ]
+          },
+          {
+            "eventId": "908a814a625bb3c810180825",
+            "img": "11.png",
+            "pointPro": 99.9,
+            "firstType": "企业",
+            "name": "黄仁勋重返英伟达",
+            "startTime": 1795363200000,
+            "oldPoint": 3,
+            "pro": 3.83,
+            "hE": 519,
+            "tags": [
+              "黄仁勋",
+              "英伟达",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "6332025a40a62a3110180950",
+            "img": "2.jpg",
+            "pointPro": 99.88,
+            "firstType": "违法犯罪",
+            "name": "24岁女主播深夜遭人入室杀害",
+            "startTime": 1796054400000,
+            "oldPoint": 17,
+            "pro": 3.8,
+            "hE": 514,
+            "tags": [
+              "主播",
+              "长沙",
+              "杀害"
+            ]
+          },
+          {
+            "eventId": "4dcd3c3251d8ab6c10178799",
+            "img": "ScreenShot_2026-05-21_100430_708.png",
+            "pointPro": 99.85,
+            "firstType": "体育",
+            "name": " 2026“苏超”开赛",
+            "startTime": 1775836800000,
+            "oldPoint": 44,
+            "pro": 2.44,
+            "hE": 330,
+            "tags": [
+              "苏超",
+              "足球"
+            ]
+          },
+          {
+            "eventId": "193a1c3215224a9510180983",
+            "img": "ScreenShot_2026-12-04_143006_923.png",
+            "pointPro": 99.83,
+            "firstType": "社会",
+            "name": "蔡天凤案宣判",
+            "startTime": 1796313600000,
+            "oldPoint": 7,
+            "pro": 1.54,
+            "hE": 208,
+            "tags": [
+              "蔡天凤",
+              "香港"
+            ]
+          },
+          {
+            "eventId": "a4e33426e78c2e3c10180925",
+            "img": "fmg7OV5dA.png",
+            "pointPro": 99.8,
+            "firstType": "国际",
+            "name": "第21届非遗大会开幕",
+            "startTime": 1795968000000,
+            "oldPoint": 5,
+            "pro": 1.45,
+            "hE": 196,
+            "tags": [
+              "非遗",
+              "大会"
+            ]
+          },
+          {
+            "eventId": "8b5c489ac33a295410180959",
+            "img": "44.png",
+            "pointPro": 99.78,
+            "firstType": "企业",
+            "name": "中国特种化工集团正式组建",
+            "startTime": 1796140800000,
+            "oldPoint": 20,
+            "pro": 1.42,
+            "hE": 192,
+            "tags": [
+              "央企"
+            ]
+          },
+          {
+            "eventId": "otherEventId",
+            "name": "其他",
+            "hE": 1660
+          }
+        ]
+      },
+      {
+        "time": "2026-12-05 18",
+        "sumH": 15348,
+        "info": [
+          {
+            "eventId": "676677a9cc12533d10180644",
+            "img": "1794275654403.png",
+            "pointPro": 100,
+            "firstType": "娱乐",
+            "name": "综艺《后会友期》",
+            "startTime": 1792598400000,
+            "oldPoint": 0,
+            "pro": 24.79,
+            "hE": 3804,
+            "tags": [
+              "芒果TV",
+              "综艺节目"
+            ]
+          },
+          {
+            "eventId": "dc6591780a89681c10180921",
+            "img": "44.png",
+            "pointPro": 99.97,
+            "firstType": "社会",
+            "name": "12月5日起国内航线燃油附加费调整",
+            "startTime": 1795968000000,
+            "oldPoint": 62,
+            "pro": 21.22,
+            "hE": 3257,
+            "tags": [
+              "燃油附加费"
+            ]
+          },
+          {
+            "eventId": "a978642a82022c7610180862",
+            "img": "5.png",
+            "pointPro": 99.95,
+            "firstType": "娱乐",
+            "name": "电视剧《两京十五日》",
+            "startTime": 1795104000000,
+            "oldPoint": 1,
+            "pro": 18.95,
+            "hE": 2909,
+            "tags": [
+              "电视剧",
+              "《两京十五日》"
+            ]
+          },
+          {
+            "eventId": "78b36a50067d4e9c10180936",
+            "img": "11.png",
+            "pointPro": 99.92,
+            "firstType": "国际",
+            "name": "“中餐”申遗成功",
+            "startTime": 1796054400000,
+            "oldPoint": 2,
+            "pro": 6.58,
+            "hE": 1009,
+            "tags": [
+              "非遗",
+              "申遗"
+            ]
+          },
+          {
+            "eventId": "ca27e66d33bcda7b10180758",
+            "img": "1794887894738.png",
+            "pointPro": 99.89,
+            "firstType": "政务",
+            "name": "2026 APEC深圳峰会",
+            "startTime": 1794758400000,
+            "oldPoint": 3,
+            "pro": 6.25,
+            "hE": 960,
+            "tags": [
+              "APEC会议"
+            ]
+          },
+          {
+            "eventId": "a4e33426e78c2e3c10180925",
+            "img": "fmg7OV5dA.png",
+            "pointPro": 99.86,
+            "firstType": "国际",
+            "name": "第21届非遗大会开幕",
+            "startTime": 1795968000000,
+            "oldPoint": 8,
+            "pro": 4.79,
+            "hE": 735,
+            "tags": [
+              "非遗",
+              "大会"
+            ]
+          },
+          {
+            "eventId": "908a814a625bb3c810180825",
+            "img": "11.png",
+            "pointPro": 99.84,
+            "firstType": "企业",
+            "name": "黄仁勋重返英伟达",
+            "startTime": 1795363200000,
+            "oldPoint": 4,
+            "pro": 3.31,
+            "hE": 509,
+            "tags": [
+              "黄仁勋",
+              "英伟达",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "7662ced4d6db3ee510180914",
+            "img": "4.jpg",
+            "pointPro": 99.81,
+            "firstType": "社会",
+            "name": "张雪计划年底给所有员工发1瓶茅台",
+            "startTime": 1795968000000,
+            "oldPoint": 14,
+            "pro": 2.31,
+            "hE": 355,
+            "tags": [
+              "张雪",
+              "茅台",
+              "员工福利"
+            ]
+          },
+          {
+            "eventId": "31196ea613031b0010180970",
+            "img": "ScreenShot_2026-12-03_175043_299.png",
+            "pointPro": 99.78,
+            "firstType": "社会",
+            "name": "颜宁团队Nature论文被指篡改数据",
+            "startTime": 1796227200000,
+            "oldPoint": 22,
+            "pro": 1.51,
+            "hE": 232,
+            "tags": [
+              "颜宁",
+              "论文"
+            ]
+          },
+          {
+            "eventId": "8c847a12a6a1e8e410180972",
+            "img": "1.jpg",
+            "pointPro": 99.76,
+            "firstType": "企业",
+            "name": "转转就5090显卡回收道歉",
+            "startTime": 1796054400000,
+            "oldPoint": 21,
+            "pro": 1.19,
+            "hE": 182,
+            "tags": [
+              "转转",
+              "道歉",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "otherEventId",
+            "name": "其他",
+            "hE": 1396
+          }
+        ]
+      },
+      {
+        "time": "2026-12-05 19",
+        "sumH": 17145,
+        "info": [
+          {
+            "eventId": "dc6591780a89681c10180921",
+            "img": "44.png",
+            "pointPro": 100,
+            "firstType": "社会",
+            "name": "12月5日起国内航线燃油附加费调整",
+            "startTime": 1795968000000,
+            "oldPoint": 1,
+            "pro": 25.74,
+            "hE": 4414,
+            "tags": [
+              "燃油附加费"
+            ]
+          },
+          {
+            "eventId": "676677a9cc12533d10180644",
+            "img": "1794275654403.png",
+            "pointPro": 99.98,
+            "firstType": "娱乐",
+            "name": "综艺《后会友期》",
+            "startTime": 1792598400000,
+            "oldPoint": 0,
+            "pro": 19.2,
+            "hE": 3293,
+            "tags": [
+              "芒果TV",
+              "综艺节目"
+            ]
+          },
+          {
+            "eventId": "a978642a82022c7610180862",
+            "img": "5.png",
+            "pointPro": 99.95,
+            "firstType": "娱乐",
+            "name": "电视剧《两京十五日》",
+            "startTime": 1795104000000,
+            "oldPoint": 2,
+            "pro": 14.36,
+            "hE": 2462,
+            "tags": [
+              "电视剧",
+              "《两京十五日》"
+            ]
+          },
+          {
+            "eventId": "78b36a50067d4e9c10180936",
+            "img": "11.png",
+            "pointPro": 99.93,
+            "firstType": "国际",
+            "name": "“中餐”申遗成功",
+            "startTime": 1796054400000,
+            "oldPoint": 3,
+            "pro": 8.09,
+            "hE": 1388,
+            "tags": [
+              "非遗",
+              "申遗"
+            ]
+          },
+          {
+            "eventId": "908a814a625bb3c810180825",
+            "img": "11.png",
+            "pointPro": 99.91,
+            "firstType": "企业",
+            "name": "黄仁勋重返英伟达",
+            "startTime": 1795363200000,
+            "oldPoint": 6,
+            "pro": 4.55,
+            "hE": 780,
+            "tags": [
+              "黄仁勋",
+              "英伟达",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "a4e33426e78c2e3c10180925",
+            "img": "fmg7OV5dA.png",
+            "pointPro": 99.88,
+            "firstType": "国际",
+            "name": "第21届非遗大会开幕",
+            "startTime": 1795968000000,
+            "oldPoint": 5,
+            "pro": 3.76,
+            "hE": 645,
+            "tags": [
+              "非遗",
+              "大会"
+            ]
+          },
+          {
+            "eventId": "ca27e66d33bcda7b10180758",
+            "img": "1794887894738.png",
+            "pointPro": 99.86,
+            "firstType": "政务",
+            "name": "2026 APEC深圳峰会",
+            "startTime": 1794758400000,
+            "oldPoint": 4,
+            "pro": 3.09,
+            "hE": 529,
+            "tags": [
+              "APEC会议"
+            ]
+          },
+          {
+            "eventId": "5e78e694de65b7ec10180906",
+            "pointPro": 99.84,
+            "firstType": "社会",
+            "name": "纳米海绵擦每磨损1克释放650万微塑料！",
+            "startTime": 1795363200000,
+            "oldPoint": 59,
+            "pro": 2.91,
+            "hE": 499,
+            "tags": [
+              "纳米海绵擦"
+            ]
+          },
+          {
+            "eventId": "204d9a97244621b410180976",
+            "img": "5.jpg",
+            "pointPro": 99.81,
+            "firstType": "企业",
+            "name": "央视披露中国人形机器兵",
+            "startTime": 1796227200000,
+            "oldPoint": 12,
+            "pro": 1.92,
+            "hE": 330,
+            "tags": [
+              "人形机器兵",
+              "央视曝光"
+            ]
+          },
+          {
+            "eventId": "193a1c3215224a9510180983",
+            "img": "ScreenShot_2026-12-04_143006_923.png",
+            "pointPro": 99.79,
+            "firstType": "社会",
+            "name": "蔡天凤案宣判",
+            "startTime": 1796313600000,
+            "oldPoint": 10,
+            "pro": 1.73,
+            "hE": 296,
+            "tags": [
+              "蔡天凤",
+              "香港"
+            ]
+          },
+          {
+            "eventId": "otherEventId",
+            "name": "其他",
+            "hE": 2509
+          }
+        ]
+      },
+      {
+        "time": "2026-12-05 20",
+        "sumH": 14731,
+        "info": [
+          {
+            "eventId": "a978642a82022c7610180862",
+            "img": "5.png",
+            "pointPro": 100,
+            "firstType": "娱乐",
+            "name": "电视剧《两京十五日》",
+            "startTime": 1795104000000,
+            "oldPoint": 2,
+            "pro": 32.45,
+            "hE": 4780,
+            "tags": [
+              "电视剧",
+              "《两京十五日》"
+            ]
+          },
+          {
+            "eventId": "676677a9cc12533d10180644",
+            "img": "1794275654403.png",
+            "pointPro": 99.98,
+            "firstType": "娱乐",
+            "name": "综艺《后会友期》",
+            "startTime": 1792598400000,
+            "oldPoint": 1,
+            "pro": 17.42,
+            "hE": 2566,
+            "tags": [
+              "芒果TV",
+              "综艺节目"
+            ]
+          },
+          {
+            "eventId": "a4e33426e78c2e3c10180925",
+            "img": "fmg7OV5dA.png",
+            "pointPro": 99.96,
+            "firstType": "国际",
+            "name": "第21届非遗大会开幕",
+            "startTime": 1795968000000,
+            "oldPoint": 5,
+            "pro": 10.32,
+            "hE": 1520,
+            "tags": [
+              "非遗",
+              "大会"
+            ]
+          },
+          {
+            "eventId": "dc6591780a89681c10180921",
+            "img": "44.png",
+            "pointPro": 99.93,
+            "firstType": "社会",
+            "name": "12月5日起国内航线燃油附加费调整",
+            "startTime": 1795968000000,
+            "oldPoint": 0,
+            "pro": 7.93,
+            "hE": 1168,
+            "tags": [
+              "燃油附加费"
+            ]
+          },
+          {
+            "eventId": "ca27e66d33bcda7b10180758",
+            "img": "1794887894738.png",
+            "pointPro": 99.91,
+            "firstType": "政务",
+            "name": "2026 APEC深圳峰会",
+            "startTime": 1794758400000,
+            "oldPoint": 6,
+            "pro": 5.59,
+            "hE": 823,
+            "tags": [
+              "APEC会议"
+            ]
+          },
+          {
+            "eventId": "78b36a50067d4e9c10180936",
+            "img": "11.png",
+            "pointPro": 99.89,
+            "firstType": "国际",
+            "name": "“中餐”申遗成功",
+            "startTime": 1796054400000,
+            "oldPoint": 3,
+            "pro": 4.14,
+            "hE": 609,
+            "tags": [
+              "非遗",
+              "申遗"
+            ]
+          },
+          {
+            "eventId": "5e78e694de65b7ec10180906",
+            "pointPro": 99.87,
+            "firstType": "社会",
+            "name": "纳米海绵擦每磨损1克释放650万微塑料！",
+            "startTime": 1795363200000,
+            "oldPoint": 7,
+            "pro": 3.16,
+            "hE": 465,
+            "tags": [
+              "纳米海绵擦"
+            ]
+          },
+          {
+            "eventId": "908a814a625bb3c810180825",
+            "img": "11.png",
+            "pointPro": 99.85,
+            "firstType": "企业",
+            "name": "黄仁勋重返英伟达",
+            "startTime": 1795363200000,
+            "oldPoint": 4,
+            "pro": 2.99,
+            "hE": 440,
+            "tags": [
+              "黄仁勋",
+              "英伟达",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "0c467cec854ab3dd10180923",
+            "img": "ScreenShot_2026-12-01_142240_435.png",
+            "pointPro": 99.83,
+            "firstType": "企业",
+            "name": "娃哈哈员工称工资从6000多降到400多",
+            "startTime": 1796054400000,
+            "oldPoint": 10,
+            "pro": 2.33,
+            "hE": 344,
+            "tags": [
+              "娃哈哈",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "6332025a40a62a3110180950",
+            "img": "2.jpg",
+            "pointPro": 99.8,
+            "firstType": "违法犯罪",
+            "name": "24岁女主播深夜遭人入室杀害",
+            "startTime": 1796054400000,
+            "oldPoint": 28,
+            "pro": 1.14,
+            "hE": 167,
+            "tags": [
+              "主播",
+              "长沙",
+              "杀害"
+            ]
+          },
+          {
+            "eventId": "otherEventId",
+            "name": "其他",
+            "hE": 1849
+          }
+        ]
+      },
+      {
+        "time": "2026-12-05 21",
+        "sumH": 13325,
+        "info": [
+          {
+            "eventId": "a978642a82022c7610180862",
+            "img": "5.png",
+            "pointPro": 100,
+            "firstType": "娱乐",
+            "name": "电视剧《两京十五日》",
+            "startTime": 1795104000000,
+            "oldPoint": 0,
+            "pro": 32.01,
+            "hE": 4266,
+            "tags": [
+              "电视剧",
+              "《两京十五日》"
+            ]
+          },
+          {
+            "eventId": "676677a9cc12533d10180644",
+            "img": "1794275654403.png",
+            "pointPro": 99.98,
+            "firstType": "娱乐",
+            "name": "综艺《后会友期》",
+            "startTime": 1792598400000,
+            "oldPoint": 1,
+            "pro": 14.69,
+            "hE": 1957,
+            "tags": [
+              "芒果TV",
+              "综艺节目"
+            ]
+          },
+          {
+            "eventId": "dc6591780a89681c10180921",
+            "img": "44.png",
+            "pointPro": 99.96,
+            "firstType": "社会",
+            "name": "12月5日起国内航线燃油附加费调整",
+            "startTime": 1795968000000,
+            "oldPoint": 3,
+            "pro": 10.15,
+            "hE": 1352,
+            "tags": [
+              "燃油附加费"
+            ]
+          },
+          {
+            "eventId": "a4e33426e78c2e3c10180925",
+            "img": "fmg7OV5dA.png",
+            "pointPro": 99.94,
+            "firstType": "国际",
+            "name": "第21届非遗大会开幕",
+            "startTime": 1795968000000,
+            "oldPoint": 2,
+            "pro": 8.38,
+            "hE": 1116,
+            "tags": [
+              "非遗",
+              "大会"
+            ]
+          },
+          {
+            "eventId": "908a814a625bb3c810180825",
+            "img": "11.png",
+            "pointPro": 99.92,
+            "firstType": "企业",
+            "name": "黄仁勋重返英伟达",
+            "startTime": 1795363200000,
+            "oldPoint": 7,
+            "pro": 5.67,
+            "hE": 756,
+            "tags": [
+              "黄仁勋",
+              "英伟达",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "78b36a50067d4e9c10180936",
+            "img": "11.png",
+            "pointPro": 99.9,
+            "firstType": "国际",
+            "name": "“中餐”申遗成功",
+            "startTime": 1796054400000,
+            "oldPoint": 5,
+            "pro": 5.39,
+            "hE": 718,
+            "tags": [
+              "非遗",
+              "申遗"
+            ]
+          },
+          {
+            "eventId": "4dcd3c3251d8ab6c10178799",
+            "img": "ScreenShot_2026-05-21_100430_708.png",
+            "pointPro": 99.88,
+            "firstType": "体育",
+            "name": " 2026“苏超”开赛",
+            "startTime": 1775836800000,
+            "oldPoint": 46,
+            "pro": 3.34,
+            "hE": 444,
+            "tags": [
+              "苏超",
+              "足球"
+            ]
+          },
+          {
+            "eventId": "ca27e66d33bcda7b10180758",
+            "img": "1794887894738.png",
+            "pointPro": 99.85,
+            "firstType": "政务",
+            "name": "2026 APEC深圳峰会",
+            "startTime": 1794758400000,
+            "oldPoint": 4,
+            "pro": 2.77,
+            "hE": 368,
+            "tags": [
+              "APEC会议"
+            ]
+          },
+          {
+            "eventId": "0c467cec854ab3dd10180923",
+            "img": "ScreenShot_2026-12-01_142240_435.png",
+            "pointPro": 99.83,
+            "firstType": "企业",
+            "name": "娃哈哈员工称工资从6000多降到400多",
+            "startTime": 1796054400000,
+            "oldPoint": 8,
+            "pro": 2.54,
+            "hE": 338,
+            "tags": [
+              "娃哈哈",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "5e78e694de65b7ec10180906",
+            "pointPro": 99.81,
+            "firstType": "社会",
+            "name": "纳米海绵擦每磨损1克释放650万微塑料！",
+            "startTime": 1795363200000,
+            "oldPoint": 6,
+            "pro": 2.52,
+            "hE": 336,
+            "tags": [
+              "纳米海绵擦"
+            ]
+          },
+          {
+            "eventId": "otherEventId",
+            "name": "其他",
+            "hE": 1674
+          }
+        ]
+      },
+      {
+        "time": "2026-12-05 22",
+        "sumH": 11772,
+        "info": [
+          {
+            "eventId": "a978642a82022c7610180862",
+            "img": "5.png",
+            "pointPro": 100,
+            "firstType": "娱乐",
+            "name": "电视剧《两京十五日》",
+            "startTime": 1795104000000,
+            "oldPoint": 0,
+            "pro": 48.52,
+            "hE": 5713,
+            "tags": [
+              "电视剧",
+              "《两京十五日》"
+            ]
+          },
+          {
+            "eventId": "676677a9cc12533d10180644",
+            "img": "1794275654403.png",
+            "pointPro": 99.97,
+            "firstType": "娱乐",
+            "name": "综艺《后会友期》",
+            "startTime": 1792598400000,
+            "oldPoint": 1,
+            "pro": 25.77,
+            "hE": 3034,
+            "tags": [
+              "芒果TV",
+              "综艺节目"
+            ]
+          },
+          {
+            "eventId": "a4e33426e78c2e3c10180925",
+            "img": "fmg7OV5dA.png",
+            "pointPro": 99.95,
+            "firstType": "国际",
+            "name": "第21届非遗大会开幕",
+            "startTime": 1795968000000,
+            "oldPoint": 3,
+            "pro": 4.46,
+            "hE": 525,
+            "tags": [
+              "非遗",
+              "大会"
+            ]
+          },
+          {
+            "eventId": "908a814a625bb3c810180825",
+            "img": "11.png",
+            "pointPro": 99.92,
+            "firstType": "企业",
+            "name": "黄仁勋重返英伟达",
+            "startTime": 1795363200000,
+            "oldPoint": 4,
+            "pro": 4,
+            "hE": 471,
+            "tags": [
+              "黄仁勋",
+              "英伟达",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "dc6591780a89681c10180921",
+            "img": "44.png",
+            "pointPro": 99.89,
+            "firstType": "社会",
+            "name": "12月5日起国内航线燃油附加费调整",
+            "startTime": 1795968000000,
+            "oldPoint": 2,
+            "pro": 2.19,
+            "hE": 258,
+            "tags": [
+              "燃油附加费"
+            ]
+          },
+          {
+            "eventId": "0c467cec854ab3dd10180923",
+            "img": "ScreenShot_2026-12-01_142240_435.png",
+            "pointPro": 99.87,
+            "firstType": "企业",
+            "name": "娃哈哈员工称工资从6000多降到400多",
+            "startTime": 1796054400000,
+            "oldPoint": 8,
+            "pro": 1.81,
+            "hE": 214,
+            "tags": [
+              "娃哈哈",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "204d9a97244621b410180976",
+            "img": "5.jpg",
+            "pointPro": 99.84,
+            "firstType": "企业",
+            "name": "央视披露中国人形机器兵",
+            "startTime": 1796227200000,
+            "oldPoint": 10,
+            "pro": 1.41,
+            "hE": 166,
+            "tags": [
+              "人形机器兵",
+              "央视曝光"
+            ]
+          },
+          {
+            "eventId": "78b36a50067d4e9c10180936",
+            "img": "11.png",
+            "pointPro": 99.82,
+            "firstType": "国际",
+            "name": "“中餐”申遗成功",
+            "startTime": 1796054400000,
+            "oldPoint": 5,
+            "pro": 1.38,
+            "hE": 162,
+            "tags": [
+              "非遗",
+              "申遗"
+            ]
+          },
+          {
+            "eventId": "25a68e9862b9155910180953",
+            "img": "5.jpg",
+            "pointPro": 99.79,
+            "firstType": "企业",
+            "name": "曝豆瓣要实名了",
+            "startTime": 1796140800000,
+            "oldPoint": 97,
+            "pro": 1.34,
+            "hE": 158,
+            "tags": [
+              "豆瓣",
+              "实名"
+            ]
+          },
+          {
+            "eventId": "31196ea613031b0010180970",
+            "img": "ScreenShot_2026-12-03_175043_299.png",
+            "pointPro": 99.76,
+            "firstType": "社会",
+            "name": "颜宁团队Nature论文被指篡改数据",
+            "startTime": 1796227200000,
+            "oldPoint": 18,
+            "pro": 0.98,
+            "hE": 115,
+            "tags": [
+              "颜宁",
+              "论文"
+            ]
+          },
+          {
+            "eventId": "otherEventId",
+            "name": "其他",
+            "hE": 956
+          }
+        ]
+      }
+    ]
+  },
+  "message": "操作成功",
+  "state": true
+}
