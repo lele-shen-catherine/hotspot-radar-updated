@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-13T21:55:37.077Z",
-  "date": "2026-12-13",
+  "generatedAt": "2026-12-14T06:07:34.177Z",
+  "date": "2026-12-14",
   "note": "固定6席: 知微Top4 + 抖音Top1 + 微博Top1; 去重后按热度值降序; 热度值仅用于S/A/B分级",
   "hotspots": [
     {
@@ -11,27 +11,27 @@
       "eventName": "华人厨师梁杰财在纽约地铁被围殴身亡",
       "platform": "知微",
       "rank": 1,
-      "hot": 7090,
-      "hotValue": 7090,
+      "hot": 663,
+      "hotValue": 663,
       "url": "https://ef.zhiweidata.com/eventRk/626ad4791161b47510181008/profil",
       "platforms": [
         {
           "platform": "知微",
           "rank": 1,
-          "hot": 7090
+          "hot": 663
         }
       ],
-      "totalScore": 80.8,
+      "totalScore": 84.5,
       "posScore": 90,
       "hotScore": 95,
-      "trendScore": 85,
-      "trendEvidence": "持续高位(第1名, 在榜11小时)",
+      "trendScore": 100,
+      "trendEvidence": "排名上升 2→1, 在榜11小时",
       "resonanceScore": 45,
       "resonanceEvidence": "仅单平台, 未确认外部讨论证据",
-      "duration": "持续高位(第1名, 在榜11小时)",
-      "rankChange": "持续高位(第1名, 在榜11小时)",
+      "duration": "排名上升 2→1, 在榜11小时",
+      "rankChange": "排名上升 2→1, 在榜11小时",
       "excludeCat": null,
-      "collectedAt": "2026-12-13T21:55:37.077Z",
+      "collectedAt": "2026-12-14T06:07:34.177Z",
       "eventSummary": "事件造成人员伤亡，警方/相关部门已介入调查，事件起因与后续处理受到公众关注。",
       "propagation": "突发悲剧引发公共关切与对事件真相的追问；警方/官方介入调查后，公众对\"起因与责任\"的讨论、对当事人的关切构成热度主体，情绪黏性高。",
       "riskNote": "风险等级：高。涉及个体隐私/高敏感，仅做公共信息服务与理性引导，不披露隐私、不站队审判、不煽动对立。"
@@ -39,56 +39,23 @@
     {
       "level": "A",
       "seat": "总榜Top2",
-      "title": "中央经济工作会议在北京举行",
-      "topic": "中央经济工作会议在北京举行",
-      "eventName": "中央经济工作会议在北京举行",
-      "platform": "知微",
-      "rank": 2,
-      "hot": 6245,
-      "hotValue": 6245,
-      "url": "https://ef.zhiweidata.com/eventRk/c7a3b549ba27352c10181056/profil",
-      "platforms": [
-        {
-          "platform": "知微",
-          "rank": 3,
-          "hot": 6245
-        }
-      ],
-      "totalScore": 80.5,
-      "posScore": 70,
-      "hotScore": 75,
-      "trendScore": 100,
-      "trendEvidence": "排名上升 4→3, 在榜11小时",
-      "resonanceScore": 80,
-      "resonanceEvidence": "两源共振(其他: 中央经济工作会议五个深意)",
-      "duration": "排名上升 4→3, 在榜11小时",
-      "rankChange": "排名上升 4→3, 在榜11小时",
-      "excludeCat": null,
-      "collectedAt": "2026-12-13T21:55:37.077Z",
-      "eventSummary": "围绕「中央经济工作会议在北京举行」所涉事项，相关主体/进展已引发关注，各方对其经过与影响持续讨论。",
-      "propagation": "围绕「中央经济工作会议在北京举行」，公众对该事件本身的关注与讨论形成热度主体；其话题贴近日常关切、具备传播触发点，讨论与转发带动话题持续被关注。",
-      "riskNote": "风险等级：低。可自然关联本地生活消费场景，注意不夸大功效、不做虚假承诺。"
-    },
-    {
-      "level": "A",
-      "seat": "总榜Top3",
-      "title": "习近平赴美国出席G20峰会",
-      "topic": "习近平赴美国出席G20峰会",
-      "eventName": "习近平赴美国出席G20峰会",
+      "title": "习近平抵达美国迈阿密",
+      "topic": "习近平抵达美国迈阿密",
+      "eventName": "习近平抵达美国迈阿密",
       "platform": "抖音",
-      "rank": 3,
-      "hot": 12101342,
-      "hotValue": 12101342,
-      "url": "https://www.douyin.com/search/%E4%B9%A0%E8%BF%91%E5%B9%B3%E8%B5%B4%E7%BE%8E%E5%9B%BD%E5%87%BA%E5%B8%ADG20%E5%B3%B0%E4%BC%9A",
+      "rank": 2,
+      "hot": 12101580,
+      "hotValue": 12101580,
+      "url": "https://www.douyin.com/search/%E4%B9%A0%E8%BF%91%E5%B9%B3%E6%8A%B5%E8%BE%BE%E7%BE%8E%E5%9B%BD%E8%BF%88%E9%98%BF%E5%AF%86",
       "platforms": [
         {
           "platform": "抖音",
           "rank": 1,
-          "hot": 12101342
+          "hot": 12101580
         }
       ],
       "totalScore": 78.1,
-      "posScore": 97.9,
+      "posScore": 98,
       "hotScore": 99,
       "trendScore": 60,
       "trendEvidence": "抖音无在榜时长(按60)",
@@ -97,27 +64,27 @@
       "duration": "抖音无在榜时长(按60)",
       "rankChange": "抖音无在榜时长(按60)",
       "excludeCat": null,
-      "collectedAt": "2026-12-13T21:55:37.077Z",
-      "eventSummary": "围绕「习近平赴美国出席G20峰会」所涉事项，相关主体/进展已引发关注，各方对其经过与影响持续讨论。",
-      "propagation": "围绕「习近平赴美国出席G20峰会」，公众对该事件本身的关注与讨论形成热度主体；其话题贴近日常关切、具备传播触发点，讨论与转发带动话题持续被关注。",
+      "collectedAt": "2026-12-14T06:07:34.177Z",
+      "eventSummary": "围绕「习近平抵达美国迈阿密」所涉事项，相关主体/进展已引发关注，各方对其经过与影响持续讨论。",
+      "propagation": "围绕「习近平抵达美国迈阿密」，公众对该事件本身的关注与讨论形成热度主体；其话题贴近日常关切、具备传播触发点，讨论与转发带动话题持续被关注。",
       "riskNote": "风险等级：低。可自然关联本地生活消费场景，注意不夸大功效、不做虚假承诺。"
     },
     {
       "level": "A",
-      "seat": "总榜Top4",
-      "title": "孙颖莎夺冠",
-      "topic": "孙颖莎夺冠",
-      "eventName": "孙颖莎夺冠",
+      "seat": "总榜Top3",
+      "title": "2026最具幸福感城市发布",
+      "topic": "2026最具幸福感城市发布",
+      "eventName": "2026最具幸福感城市发布",
       "platform": "微博",
-      "rank": 4,
-      "hot": 1560727,
-      "hotValue": 1560727,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%AD%99%E9%A2%96%E8%8E%8E%E5%A4%BA%E5%86%A0%23",
+      "rank": 3,
+      "hot": 292263,
+      "hotValue": 292263,
+      "url": "https://s.weibo.com/weibo?q=%232026%E6%9C%80%E5%85%B7%E5%B9%B8%E7%A6%8F%E6%84%9F%E5%9F%8E%E5%B8%82%E5%8F%91%E5%B8%83%23",
       "platforms": [
         {
           "platform": "微博",
           "rank": 1,
-          "hot": 1560727
+          "hot": 292263
         }
       ],
       "totalScore": 78.1,
@@ -130,27 +97,27 @@
       "duration": "微博单次快照无在榜时长(按60)",
       "rankChange": "微博单次快照无在榜时长(按60)",
       "excludeCat": null,
-      "collectedAt": "2026-12-13T21:55:37.077Z",
-      "eventSummary": "越野跑选手赵家驹在“巨人之旅”赛事中破纪录夺冠，其成绩与表现成为关注焦点。",
-      "propagation": "竞技对抗自带悬念与强代入感；赛果反转 + 关键人物表现制造强戏剧性，观赛情绪与胜负讨论在多个平台同步发酵，传播窗口短而集中。",
-      "riskNote": "风险等级：低。可自然关联本地生活消费场景，注意不夸大功效、不做虚假承诺。"
+      "collectedAt": "2026-12-14T06:07:34.177Z",
+      "eventSummary": "品牌/平台举办新品发布活动，公布新产品与价格，引发用户围观与讨论。",
+      "propagation": "围绕「2026最具幸福感城市发布」，公众对该事件本身的关注与讨论形成热度主体；其话题贴近日常关切、具备传播触发点，讨论与转发带动话题持续被关注。",
+      "riskNote": "风险等级：中。涉及公众人物/监管议题，情绪易极化，仅客观陈述，不娱乐化、不替当事人下结论。"
     },
     {
       "level": "A",
-      "seat": "总榜Top5",
-      "title": "2026珠海航展",
-      "topic": "2026珠海航展",
-      "eventName": "2026珠海航展",
+      "seat": "总榜Top4",
+      "title": "综艺《后会友期》",
+      "topic": "综艺《后会友期》",
+      "eventName": "综艺《后会友期》",
       "platform": "知微",
-      "rank": 5,
-      "hot": 6823,
-      "hotValue": 6823,
-      "url": "https://ef.zhiweidata.com/eventRk/809d09a411781e1410181006/profil",
+      "rank": 4,
+      "hot": 638,
+      "hotValue": 638,
+      "url": "https://ef.zhiweidata.com/eventRk/676677a9cc12533d10180644/profil",
       "platforms": [
         {
           "platform": "知微",
           "rank": 2,
-          "hot": 6823
+          "hot": 638
         }
       ],
       "totalScore": 75.3,
@@ -163,42 +130,42 @@
       "duration": "持续高位(第2名, 在榜11小时)",
       "rankChange": "持续高位(第2名, 在榜11小时)",
       "excludeCat": null,
-      "collectedAt": "2026-12-13T21:55:37.077Z",
-      "eventSummary": "围绕「2026珠海航展」所涉事项，相关主体/进展已引发关注，各方对其经过与影响持续讨论。",
-      "propagation": "围绕「2026珠海航展」，公众对该事件本身的关注与讨论形成热度主体；其话题贴近日常关切、具备传播触发点，讨论与转发带动话题持续被关注。",
+      "collectedAt": "2026-12-14T06:07:34.177Z",
+      "eventSummary": "围绕「综艺《后会友期》」所涉事项，相关主体/进展已引发关注，各方对其经过与影响持续讨论。",
+      "propagation": "围绕「综艺《后会友期》」，公众对该事件本身的关注与讨论形成热度主体；其话题贴近日常关切、具备传播触发点，讨论与转发带动话题持续被关注。",
       "riskNote": "风险等级：低。可自然关联本地生活消费场景，注意不夸大功效、不做虚假承诺。"
     },
     {
-      "level": "A",
-      "seat": "总榜Top6",
-      "title": "综艺《后会友期》",
-      "topic": "综艺《后会友期》",
-      "eventName": "综艺《后会友期》",
+      "level": "B",
+      "seat": "总榜Top5",
+      "title": "中央经济工作会议在北京举行",
+      "topic": "中央经济工作会议在北京举行",
+      "eventName": "中央经济工作会议在北京举行",
       "platform": "知微",
-      "rank": 6,
-      "hot": 3633,
-      "hotValue": 3633,
-      "url": "https://ef.zhiweidata.com/eventRk/676677a9cc12533d10180644/profil",
+      "rank": 5,
+      "hot": 85,
+      "hotValue": 85,
+      "url": "https://ef.zhiweidata.com/eventRk/c7a3b549ba27352c10181056/profil",
       "platforms": [
         {
           "platform": "知微",
           "rank": 4,
-          "hot": 3633
+          "hot": 85
         }
       ],
-      "totalScore": 71.3,
+      "totalScore": 68,
       "posScore": 60,
       "hotScore": 65,
-      "trendScore": 85,
-      "trendEvidence": "持续高位(第4名, 在榜11小时)",
-      "resonanceScore": 80,
-      "resonanceEvidence": "两源共振(其他: 后会友期)",
-      "duration": "持续高位(第4名, 在榜11小时)",
-      "rankChange": "持续高位(第4名, 在榜11小时)",
+      "trendScore": 100,
+      "trendEvidence": "排名上升 8→4, 在榜11小时",
+      "resonanceScore": 45,
+      "resonanceEvidence": "仅单平台, 未确认外部讨论证据",
+      "duration": "排名上升 8→4, 在榜11小时",
+      "rankChange": "排名上升 8→4, 在榜11小时",
       "excludeCat": null,
-      "collectedAt": "2026-12-13T21:55:37.077Z",
-      "eventSummary": "围绕「综艺《后会友期》」所涉事项，相关主体/进展已引发关注，各方对其经过与影响持续讨论。",
-      "propagation": "围绕「综艺《后会友期》」，公众对该事件本身的关注与讨论形成热度主体；其话题贴近日常关切、具备传播触发点，讨论与转发带动话题持续被关注。",
+      "collectedAt": "2026-12-14T06:07:34.177Z",
+      "eventSummary": "围绕「中央经济工作会议在北京举行」所涉事项，相关主体/进展已引发关注，各方对其经过与影响持续讨论。",
+      "propagation": "围绕「中央经济工作会议在北京举行」，公众对该事件本身的关注与讨论形成热度主体；其话题贴近日常关切、具备传播触发点，讨论与转发带动话题持续被关注。",
       "riskNote": "风险等级：低。可自然关联本地生活消费场景，注意不夸大功效、不做虚假承诺。"
     }
   ]
