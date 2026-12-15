@@ -1,41 +1,113 @@
 {
-  "updatedAt": "2026-12-14T14:56:57.519Z",
-  "collectedAt": "2026-12-14T14:56:57.519Z",
-  "date": "2026-12-14",
+  "updatedAt": "2026-12-15T02:31:11.714Z",
+  "collectedAt": "2026-12-15T02:31:11.714Z",
+  "date": "2026-12-15",
   "events": [
     {
       "level": "A",
-      "eventName": "武汉今晚将迎大到暴雪",
-      "topic": "武汉今晚将迎大到暴雪",
-      "score": 84.4,
-      "platform": "抖音",
+      "eventName": "G20峰会迈阿密举行",
+      "topic": "G20峰会迈阿密举行",
+      "score": 82.3,
+      "platform": "知微",
       "platformDetail": {
-        "platform": "抖音",
-        "currentRank": 1,
-        "peakRank": 1,
-        "hotValue": "1187.3w",
-        "collectedAt": "2026-12-14T14:56:57.519Z",
-        "duration": "抖音标记'爆'",
-        "rankChange": "抖音标记'爆'",
-        "link": "https://www.douyin.com/search/%E6%AD%A6%E6%B1%89%E4%BB%8A%E6%99%9A%E5%B0%86%E8%BF%8E%E5%A4%A7%E5%88%B0%E6%9A%B4%E9%9B%AA"
+        "platform": "知微",
+        "currentRank": 2,
+        "peakRank": 2,
+        "hotValue": "1.9w",
+        "collectedAt": "2026-12-15T02:31:11.714Z",
+        "duration": "持续高位(第2名, 在榜11小时)",
+        "rankChange": "持续高位(第2名, 在榜11小时)",
+        "link": "https://ef.zhiweidata.com/eventRk/18b324807c71d40e10181083/profil"
       },
-      "explanation": "围绕「武汉今晚将迎大到暴雪」所涉事项，相关主体/进展已引发关注，各方对其经过与影响持续讨论。",
-      "whyHot": "竞技对抗自带悬念与强代入感；赛果反转 + 关键人物表现制造强戏剧性，观赛情绪与胜负讨论在多个平台同步发酵，传播窗口短而集中。",
+      "explanation": "围绕「G20峰会迈阿密举行」所涉事项，相关主体/进展已引发关注，各方对其经过与影响持续讨论。",
+      "whyHot": "围绕「G20峰会迈阿密举行」，公众对该事件本身的关注与讨论形成热度主体；其话题贴近日常关切、具备传播触发点，讨论与转发带动话题持续被关注。",
       "risk": "风险等级：低。可自然关联本地生活消费场景，注意不夸大功效、不做虚假承诺。",
-      "title": "武汉今晚将迎大到暴雪",
-      "eventSummary": "围绕「武汉今晚将迎大到暴雪」所涉事项，相关主体/进展已引发关注，各方对其经过与影响持续讨论。",
+      "title": "G20峰会迈阿密举行",
+      "eventSummary": "围绕「G20峰会迈阿密举行」所涉事项，相关主体/进展已引发关注，各方对其经过与影响持续讨论。",
       "riskNote": "风险等级：低。可自然关联本地生活消费场景，注意不夸大功效、不做虚假承诺。",
-      "totalScore": 84.4,
-      "source": "抖音",
-      "heat": "1187.3w",
+      "totalScore": 82.3,
+      "source": "知微",
+      "heat": "1.9w",
       "crossPlatform": [
-        "抖音"
+        "知微"
       ],
       "platforms": [
         {
-          "platform": "抖音",
+          "platform": "知微",
+          "rank": 2,
+          "hot": 18586
+        }
+      ]
+    },
+    {
+      "level": "A",
+      "eventName": "甘肃会宁5.8级地震",
+      "topic": "甘肃会宁5.8级地震",
+      "score": 80.8,
+      "platform": "知微",
+      "platformDetail": {
+        "platform": "知微",
+        "currentRank": 1,
+        "peakRank": 1,
+        "hotValue": "2.5w",
+        "collectedAt": "2026-12-15T02:31:11.714Z",
+        "duration": "持续高位(第1名, 在榜11小时)",
+        "rankChange": "持续高位(第1名, 在榜11小时)",
+        "link": "https://ef.zhiweidata.com/eventRk/2b3833274c7b8eeb10181079/profil"
+      },
+      "explanation": "围绕「甘肃会宁5.8级地震」所涉事项，相关主体/进展已引发关注，各方对其经过与影响持续讨论。",
+      "whyHot": "围绕「甘肃会宁5.8级地震」，公众对该事件本身的关注与讨论形成热度主体；其话题贴近日常关切、具备传播触发点，讨论与转发带动话题持续被关注。",
+      "risk": "风险等级：低。可自然关联本地生活消费场景，注意不夸大功效、不做虚假承诺。",
+      "title": "甘肃会宁5.8级地震",
+      "eventSummary": "围绕「甘肃会宁5.8级地震」所涉事项，相关主体/进展已引发关注，各方对其经过与影响持续讨论。",
+      "riskNote": "风险等级：低。可自然关联本地生活消费场景，注意不夸大功效、不做虚假承诺。",
+      "totalScore": 80.8,
+      "source": "知微",
+      "heat": "2.5w",
+      "crossPlatform": [
+        "知微"
+      ],
+      "platforms": [
+        {
+          "platform": "知微",
           "rank": 1,
-          "hot": 11873150
+          "hot": 25352
+        }
+      ]
+    },
+    {
+      "level": "A",
+      "eventName": "特朗普说跟大家介绍我的好朋友",
+      "topic": "特朗普说跟大家介绍我的好朋友",
+      "score": 78.1,
+      "platform": "微博",
+      "platformDetail": {
+        "platform": "微博",
+        "currentRank": 1,
+        "peakRank": 1,
+        "hotValue": "106.8w",
+        "collectedAt": "2026-12-15T02:31:11.714Z",
+        "duration": "微博单次快照无在榜时长(按60)",
+        "rankChange": "微博单次快照无在榜时长(按60)",
+        "link": "https://s.weibo.com/weibo?q=%23%E7%89%B9%E6%9C%97%E6%99%AE%E8%AF%B4%E8%B7%9F%E5%A4%A7%E5%AE%B6%E4%BB%8B%E7%BB%8D%E6%88%91%E7%9A%84%E5%A5%BD%E6%9C%8B%E5%8F%8B%23"
+      },
+      "explanation": "围绕「特朗普说跟大家介绍我的好朋友」所涉事项，相关主体/进展已引发关注，各方对其经过与影响持续讨论。",
+      "whyHot": "围绕「特朗普说跟大家介绍我的好朋友」，公众对该事件本身的关注与讨论形成热度主体；其话题贴近日常关切、具备传播触发点，讨论与转发带动话题持续被关注。",
+      "risk": "风险等级：低。可自然关联本地生活消费场景，注意不夸大功效、不做虚假承诺。",
+      "title": "特朗普说跟大家介绍我的好朋友",
+      "eventSummary": "围绕「特朗普说跟大家介绍我的好朋友」所涉事项，相关主体/进展已引发关注，各方对其经过与影响持续讨论。",
+      "riskNote": "风险等级：低。可自然关联本地生活消费场景，注意不夸大功效、不做虚假承诺。",
+      "totalScore": 78.1,
+      "source": "微博",
+      "heat": "106.8w",
+      "crossPlatform": [
+        "微博"
+      ],
+      "platforms": [
+        {
+          "platform": "微博",
+          "rank": 1,
+          "hot": 1067828
         }
       ]
     },
@@ -43,16 +115,16 @@
       "level": "A",
       "eventName": "中央经济工作会议在北京举行",
       "topic": "中央经济工作会议在北京举行",
-      "score": 80.8,
+      "score": 71.3,
       "platform": "知微",
       "platformDetail": {
         "platform": "知微",
-        "currentRank": 1,
-        "peakRank": 1,
-        "hotValue": "4589",
-        "collectedAt": "2026-12-14T14:56:57.519Z",
-        "duration": "持续高位(第1名, 在榜11小时)",
-        "rankChange": "持续高位(第1名, 在榜11小时)",
+        "currentRank": 4,
+        "peakRank": 4,
+        "hotValue": "4521",
+        "collectedAt": "2026-12-15T02:31:11.714Z",
+        "duration": "持续高位(第4名, 在榜11小时)",
+        "rankChange": "持续高位(第4名, 在榜11小时)",
         "link": "https://ef.zhiweidata.com/eventRk/c7a3b549ba27352c10181056/profil"
       },
       "explanation": "围绕「中央经济工作会议在北京举行」所涉事项，相关主体/进展已引发关注，各方对其经过与影响持续讨论。",
@@ -61,70 +133,34 @@
       "title": "中央经济工作会议在北京举行",
       "eventSummary": "围绕「中央经济工作会议在北京举行」所涉事项，相关主体/进展已引发关注，各方对其经过与影响持续讨论。",
       "riskNote": "风险等级：低。可自然关联本地生活消费场景，注意不夸大功效、不做虚假承诺。",
-      "totalScore": 80.8,
+      "totalScore": 71.3,
       "source": "知微",
-      "heat": "4589",
+      "heat": "4521",
       "crossPlatform": [
         "知微"
       ],
       "platforms": [
         {
           "platform": "知微",
-          "rank": 1,
-          "hot": 4589
+          "rank": 4,
+          "hot": 4521
         }
       ]
     },
     {
-      "level": "A",
-      "eventName": "买车买首饰消费税新规来了",
-      "topic": "买车买首饰消费税新规来了",
-      "score": 78.1,
-      "platform": "微博",
-      "platformDetail": {
-        "platform": "微博",
-        "currentRank": 1,
-        "peakRank": 1,
-        "hotValue": "121.3w",
-        "collectedAt": "2026-12-14T14:56:57.519Z",
-        "duration": "微博单次快照无在榜时长(按60)",
-        "rankChange": "微博单次快照无在榜时长(按60)",
-        "link": "https://s.weibo.com/weibo?q=%23%E4%B9%B0%E8%BD%A6%E4%B9%B0%E9%A6%96%E9%A5%B0%E6%B6%88%E8%B4%B9%E7%A8%8E%E6%96%B0%E8%A7%84%E6%9D%A5%E4%BA%86%23"
-      },
-      "explanation": "华为与赛力斯调整双方在智能汽车业务上的合作模式，涉及技术、渠道与分成安排，行业关注合作走向。",
-      "whyHot": "围绕「买车买首饰消费税新规来了」，公众对该事件本身的关注与讨论形成热度主体；其话题贴近日常关切、具备传播触发点，讨论与转发带动话题持续被关注。",
-      "risk": "风险等级：低。可自然关联本地生活消费场景，注意不夸大功效、不做虚假承诺。",
-      "title": "买车买首饰消费税新规来了",
-      "eventSummary": "华为与赛力斯调整双方在智能汽车业务上的合作模式，涉及技术、渠道与分成安排，行业关注合作走向。",
-      "riskNote": "风险等级：低。可自然关联本地生活消费场景，注意不夸大功效、不做虚假承诺。",
-      "totalScore": 78.1,
-      "source": "微博",
-      "heat": "121.3w",
-      "crossPlatform": [
-        "微博"
-      ],
-      "platforms": [
-        {
-          "platform": "微博",
-          "rank": 1,
-          "hot": 1213416
-        }
-      ]
-    },
-    {
-      "level": "A",
+      "level": "B",
       "eventName": "华人厨师梁杰财在纽约地铁被围殴身亡",
       "topic": "华人厨师梁杰财在纽约地铁被围殴身亡",
-      "score": 75.3,
+      "score": 69.8,
       "platform": "知微",
       "platformDetail": {
         "platform": "知微",
-        "currentRank": 2,
-        "peakRank": 2,
-        "hotValue": "2697",
-        "collectedAt": "2026-12-14T14:56:57.519Z",
-        "duration": "持续高位(第2名, 在榜11小时)",
-        "rankChange": "持续高位(第2名, 在榜11小时)",
+        "currentRank": 3,
+        "peakRank": 3,
+        "hotValue": "6360",
+        "collectedAt": "2026-12-15T02:31:11.714Z",
+        "duration": "持续高位(第3名, 在榜11小时)",
+        "rankChange": "持续高位(第3名, 在榜11小时)",
         "link": "https://ef.zhiweidata.com/eventRk/626ad4791161b47510181008/profil"
       },
       "explanation": "事件造成人员伤亡，警方/相关部门已介入调查，事件起因与后续处理受到公众关注。",
@@ -133,45 +169,9 @@
       "title": "华人厨师梁杰财在纽约地铁被围殴身亡",
       "eventSummary": "事件造成人员伤亡，警方/相关部门已介入调查，事件起因与后续处理受到公众关注。",
       "riskNote": "风险等级：高。涉及个体隐私/高敏感，仅做公共信息服务与理性引导，不披露隐私、不站队审判、不煽动对立。",
-      "totalScore": 75.3,
-      "source": "知微",
-      "heat": "2697",
-      "crossPlatform": [
-        "知微"
-      ],
-      "platforms": [
-        {
-          "platform": "知微",
-          "rank": 2,
-          "hot": 2697
-        }
-      ]
-    },
-    {
-      "level": "B",
-      "eventName": "综艺《后会友期》",
-      "topic": "综艺《后会友期》",
-      "score": 69.8,
-      "platform": "知微",
-      "platformDetail": {
-        "platform": "知微",
-        "currentRank": 3,
-        "peakRank": 3,
-        "hotValue": "2442",
-        "collectedAt": "2026-12-14T14:56:57.519Z",
-        "duration": "持续高位(第3名, 在榜11小时)",
-        "rankChange": "持续高位(第3名, 在榜11小时)",
-        "link": "https://ef.zhiweidata.com/eventRk/676677a9cc12533d10180644/profil"
-      },
-      "explanation": "围绕「综艺《后会友期》」所涉事项，相关主体/进展已引发关注，各方对其经过与影响持续讨论。",
-      "whyHot": "围绕「综艺《后会友期》」，公众对该事件本身的关注与讨论形成热度主体；其话题贴近日常关切、具备传播触发点，讨论与转发带动话题持续被关注。",
-      "risk": "风险等级：低。可自然关联本地生活消费场景，注意不夸大功效、不做虚假承诺。",
-      "title": "综艺《后会友期》",
-      "eventSummary": "围绕「综艺《后会友期》」所涉事项，相关主体/进展已引发关注，各方对其经过与影响持续讨论。",
-      "riskNote": "风险等级：低。可自然关联本地生活消费场景，注意不夸大功效、不做虚假承诺。",
       "totalScore": 69.8,
       "source": "知微",
-      "heat": "2442",
+      "heat": "6360",
       "crossPlatform": [
         "知微"
       ],
@@ -179,43 +179,7 @@
         {
           "platform": "知微",
           "rank": 3,
-          "hot": 2442
-        }
-      ]
-    },
-    {
-      "level": "B",
-      "eventName": "王楚钦男单世界排名第三",
-      "topic": "王楚钦男单世界排名第三",
-      "score": 68,
-      "platform": "知微",
-      "platformDetail": {
-        "platform": "知微",
-        "currentRank": 4,
-        "peakRank": 4,
-        "hotValue": "1871",
-        "collectedAt": "2026-12-14T14:56:57.519Z",
-        "duration": "排名上升 8→4, 在榜5小时",
-        "rankChange": "排名上升 8→4, 在榜5小时",
-        "link": "https://ef.zhiweidata.com/eventRk/999351913d69345b10181011/profil"
-      },
-      "explanation": "围绕「王楚钦男单世界排名第三」所涉事项，相关主体/进展已引发关注，各方对其经过与影响持续讨论。",
-      "whyHot": "围绕「王楚钦男单世界排名第三」，公众对该事件本身的关注与讨论形成热度主体；其话题贴近日常关切、具备传播触发点，讨论与转发带动话题持续被关注。",
-      "risk": "风险等级：低。可自然关联本地生活消费场景，注意不夸大功效、不做虚假承诺。",
-      "title": "王楚钦男单世界排名第三",
-      "eventSummary": "围绕「王楚钦男单世界排名第三」所涉事项，相关主体/进展已引发关注，各方对其经过与影响持续讨论。",
-      "riskNote": "风险等级：低。可自然关联本地生活消费场景，注意不夸大功效、不做虚假承诺。",
-      "totalScore": 68,
-      "source": "知微",
-      "heat": "1871",
-      "crossPlatform": [
-        "知微"
-      ],
-      "platforms": [
-        {
-          "platform": "知微",
-          "rank": 4,
-          "hot": 1871
+          "hot": 6360
         }
       ]
     }
