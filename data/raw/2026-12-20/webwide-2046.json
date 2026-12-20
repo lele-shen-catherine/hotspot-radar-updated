@@ -1,0 +1,3064 @@
+{
+  "code": "200",
+  "data": {
+    "dayHotSum": 200450,
+    "dayHotLevel": "低",
+    "rankDay": [
+      {
+        "time": "2026-12-13",
+        "sumH": 720490,
+        "info": [
+          {
+            "eventId": "626ad4791161b47510181008",
+            "img": "ScreenShot_2026-12-07_154416_067.png",
+            "pointPro": 100,
+            "firstType": "违法犯罪",
+            "name": "华人厨师梁杰财在纽约地铁被围殴身亡",
+            "startTime": 1796313600000,
+            "oldPoint": 0,
+            "pro": 22.13,
+            "hE": 159411,
+            "tags": [
+              "梁杰财",
+              "厨师",
+              "纽约"
+            ]
+          },
+          {
+            "eventId": "31610c36d4c6bb8310181068",
+            "img": "11.png",
+            "pointPro": 99.99,
+            "firstType": "社会",
+            "name": "南京大屠杀死难者国家公祭仪式在南京举行",
+            "startTime": 1797091200000,
+            "oldPoint": 0,
+            "pro": 12.58,
+            "hE": 90672,
+            "tags": [
+              "南京大屠杀",
+              "南京大屠杀死难者国家公祭"
+            ]
+          },
+          {
+            "eventId": "809d09a411781e1410181006",
+            "img": "ScreenShot_2026-12-07_152218_194.png",
+            "pointPro": 99.97,
+            "firstType": "社会",
+            "name": "2026珠海航展",
+            "startTime": 1796572800000,
+            "oldPoint": 0,
+            "pro": 9.75,
+            "hE": 70281,
+            "tags": [
+              "航展",
+              "珠海"
+            ]
+          },
+          {
+            "eventId": "676677a9cc12533d10180644",
+            "img": "1794275654403.png",
+            "pointPro": 99.96,
+            "firstType": "娱乐",
+            "name": "综艺《后会友期》",
+            "startTime": 1792598400000,
+            "oldPoint": 0,
+            "pro": 9.12,
+            "hE": 65719,
+            "tags": [
+              "芒果TV",
+              "综艺节目"
+            ]
+          },
+          {
+            "eventId": "c7a3b549ba27352c10181056",
+            "img": "11.png",
+            "pointPro": 99.95,
+            "firstType": "政务",
+            "name": "中央经济工作会议在北京举行",
+            "startTime": 1796745600000,
+            "oldPoint": 0,
+            "pro": 8.22,
+            "hE": 59194,
+            "tags": [
+              "中央经济工作会议"
+            ]
+          },
+          {
+            "eventId": "2112d406c43548c710181069",
+            "img": "22.png",
+            "pointPro": 99.94,
+            "firstType": "娱乐",
+            "name": "霍启山娜然举行婚礼",
+            "startTime": 1797004800000,
+            "oldPoint": 0,
+            "pro": 7.04,
+            "hE": 50706,
+            "tags": [
+              "霍启山"
+            ]
+          },
+          {
+            "eventId": "25e7bc1d67768d4b10181070",
+            "img": "33.png",
+            "pointPro": 99.92,
+            "firstType": "社会",
+            "name": "坐飞机带充电宝要求拟再升级",
+            "startTime": 1796918400000,
+            "oldPoint": 0,
+            "pro": 4.95,
+            "hE": 35646,
+            "tags": [
+              "充电宝"
+            ]
+          },
+          {
+            "eventId": "b679238413ad654d10181109",
+            "img": "ScreenShot_2026-12-17_235029_328.png",
+            "pointPro": 99.91,
+            "firstType": "社会",
+            "name": "媒体曝光哈尔滨福润食品涉嫌宰销濒死病猪",
+            "startTime": 1796918400000,
+            "oldPoint": 0,
+            "pro": 4.88,
+            "hE": 35178,
+            "tags": [
+              "福润食品",
+              "猪肉",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "37235adb32aa552610181097",
+            "img": "ScreenShot_2026-12-16_224818_741.png",
+            "pointPro": 99.9,
+            "firstType": "社会",
+            "name": "民航局发布充电宝乘机规定征求意见稿",
+            "startTime": 1796918400000,
+            "oldPoint": 0,
+            "pro": 4.5,
+            "hE": 32395,
+            "tags": [
+              "民航局",
+              "充电宝"
+            ]
+          },
+          {
+            "eventId": "d191ee405943e10210181018",
+            "img": "11.png",
+            "pointPro": 99.88,
+            "firstType": "国际",
+            "name": "纽约华人厨师遇袭身亡 数千民众游行",
+            "startTime": 1796400000000,
+            "oldPoint": 0,
+            "pro": 3.3,
+            "hE": 23751,
+            "tags": [
+              "纽约",
+              "人身安全"
+            ]
+          },
+          {
+            "eventId": "otherEventId",
+            "name": "其他",
+            "hE": 97537
+          }
+        ]
+      },
+      {
+        "time": "2026-12-14",
+        "sumH": 1788208,
+        "info": [
+          {
+            "eventId": "2b3833274c7b8eeb10181079",
+            "img": "11.png",
+            "pointPro": 100,
+            "firstType": "灾难",
+            "name": "甘肃会宁5.8级地震",
+            "startTime": 1797177600000,
+            "oldPoint": 78,
+            "pro": 53.38,
+            "hE": 954561,
+            "tags": [
+              "地震",
+              "甘肃"
+            ]
+          },
+          {
+            "eventId": "18b324807c71d40e10181083",
+            "img": "44.png",
+            "pointPro": 99.99,
+            "firstType": "国际",
+            "name": "G20峰会迈阿密举行",
+            "startTime": 1797177600000,
+            "oldPoint": 22,
+            "pro": 10.11,
+            "hE": 180769,
+            "tags": [
+              "G20"
+            ]
+          },
+          {
+            "eventId": "c7a3b549ba27352c10181056",
+            "img": "11.png",
+            "pointPro": 99.98,
+            "firstType": "政务",
+            "name": "中央经济工作会议在北京举行",
+            "startTime": 1796745600000,
+            "oldPoint": 4,
+            "pro": 4.61,
+            "hE": 82428,
+            "tags": [
+              "中央经济工作会议"
+            ]
+          },
+          {
+            "eventId": "676677a9cc12533d10180644",
+            "img": "1794275654403.png",
+            "pointPro": 99.97,
+            "firstType": "娱乐",
+            "name": "综艺《后会友期》",
+            "startTime": 1792598400000,
+            "oldPoint": 3,
+            "pro": 4.3,
+            "hE": 76897,
+            "tags": [
+              "芒果TV",
+              "综艺节目"
+            ]
+          },
+          {
+            "eventId": "626ad4791161b47510181008",
+            "img": "ScreenShot_2026-12-07_154416_067.png",
+            "pointPro": 99.96,
+            "firstType": "违法犯罪",
+            "name": "华人厨师梁杰财在纽约地铁被围殴身亡",
+            "startTime": 1796313600000,
+            "oldPoint": 0,
+            "pro": 4.26,
+            "hE": 76092,
+            "tags": [
+              "梁杰财",
+              "厨师",
+              "纽约"
+            ]
+          },
+          {
+            "eventId": "809d09a411781e1410181006",
+            "img": "ScreenShot_2026-12-07_152218_194.png",
+            "pointPro": 99.94,
+            "firstType": "社会",
+            "name": "2026珠海航展",
+            "startTime": 1796572800000,
+            "oldPoint": 2,
+            "pro": 3.01,
+            "hE": 53852,
+            "tags": [
+              "航展",
+              "珠海"
+            ]
+          },
+          {
+            "eventId": "bccc45dacc26a21510181082",
+            "img": "33.png",
+            "pointPro": 99.93,
+            "firstType": "企业",
+            "name": "贾跃亭宣布放弃造车",
+            "startTime": 1797177600000,
+            "oldPoint": 86,
+            "pro": 2.83,
+            "hE": 50580,
+            "tags": [
+              "贾跃亭",
+              "法拉第",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "b679238413ad654d10181109",
+            "img": "ScreenShot_2026-12-17_235029_328.png",
+            "pointPro": 99.92,
+            "firstType": "社会",
+            "name": "媒体曝光哈尔滨福润食品涉嫌宰销濒死病猪",
+            "startTime": 1796918400000,
+            "oldPoint": 7,
+            "pro": 2.11,
+            "hE": 37658,
+            "tags": [
+              "福润食品",
+              "猪肉",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "9341844350b8007310181080",
+            "img": "22.png",
+            "pointPro": 99.91,
+            "firstType": "企业",
+            "name": "豆包手机下线系统级智能体服务",
+            "startTime": 1797177600000,
+            "oldPoint": 65,
+            "pro": 1.84,
+            "hE": 32842,
+            "tags": [
+              "字节跳动",
+              "豆包手机",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "2112d406c43548c710181069",
+            "img": "22.png",
+            "pointPro": 99.9,
+            "firstType": "娱乐",
+            "name": "霍启山娜然举行婚礼",
+            "startTime": 1797004800000,
+            "oldPoint": 5,
+            "pro": 1.54,
+            "hE": 27578,
+            "tags": [
+              "霍启山"
+            ]
+          },
+          {
+            "eventId": "otherEventId",
+            "name": "其他",
+            "hE": 214951
+          }
+        ]
+      },
+      {
+        "time": "2026-12-15",
+        "sumH": 1128982,
+        "info": [
+          {
+            "eventId": "2b3833274c7b8eeb10181079",
+            "img": "11.png",
+            "pointPro": 100,
+            "firstType": "灾难",
+            "name": "甘肃会宁5.8级地震",
+            "startTime": 1797177600000,
+            "oldPoint": 0,
+            "pro": 21.94,
+            "hE": 247707,
+            "tags": [
+              "地震",
+              "甘肃"
+            ]
+          },
+          {
+            "eventId": "18b324807c71d40e10181083",
+            "img": "44.png",
+            "pointPro": 99.99,
+            "firstType": "国际",
+            "name": "G20峰会迈阿密举行",
+            "startTime": 1797177600000,
+            "oldPoint": 1,
+            "pro": 18.5,
+            "hE": 208880,
+            "tags": [
+              "G20"
+            ]
+          },
+          {
+            "eventId": "676677a9cc12533d10180644",
+            "img": "1794275654403.png",
+            "pointPro": 99.98,
+            "firstType": "娱乐",
+            "name": "综艺《后会友期》",
+            "startTime": 1792598400000,
+            "oldPoint": 3,
+            "pro": 10.55,
+            "hE": 119071,
+            "tags": [
+              "芒果TV",
+              "综艺节目"
+            ]
+          },
+          {
+            "eventId": "626ad4791161b47510181008",
+            "img": "ScreenShot_2026-12-07_154416_067.png",
+            "pointPro": 99.97,
+            "firstType": "违法犯罪",
+            "name": "华人厨师梁杰财在纽约地铁被围殴身亡",
+            "startTime": 1796313600000,
+            "oldPoint": 4,
+            "pro": 5.32,
+            "hE": 60072,
+            "tags": [
+              "梁杰财",
+              "厨师",
+              "纽约"
+            ]
+          },
+          {
+            "eventId": "1244e560d25a089110181085",
+            "img": "11.png",
+            "pointPro": 99.96,
+            "firstType": "企业",
+            "name": "红果被曝推付费免广告",
+            "startTime": 1797264000000,
+            "oldPoint": 91,
+            "pro": 5.2,
+            "hE": 58665,
+            "tags": [
+              "红果",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "1159e25206e494c310181087",
+            "img": "33.png",
+            "pointPro": 99.95,
+            "firstType": "国际",
+            "name": "巴菲特1600亿美元遗产曝光",
+            "startTime": 1797264000000,
+            "oldPoint": 87,
+            "pro": 4.51,
+            "hE": 50963,
+            "tags": [
+              "巴菲特"
+            ]
+          },
+          {
+            "eventId": "c7a3b549ba27352c10181056",
+            "img": "11.png",
+            "pointPro": 99.94,
+            "firstType": "政务",
+            "name": "中央经济工作会议在北京举行",
+            "startTime": 1796745600000,
+            "oldPoint": 2,
+            "pro": 4.36,
+            "hE": 49198,
+            "tags": [
+              "中央经济工作会议"
+            ]
+          },
+          {
+            "eventId": "b679238413ad654d10181109",
+            "img": "ScreenShot_2026-12-17_235029_328.png",
+            "pointPro": 99.93,
+            "firstType": "社会",
+            "name": "媒体曝光哈尔滨福润食品涉嫌宰销濒死病猪",
+            "startTime": 1796918400000,
+            "oldPoint": 7,
+            "pro": 4.03,
+            "hE": 45461,
+            "tags": [
+              "福润食品",
+              "猪肉",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "0225a5cb4a5c6dde10180488",
+            "img": "1792981716735.png",
+            "pointPro": 99.92,
+            "firstType": "企业",
+            "name": "演员张亮与张亮麻辣烫梦幻联动",
+            "startTime": 1792598400000,
+            "oldPoint": 79,
+            "pro": 3.27,
+            "hE": 36968,
+            "tags": [
+              "张亮麻辣烫"
+            ]
+          },
+          {
+            "eventId": "7ad4a4b015a7269710181001",
+            "img": "33.png",
+            "pointPro": 99.91,
+            "firstType": "社会",
+            "name": "北京全市普降大雪",
+            "startTime": 1796486400000,
+            "oldPoint": 12,
+            "pro": 2.38,
+            "hE": 26816,
+            "tags": [
+              "大雪",
+              "北京"
+            ]
+          },
+          {
+            "eventId": "otherEventId",
+            "name": "其他",
+            "hE": 225181
+          }
+        ]
+      },
+      {
+        "time": "2026-12-16",
+        "sumH": 1161172,
+        "info": [
+          {
+            "eventId": "18b324807c71d40e10181083",
+            "img": "44.png",
+            "pointPro": 100,
+            "firstType": "国际",
+            "name": "G20峰会迈阿密举行",
+            "startTime": 1797177600000,
+            "oldPoint": 1,
+            "pro": 13.99,
+            "hE": 162393,
+            "tags": [
+              "G20"
+            ]
+          },
+          {
+            "eventId": "1bb5b28a909eeca310181095",
+            "img": "ScreenShot_2026-12-16_223432_189.png",
+            "pointPro": 99.99,
+            "firstType": "娱乐",
+            "name": "北京警方通报荣某某涉嫌强奸被刑拘",
+            "startTime": 1797350400000,
+            "oldPoint": 94,
+            "pro": 13.34,
+            "hE": 154857,
+            "tags": [
+              "荣梓杉",
+              "刑拘"
+            ]
+          },
+          {
+            "eventId": "2b3833274c7b8eeb10181079",
+            "img": "11.png",
+            "pointPro": 99.98,
+            "firstType": "灾难",
+            "name": "甘肃会宁5.8级地震",
+            "startTime": 1797177600000,
+            "oldPoint": 0,
+            "pro": 11.49,
+            "hE": 133438,
+            "tags": [
+              "地震",
+              "甘肃"
+            ]
+          },
+          {
+            "eventId": "676677a9cc12533d10180644",
+            "img": "1794275654403.png",
+            "pointPro": 99.97,
+            "firstType": "娱乐",
+            "name": "综艺《后会友期》",
+            "startTime": 1792598400000,
+            "oldPoint": 2,
+            "pro": 6.24,
+            "hE": 72403,
+            "tags": [
+              "芒果TV",
+              "综艺节目"
+            ]
+          },
+          {
+            "eventId": "d710aa65249d8c9e10181102",
+            "img": "11.png",
+            "pointPro": 99.96,
+            "firstType": "娱乐",
+            "name": "复联5口碑两极分化",
+            "startTime": 1797350400000,
+            "oldPoint": 34,
+            "pro": 5.5,
+            "hE": 63829,
+            "tags": [
+              "复仇者联盟5"
+            ]
+          },
+          {
+            "eventId": "37235adb32aa552610181097",
+            "img": "ScreenShot_2026-12-16_224818_741.png",
+            "pointPro": 99.95,
+            "firstType": "社会",
+            "name": "民航局发布充电宝乘机规定征求意见稿",
+            "startTime": 1796918400000,
+            "oldPoint": 11,
+            "pro": 4.87,
+            "hE": 56503,
+            "tags": [
+              "民航局",
+              "充电宝"
+            ]
+          },
+          {
+            "eventId": "1244e560d25a089110181085",
+            "img": "11.png",
+            "pointPro": 99.93,
+            "firstType": "企业",
+            "name": "红果被曝推付费免广告",
+            "startTime": 1797264000000,
+            "oldPoint": 4,
+            "pro": 4.83,
+            "hE": 56072,
+            "tags": [
+              "红果",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "25e7bc1d67768d4b10181070",
+            "img": "33.png",
+            "pointPro": 99.92,
+            "firstType": "社会",
+            "name": "坐飞机带充电宝要求拟再升级",
+            "startTime": 1796918400000,
+            "oldPoint": 13,
+            "pro": 3.57,
+            "hE": 41444,
+            "tags": [
+              "充电宝"
+            ]
+          },
+          {
+            "eventId": "dec387b4eb21501010181119",
+            "img": "33.png",
+            "pointPro": 99.91,
+            "firstType": "企业",
+            "name": "豆包工作日活突破1200万",
+            "startTime": 1797350400000,
+            "oldPoint": 53,
+            "pro": 3.05,
+            "hE": 35416,
+            "tags": [
+              "豆包"
+            ]
+          },
+          {
+            "eventId": "c7a3b549ba27352c10181056",
+            "img": "11.png",
+            "pointPro": 99.9,
+            "firstType": "政务",
+            "name": "中央经济工作会议在北京举行",
+            "startTime": 1796745600000,
+            "oldPoint": 6,
+            "pro": 2.96,
+            "hE": 34375,
+            "tags": [
+              "中央经济工作会议"
+            ]
+          },
+          {
+            "eventId": "otherEventId",
+            "name": "其他",
+            "hE": 350442
+          }
+        ]
+      },
+      {
+        "time": "2026-12-17",
+        "sumH": 1110015,
+        "info": [
+          {
+            "eventId": "1bb5b28a909eeca310181095",
+            "img": "ScreenShot_2026-12-16_223432_189.png",
+            "pointPro": 100,
+            "firstType": "娱乐",
+            "name": "北京警方通报荣某某涉嫌强奸被刑拘",
+            "startTime": 1797350400000,
+            "oldPoint": 1,
+            "pro": 18.6,
+            "hE": 206425,
+            "tags": [
+              "荣梓杉",
+              "刑拘"
+            ]
+          },
+          {
+            "eventId": "676677a9cc12533d10180644",
+            "img": "1794275654403.png",
+            "pointPro": 99.98,
+            "firstType": "娱乐",
+            "name": "综艺《后会友期》",
+            "startTime": 1792598400000,
+            "oldPoint": 3,
+            "pro": 17.33,
+            "hE": 192340,
+            "tags": [
+              "芒果TV",
+              "综艺节目"
+            ]
+          },
+          {
+            "eventId": "102a604860a2a19810181118",
+            "img": "22.png",
+            "pointPro": 99.96,
+            "firstType": "娱乐",
+            "name": "羊年春晚官宣",
+            "startTime": 1797436800000,
+            "oldPoint": 92,
+            "pro": 12.14,
+            "hE": 134803,
+            "tags": [
+              "春晚"
+            ]
+          },
+          {
+            "eventId": "2b3833274c7b8eeb10181079",
+            "img": "11.png",
+            "pointPro": 99.95,
+            "firstType": "灾难",
+            "name": "甘肃会宁5.8级地震",
+            "startTime": 1797177600000,
+            "oldPoint": 2,
+            "pro": 9.75,
+            "hE": 108235,
+            "tags": [
+              "地震",
+              "甘肃"
+            ]
+          },
+          {
+            "eventId": "46c6730eb0a091db10181110",
+            "img": "ScreenShot_2026-12-17_235326_427.png",
+            "pointPro": 99.93,
+            "firstType": "企业",
+            "name": "快手幽灵外卖案被罚没4.17亿元",
+            "startTime": 1797436800000,
+            "oldPoint": 93,
+            "pro": 8.2,
+            "hE": 91062,
+            "tags": [
+              "快手",
+              "外卖",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "18b324807c71d40e10181083",
+            "img": "44.png",
+            "pointPro": 99.91,
+            "firstType": "国际",
+            "name": "G20峰会迈阿密举行",
+            "startTime": 1797177600000,
+            "oldPoint": 0,
+            "pro": 7.73,
+            "hE": 85765,
+            "tags": [
+              "G20"
+            ]
+          },
+          {
+            "eventId": "37235adb32aa552610181097",
+            "img": "ScreenShot_2026-12-16_224818_741.png",
+            "pointPro": 99.89,
+            "firstType": "社会",
+            "name": "民航局发布充电宝乘机规定征求意见稿",
+            "startTime": 1796918400000,
+            "oldPoint": 5,
+            "pro": 5.65,
+            "hE": 62668,
+            "tags": [
+              "民航局",
+              "充电宝"
+            ]
+          },
+          {
+            "eventId": "d710aa65249d8c9e10181102",
+            "img": "11.png",
+            "pointPro": 99.88,
+            "firstType": "娱乐",
+            "name": "复联5口碑两极分化",
+            "startTime": 1797350400000,
+            "oldPoint": 4,
+            "pro": 3.79,
+            "hE": 42029,
+            "tags": [
+              "复仇者联盟5"
+            ]
+          },
+          {
+            "eventId": "25e7bc1d67768d4b10181070",
+            "img": "33.png",
+            "pointPro": 99.86,
+            "firstType": "社会",
+            "name": "坐飞机带充电宝要求拟再升级",
+            "startTime": 1796918400000,
+            "oldPoint": 7,
+            "pro": 2.65,
+            "hE": 29386,
+            "tags": [
+              "充电宝"
+            ]
+          },
+          {
+            "eventId": "74c423874076e60910181100",
+            "img": "ScreenShot_2026-12-17_071945_875.png",
+            "pointPro": 99.84,
+            "firstType": "企业",
+            "name": "南京女子带狗吃自助火锅引争议",
+            "startTime": 1797264000000,
+            "oldPoint": 26,
+            "pro": 1.82,
+            "hE": 20201,
+            "tags": [
+              "十尾鲜",
+              "火锅",
+              "危机",
+              "争议"
+            ]
+          },
+          {
+            "eventId": "otherEventId",
+            "name": "其他",
+            "hE": 137101
+          }
+        ]
+      },
+      {
+        "time": "2026-12-18",
+        "sumH": 569390,
+        "info": [
+          {
+            "eventId": "676677a9cc12533d10180644",
+            "img": "1794275654403.png",
+            "pointPro": 100,
+            "firstType": "娱乐",
+            "name": "综艺《后会友期》",
+            "startTime": 1792598400000,
+            "oldPoint": 1,
+            "pro": 26.15,
+            "hE": 148888,
+            "tags": [
+              "芒果TV",
+              "综艺节目"
+            ]
+          },
+          {
+            "eventId": "1bb5b28a909eeca310181095",
+            "img": "ScreenShot_2026-12-16_223432_189.png",
+            "pointPro": 99.98,
+            "firstType": "娱乐",
+            "name": "北京警方通报荣某某涉嫌强奸被刑拘",
+            "startTime": 1797350400000,
+            "oldPoint": 0,
+            "pro": 20.76,
+            "hE": 118220,
+            "tags": [
+              "荣梓杉",
+              "刑拘"
+            ]
+          },
+          {
+            "eventId": "102a604860a2a19810181118",
+            "img": "22.png",
+            "pointPro": 99.96,
+            "firstType": "娱乐",
+            "name": "羊年春晚官宣",
+            "startTime": 1797436800000,
+            "oldPoint": 2,
+            "pro": 12.4,
+            "hE": 70597,
+            "tags": [
+              "春晚"
+            ]
+          },
+          {
+            "eventId": "46c6730eb0a091db10181110",
+            "img": "ScreenShot_2026-12-17_235326_427.png",
+            "pointPro": 99.94,
+            "firstType": "企业",
+            "name": "快手幽灵外卖案被罚没4.17亿元",
+            "startTime": 1797436800000,
+            "oldPoint": 4,
+            "pro": 7.43,
+            "hE": 42328,
+            "tags": [
+              "快手",
+              "外卖",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "2b3833274c7b8eeb10181079",
+            "img": "11.png",
+            "pointPro": 99.93,
+            "firstType": "灾难",
+            "name": "甘肃会宁5.8级地震",
+            "startTime": 1797177600000,
+            "oldPoint": 3,
+            "pro": 7.4,
+            "hE": 42150,
+            "tags": [
+              "地震",
+              "甘肃"
+            ]
+          },
+          {
+            "eventId": "d710aa65249d8c9e10181102",
+            "img": "11.png",
+            "pointPro": 99.91,
+            "firstType": "娱乐",
+            "name": "复联5口碑两极分化",
+            "startTime": 1797350400000,
+            "oldPoint": 7,
+            "pro": 4.84,
+            "hE": 27586,
+            "tags": [
+              "复仇者联盟5"
+            ]
+          },
+          {
+            "eventId": "18b324807c71d40e10181083",
+            "img": "44.png",
+            "pointPro": 99.89,
+            "firstType": "国际",
+            "name": "G20峰会迈阿密举行",
+            "startTime": 1797177600000,
+            "oldPoint": 5,
+            "pro": 4.23,
+            "hE": 24100,
+            "tags": [
+              "G20"
+            ]
+          },
+          {
+            "eventId": "065e7da3c3a01cc410181125",
+            "img": "ScreenShot_2026-12-18_202659_710.png",
+            "pointPro": 99.87,
+            "firstType": "社会",
+            "name": "China GT上海站赛车碰撞起火致2伤，承办单位被罚50万",
+            "startTime": 1797523200000,
+            "oldPoint": 71,
+            "pro": 2.53,
+            "hE": 14406,
+            "tags": [
+              "China GT",
+              "赛车",
+              "起火"
+            ]
+          },
+          {
+            "eventId": "9114e2b047c5283410181121",
+            "img": "44.png",
+            "pointPro": 99.85,
+            "firstType": "企业",
+            "name": "苹果收紧Apple账户换区限制",
+            "startTime": 1797436800000,
+            "oldPoint": 32,
+            "pro": 2.48,
+            "hE": 14130,
+            "tags": [
+              "苹果",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "37235adb32aa552610181097",
+            "img": "ScreenShot_2026-12-16_224818_741.png",
+            "pointPro": 99.83,
+            "firstType": "社会",
+            "name": "民航局发布充电宝乘机规定征求意见稿",
+            "startTime": 1796918400000,
+            "oldPoint": 6,
+            "pro": 1.72,
+            "hE": 9802,
+            "tags": [
+              "民航局",
+              "充电宝"
+            ]
+          },
+          {
+            "eventId": "otherEventId",
+            "name": "其他",
+            "hE": 57183
+          }
+        ]
+      },
+      {
+        "time": "2026-12-19",
+        "sumH": 556058,
+        "info": [
+          {
+            "eventId": "d0816ec012b10e5c10181047",
+            "img": "ScreenShot_2026-12-09_175010_181.png",
+            "pointPro": 100,
+            "firstType": "企业",
+            "name": "三台新车同位置断踏板，尊界V800陷信任危机",
+            "startTime": 1791388800000,
+            "oldPoint": 41,
+            "pro": 65,
+            "hE": 361412,
+            "tags": [
+              "江淮汽车",
+              "懂车帝",
+              "尊界",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "676677a9cc12533d10180644",
+            "img": "1794275654403.png",
+            "pointPro": 99.98,
+            "firstType": "娱乐",
+            "name": "综艺《后会友期》",
+            "startTime": 1792598400000,
+            "oldPoint": 0,
+            "pro": 14.32,
+            "hE": 79612,
+            "tags": [
+              "芒果TV",
+              "综艺节目"
+            ]
+          },
+          {
+            "eventId": "18b324807c71d40e10181083",
+            "img": "44.png",
+            "pointPro": 99.96,
+            "firstType": "国际",
+            "name": "G20峰会迈阿密举行",
+            "startTime": 1797177600000,
+            "oldPoint": 6,
+            "pro": 6.65,
+            "hE": 36987,
+            "tags": [
+              "G20"
+            ]
+          },
+          {
+            "eventId": "1bb5b28a909eeca310181095",
+            "img": "ScreenShot_2026-12-16_223432_189.png",
+            "pointPro": 99.94,
+            "firstType": "娱乐",
+            "name": "北京警方通报荣某某涉嫌强奸被刑拘",
+            "startTime": 1797350400000,
+            "oldPoint": 1,
+            "pro": 2.81,
+            "hE": 15626,
+            "tags": [
+              "荣梓杉",
+              "刑拘"
+            ]
+          },
+          {
+            "eventId": "2b3833274c7b8eeb10181079",
+            "img": "11.png",
+            "pointPro": 99.92,
+            "firstType": "灾难",
+            "name": "甘肃会宁5.8级地震",
+            "startTime": 1797177600000,
+            "oldPoint": 4,
+            "pro": 2.75,
+            "hE": 15293,
+            "tags": [
+              "地震",
+              "甘肃"
+            ]
+          },
+          {
+            "eventId": "102a604860a2a19810181118",
+            "img": "22.png",
+            "pointPro": 99.91,
+            "firstType": "娱乐",
+            "name": "羊年春晚官宣",
+            "startTime": 1797436800000,
+            "oldPoint": 2,
+            "pro": 1.95,
+            "hE": 10833,
+            "tags": [
+              "春晚"
+            ]
+          },
+          {
+            "eventId": "d710aa65249d8c9e10181102",
+            "img": "11.png",
+            "pointPro": 99.89,
+            "firstType": "娱乐",
+            "name": "复联5口碑两极分化",
+            "startTime": 1797350400000,
+            "oldPoint": 5,
+            "pro": 0.87,
+            "hE": 4832,
+            "tags": [
+              "复仇者联盟5"
+            ]
+          },
+          {
+            "eventId": "46c6730eb0a091db10181110",
+            "img": "ScreenShot_2026-12-17_235326_427.png",
+            "pointPro": 99.87,
+            "firstType": "企业",
+            "name": "快手幽灵外卖案被罚没4.17亿元",
+            "startTime": 1797436800000,
+            "oldPoint": 3,
+            "pro": 0.83,
+            "hE": 4630,
+            "tags": [
+              "快手",
+              "外卖",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "ca27e66d33bcda7b10180758",
+            "img": "1794887894738.png",
+            "pointPro": 99.85,
+            "firstType": "政务",
+            "name": "2026 APEC深圳峰会",
+            "startTime": 1794758400000,
+            "oldPoint": 10,
+            "pro": 0.76,
+            "hE": 4235,
+            "tags": [
+              "APEC会议"
+            ]
+          },
+          {
+            "eventId": "37235adb32aa552610181097",
+            "img": "ScreenShot_2026-12-16_224818_741.png",
+            "pointPro": 99.83,
+            "firstType": "社会",
+            "name": "民航局发布充电宝乘机规定征求意见稿",
+            "startTime": 1796918400000,
+            "oldPoint": 9,
+            "pro": 0.62,
+            "hE": 3426,
+            "tags": [
+              "民航局",
+              "充电宝"
+            ]
+          },
+          {
+            "eventId": "otherEventId",
+            "name": "其他",
+            "hE": 19172
+          }
+        ]
+      }
+    ],
+    "rankHour": [
+      {
+        "time": "2026-12-20 08",
+        "sumH": 9552,
+        "info": [
+          {
+            "eventId": "d0816ec012b10e5c10181047",
+            "img": "ScreenShot_2026-12-09_175010_181.png",
+            "pointPro": 100,
+            "firstType": "企业",
+            "name": "三台新车同位置断踏板，尊界V800陷信任危机",
+            "startTime": 1791388800000,
+            "oldPoint": 0,
+            "pro": 61.74,
+            "hE": 5898,
+            "tags": [
+              "江淮汽车",
+              "懂车帝",
+              "尊界",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "18b324807c71d40e10181083",
+            "img": "44.png",
+            "pointPro": 99.95,
+            "firstType": "国际",
+            "name": "G20峰会迈阿密举行",
+            "startTime": 1797177600000,
+            "oldPoint": 0,
+            "pro": 8.76,
+            "hE": 837,
+            "tags": [
+              "G20"
+            ]
+          },
+          {
+            "eventId": "2b3833274c7b8eeb10181079",
+            "img": "11.png",
+            "pointPro": 99.9,
+            "firstType": "灾难",
+            "name": "甘肃会宁5.8级地震",
+            "startTime": 1797177600000,
+            "oldPoint": 0,
+            "pro": 6.82,
+            "hE": 651,
+            "tags": [
+              "地震",
+              "甘肃"
+            ]
+          },
+          {
+            "eventId": "0265706546a2d92810181105",
+            "img": "44.png",
+            "pointPro": 99.86,
+            "firstType": "企业",
+            "name": "GPT-6.3 Astra还原碎纸文件",
+            "startTime": 1797350400000,
+            "oldPoint": 0,
+            "pro": 5.34,
+            "hE": 510,
+            "tags": [
+              " OpenAI",
+              "AI"
+            ]
+          },
+          {
+            "eventId": "676677a9cc12533d10180644",
+            "img": "1794275654403.png",
+            "pointPro": 99.81,
+            "firstType": "娱乐",
+            "name": "综艺《后会友期》",
+            "startTime": 1792598400000,
+            "oldPoint": 0,
+            "pro": 4.59,
+            "hE": 439,
+            "tags": [
+              "芒果TV",
+              "综艺节目"
+            ]
+          },
+          {
+            "eventId": "1bb5b28a909eeca310181095",
+            "img": "ScreenShot_2026-12-16_223432_189.png",
+            "pointPro": 99.76,
+            "firstType": "娱乐",
+            "name": "北京警方通报荣某某涉嫌强奸被刑拘",
+            "startTime": 1797350400000,
+            "oldPoint": 0,
+            "pro": 3.45,
+            "hE": 329,
+            "tags": [
+              "荣梓杉",
+              "刑拘"
+            ]
+          },
+          {
+            "eventId": "102a604860a2a19810181118",
+            "img": "22.png",
+            "pointPro": 99.71,
+            "firstType": "娱乐",
+            "name": "羊年春晚官宣",
+            "startTime": 1797436800000,
+            "oldPoint": 0,
+            "pro": 2.66,
+            "hE": 254,
+            "tags": [
+              "春晚"
+            ]
+          },
+          {
+            "eventId": "ca27e66d33bcda7b10180758",
+            "img": "1794887894738.png",
+            "pointPro": 99.67,
+            "firstType": "政务",
+            "name": "2026 APEC深圳峰会",
+            "startTime": 1794758400000,
+            "oldPoint": 0,
+            "pro": 1.86,
+            "hE": 178,
+            "tags": [
+              "APEC会议"
+            ]
+          },
+          {
+            "eventId": "4a376e665d27b6d310180233",
+            "img": "1790576962406.png",
+            "pointPro": 99.62,
+            "firstType": "娱乐",
+            "name": "电影《复仇者联盟4:终局之战（加码臻享版）》",
+            "startTime": 1787673600000,
+            "oldPoint": 0,
+            "pro": 1.23,
+            "hE": 118,
+            "tags": [
+              "电影"
+            ]
+          },
+          {
+            "eventId": "02b38c91e944c3b510181117",
+            "img": "11.png",
+            "pointPro": 99.57,
+            "firstType": "国际",
+            "name": "博主回应网红宫百万白虎被带走",
+            "startTime": 1797350400000,
+            "oldPoint": 0,
+            "pro": 0.82,
+            "hE": 78,
+            "tags": [
+              "动物保护",
+              "乌克兰"
+            ]
+          },
+          {
+            "eventId": "otherEventId",
+            "name": "其他",
+            "hE": 260
+          }
+        ]
+      },
+      {
+        "time": "2026-12-20 09",
+        "sumH": 14107,
+        "info": [
+          {
+            "eventId": "d0816ec012b10e5c10181047",
+            "img": "ScreenShot_2026-12-09_175010_181.png",
+            "pointPro": 100,
+            "firstType": "企业",
+            "name": "三台新车同位置断踏板，尊界V800陷信任危机",
+            "startTime": 1791388800000,
+            "oldPoint": 0,
+            "pro": 49.68,
+            "hE": 7007,
+            "tags": [
+              "江淮汽车",
+              "懂车帝",
+              "尊界",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "676677a9cc12533d10180644",
+            "img": "1794275654403.png",
+            "pointPro": 99.96,
+            "firstType": "娱乐",
+            "name": "综艺《后会友期》",
+            "startTime": 1792598400000,
+            "oldPoint": 4,
+            "pro": 11.8,
+            "hE": 1664,
+            "tags": [
+              "芒果TV",
+              "综艺节目"
+            ]
+          },
+          {
+            "eventId": "2b3833274c7b8eeb10181079",
+            "img": "11.png",
+            "pointPro": 99.91,
+            "firstType": "灾难",
+            "name": "甘肃会宁5.8级地震",
+            "startTime": 1797177600000,
+            "oldPoint": 2,
+            "pro": 10.85,
+            "hE": 1530,
+            "tags": [
+              "地震",
+              "甘肃"
+            ]
+          },
+          {
+            "eventId": "d710aa65249d8c9e10181102",
+            "img": "11.png",
+            "pointPro": 99.87,
+            "firstType": "娱乐",
+            "name": "复联5口碑两极分化",
+            "startTime": 1797350400000,
+            "oldPoint": 28,
+            "pro": 6.71,
+            "hE": 947,
+            "tags": [
+              "复仇者联盟5"
+            ]
+          },
+          {
+            "eventId": "18b324807c71d40e10181083",
+            "img": "44.png",
+            "pointPro": 99.83,
+            "firstType": "国际",
+            "name": "G20峰会迈阿密举行",
+            "startTime": 1797177600000,
+            "oldPoint": 1,
+            "pro": 4.76,
+            "hE": 672,
+            "tags": [
+              "G20"
+            ]
+          },
+          {
+            "eventId": "1bb5b28a909eeca310181095",
+            "img": "ScreenShot_2026-12-16_223432_189.png",
+            "pointPro": 99.78,
+            "firstType": "娱乐",
+            "name": "北京警方通报荣某某涉嫌强奸被刑拘",
+            "startTime": 1797350400000,
+            "oldPoint": 5,
+            "pro": 4.72,
+            "hE": 665,
+            "tags": [
+              "荣梓杉",
+              "刑拘"
+            ]
+          },
+          {
+            "eventId": "ca27e66d33bcda7b10180758",
+            "img": "1794887894738.png",
+            "pointPro": 99.74,
+            "firstType": "政务",
+            "name": "2026 APEC深圳峰会",
+            "startTime": 1794758400000,
+            "oldPoint": 7,
+            "pro": 3.5,
+            "hE": 493,
+            "tags": [
+              "APEC会议"
+            ]
+          },
+          {
+            "eventId": "102a604860a2a19810181118",
+            "img": "22.png",
+            "pointPro": 99.7,
+            "firstType": "娱乐",
+            "name": "羊年春晚官宣",
+            "startTime": 1797436800000,
+            "oldPoint": 6,
+            "pro": 1.99,
+            "hE": 281,
+            "tags": [
+              "春晚"
+            ]
+          },
+          {
+            "eventId": "02b38c91e944c3b510181117",
+            "img": "11.png",
+            "pointPro": 99.65,
+            "firstType": "国际",
+            "name": "博主回应网红宫百万白虎被带走",
+            "startTime": 1797350400000,
+            "oldPoint": 9,
+            "pro": 1.58,
+            "hE": 223,
+            "tags": [
+              "动物保护",
+              "乌克兰"
+            ]
+          },
+          {
+            "eventId": "4a376e665d27b6d310180233",
+            "img": "1790576962406.png",
+            "pointPro": 99.61,
+            "firstType": "娱乐",
+            "name": "电影《复仇者联盟4:终局之战（加码臻享版）》",
+            "startTime": 1787673600000,
+            "oldPoint": 8,
+            "pro": 0.86,
+            "hE": 121,
+            "tags": [
+              "电影"
+            ]
+          },
+          {
+            "eventId": "otherEventId",
+            "name": "其他",
+            "hE": 504
+          }
+        ]
+      },
+      {
+        "time": "2026-12-20 10",
+        "sumH": 14576,
+        "info": [
+          {
+            "eventId": "d0816ec012b10e5c10181047",
+            "img": "ScreenShot_2026-12-09_175010_181.png",
+            "pointPro": 100,
+            "firstType": "企业",
+            "name": "三台新车同位置断踏板，尊界V800陷信任危机",
+            "startTime": 1791388800000,
+            "oldPoint": 0,
+            "pro": 48.8,
+            "hE": 7114,
+            "tags": [
+              "江淮汽车",
+              "懂车帝",
+              "尊界",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "676677a9cc12533d10180644",
+            "img": "1794275654403.png",
+            "pointPro": 99.95,
+            "firstType": "娱乐",
+            "name": "综艺《后会友期》",
+            "startTime": 1792598400000,
+            "oldPoint": 1,
+            "pro": 14.21,
+            "hE": 2072,
+            "tags": [
+              "芒果TV",
+              "综艺节目"
+            ]
+          },
+          {
+            "eventId": "2b3833274c7b8eeb10181079",
+            "img": "11.png",
+            "pointPro": 99.91,
+            "firstType": "灾难",
+            "name": "甘肃会宁5.8级地震",
+            "startTime": 1797177600000,
+            "oldPoint": 2,
+            "pro": 7.11,
+            "hE": 1036,
+            "tags": [
+              "地震",
+              "甘肃"
+            ]
+          },
+          {
+            "eventId": "18b324807c71d40e10181083",
+            "img": "44.png",
+            "pointPro": 99.86,
+            "firstType": "国际",
+            "name": "G20峰会迈阿密举行",
+            "startTime": 1797177600000,
+            "oldPoint": 4,
+            "pro": 5.94,
+            "hE": 866,
+            "tags": [
+              "G20"
+            ]
+          },
+          {
+            "eventId": "102a604860a2a19810181118",
+            "img": "22.png",
+            "pointPro": 99.82,
+            "firstType": "娱乐",
+            "name": "羊年春晚官宣",
+            "startTime": 1797436800000,
+            "oldPoint": 7,
+            "pro": 5.37,
+            "hE": 783,
+            "tags": [
+              "春晚"
+            ]
+          },
+          {
+            "eventId": "1bb5b28a909eeca310181095",
+            "img": "ScreenShot_2026-12-16_223432_189.png",
+            "pointPro": 99.77,
+            "firstType": "娱乐",
+            "name": "北京警方通报荣某某涉嫌强奸被刑拘",
+            "startTime": 1797350400000,
+            "oldPoint": 5,
+            "pro": 5.32,
+            "hE": 776,
+            "tags": [
+              "荣梓杉",
+              "刑拘"
+            ]
+          },
+          {
+            "eventId": "d710aa65249d8c9e10181102",
+            "img": "11.png",
+            "pointPro": 99.73,
+            "firstType": "娱乐",
+            "name": "复联5口碑两极分化",
+            "startTime": 1797350400000,
+            "oldPoint": 3,
+            "pro": 4.12,
+            "hE": 600,
+            "tags": [
+              "复仇者联盟5"
+            ]
+          },
+          {
+            "eventId": "ca27e66d33bcda7b10180758",
+            "img": "1794887894738.png",
+            "pointPro": 99.68,
+            "firstType": "政务",
+            "name": "2026 APEC深圳峰会",
+            "startTime": 1794758400000,
+            "oldPoint": 6,
+            "pro": 2.12,
+            "hE": 309,
+            "tags": [
+              "APEC会议"
+            ]
+          },
+          {
+            "eventId": "908a814a625bb3c810180825",
+            "img": "11.png",
+            "pointPro": 99.64,
+            "firstType": "企业",
+            "name": "黄仁勋重返英伟达",
+            "startTime": 1795363200000,
+            "oldPoint": 12,
+            "pro": 2.01,
+            "hE": 293,
+            "tags": [
+              "黄仁勋",
+              "英伟达",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "37235adb32aa552610181097",
+            "img": "ScreenShot_2026-12-16_224818_741.png",
+            "pointPro": 99.59,
+            "firstType": "社会",
+            "name": "民航局发布充电宝乘机规定征求意见稿",
+            "startTime": 1796918400000,
+            "oldPoint": 27,
+            "pro": 1.45,
+            "hE": 211,
+            "tags": [
+              "民航局",
+              "充电宝"
+            ]
+          },
+          {
+            "eventId": "otherEventId",
+            "name": "其他",
+            "hE": 516
+          }
+        ]
+      },
+      {
+        "time": "2026-12-20 11",
+        "sumH": 14326,
+        "info": [
+          {
+            "eventId": "d0816ec012b10e5c10181047",
+            "img": "ScreenShot_2026-12-09_175010_181.png",
+            "pointPro": 100,
+            "firstType": "企业",
+            "name": "三台新车同位置断踏板，尊界V800陷信任危机",
+            "startTime": 1791388800000,
+            "oldPoint": 0,
+            "pro": 29.33,
+            "hE": 4203,
+            "tags": [
+              "江淮汽车",
+              "懂车帝",
+              "尊界",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "676677a9cc12533d10180644",
+            "img": "1794275654403.png",
+            "pointPro": 99.96,
+            "firstType": "娱乐",
+            "name": "综艺《后会友期》",
+            "startTime": 1792598400000,
+            "oldPoint": 1,
+            "pro": 19.79,
+            "hE": 2835,
+            "tags": [
+              "芒果TV",
+              "综艺节目"
+            ]
+          },
+          {
+            "eventId": "908a814a625bb3c810180825",
+            "img": "11.png",
+            "pointPro": 99.93,
+            "firstType": "企业",
+            "name": "黄仁勋重返英伟达",
+            "startTime": 1795363200000,
+            "oldPoint": 8,
+            "pro": 11.43,
+            "hE": 1637,
+            "tags": [
+              "黄仁勋",
+              "英伟达",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "1bb5b28a909eeca310181095",
+            "img": "ScreenShot_2026-12-16_223432_189.png",
+            "pointPro": 99.89,
+            "firstType": "娱乐",
+            "name": "北京警方通报荣某某涉嫌强奸被刑拘",
+            "startTime": 1797350400000,
+            "oldPoint": 5,
+            "pro": 8.91,
+            "hE": 1277,
+            "tags": [
+              "荣梓杉",
+              "刑拘"
+            ]
+          },
+          {
+            "eventId": "2b3833274c7b8eeb10181079",
+            "img": "11.png",
+            "pointPro": 99.85,
+            "firstType": "灾难",
+            "name": "甘肃会宁5.8级地震",
+            "startTime": 1797177600000,
+            "oldPoint": 2,
+            "pro": 6.6,
+            "hE": 945,
+            "tags": [
+              "地震",
+              "甘肃"
+            ]
+          },
+          {
+            "eventId": "102a604860a2a19810181118",
+            "img": "22.png",
+            "pointPro": 99.81,
+            "firstType": "娱乐",
+            "name": "羊年春晚官宣",
+            "startTime": 1797436800000,
+            "oldPoint": 4,
+            "pro": 5.71,
+            "hE": 817,
+            "tags": [
+              "春晚"
+            ]
+          },
+          {
+            "eventId": "d710aa65249d8c9e10181102",
+            "img": "11.png",
+            "pointPro": 99.78,
+            "firstType": "娱乐",
+            "name": "复联5口碑两极分化",
+            "startTime": 1797350400000,
+            "oldPoint": 6,
+            "pro": 5.67,
+            "hE": 812,
+            "tags": [
+              "复仇者联盟5"
+            ]
+          },
+          {
+            "eventId": "18b324807c71d40e10181083",
+            "img": "44.png",
+            "pointPro": 99.74,
+            "firstType": "国际",
+            "name": "G20峰会迈阿密举行",
+            "startTime": 1797177600000,
+            "oldPoint": 3,
+            "pro": 3.45,
+            "hE": 494,
+            "tags": [
+              "G20"
+            ]
+          },
+          {
+            "eventId": "02b38c91e944c3b510181117",
+            "img": "11.png",
+            "pointPro": 99.7,
+            "firstType": "国际",
+            "name": "博主回应网红宫百万白虎被带走",
+            "startTime": 1797350400000,
+            "oldPoint": 10,
+            "pro": 3.16,
+            "hE": 452,
+            "tags": [
+              "动物保护",
+              "乌克兰"
+            ]
+          },
+          {
+            "eventId": "ca27e66d33bcda7b10180758",
+            "img": "1794887894738.png",
+            "pointPro": 99.67,
+            "firstType": "政务",
+            "name": "2026 APEC深圳峰会",
+            "startTime": 1794758400000,
+            "oldPoint": 7,
+            "pro": 1.29,
+            "hE": 185,
+            "tags": [
+              "APEC会议"
+            ]
+          },
+          {
+            "eventId": "otherEventId",
+            "name": "其他",
+            "hE": 669
+          }
+        ]
+      },
+      {
+        "time": "2026-12-20 12",
+        "sumH": 11112,
+        "info": [
+          {
+            "eventId": "d0816ec012b10e5c10181047",
+            "img": "ScreenShot_2026-12-09_175010_181.png",
+            "pointPro": 100,
+            "firstType": "企业",
+            "name": "三台新车同位置断踏板，尊界V800陷信任危机",
+            "startTime": 1791388800000,
+            "oldPoint": 0,
+            "pro": 23.81,
+            "hE": 2646,
+            "tags": [
+              "江淮汽车",
+              "懂车帝",
+              "尊界",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "676677a9cc12533d10180644",
+            "img": "1794275654403.png",
+            "pointPro": 99.96,
+            "firstType": "娱乐",
+            "name": "综艺《后会友期》",
+            "startTime": 1792598400000,
+            "oldPoint": 1,
+            "pro": 15.7,
+            "hE": 1745,
+            "tags": [
+              "芒果TV",
+              "综艺节目"
+            ]
+          },
+          {
+            "eventId": "2b3833274c7b8eeb10181079",
+            "img": "11.png",
+            "pointPro": 99.93,
+            "firstType": "灾难",
+            "name": "甘肃会宁5.8级地震",
+            "startTime": 1797177600000,
+            "oldPoint": 4,
+            "pro": 11.91,
+            "hE": 1323,
+            "tags": [
+              "地震",
+              "甘肃"
+            ]
+          },
+          {
+            "eventId": "1bb5b28a909eeca310181095",
+            "img": "ScreenShot_2026-12-16_223432_189.png",
+            "pointPro": 99.89,
+            "firstType": "娱乐",
+            "name": "北京警方通报荣某某涉嫌强奸被刑拘",
+            "startTime": 1797350400000,
+            "oldPoint": 3,
+            "pro": 10.36,
+            "hE": 1151,
+            "tags": [
+              "荣梓杉",
+              "刑拘"
+            ]
+          },
+          {
+            "eventId": "908a814a625bb3c810180825",
+            "img": "11.png",
+            "pointPro": 99.85,
+            "firstType": "企业",
+            "name": "黄仁勋重返英伟达",
+            "startTime": 1795363200000,
+            "oldPoint": 2,
+            "pro": 9.64,
+            "hE": 1071,
+            "tags": [
+              "黄仁勋",
+              "英伟达",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "18b324807c71d40e10181083",
+            "img": "44.png",
+            "pointPro": 99.81,
+            "firstType": "国际",
+            "name": "G20峰会迈阿密举行",
+            "startTime": 1797177600000,
+            "oldPoint": 7,
+            "pro": 8.92,
+            "hE": 991,
+            "tags": [
+              "G20"
+            ]
+          },
+          {
+            "eventId": "d710aa65249d8c9e10181102",
+            "img": "11.png",
+            "pointPro": 99.78,
+            "firstType": "娱乐",
+            "name": "复联5口碑两极分化",
+            "startTime": 1797350400000,
+            "oldPoint": 6,
+            "pro": 3.87,
+            "hE": 430,
+            "tags": [
+              "复仇者联盟5"
+            ]
+          },
+          {
+            "eventId": "02b38c91e944c3b510181117",
+            "img": "11.png",
+            "pointPro": 99.74,
+            "firstType": "国际",
+            "name": "博主回应网红宫百万白虎被带走",
+            "startTime": 1797350400000,
+            "oldPoint": 8,
+            "pro": 3.63,
+            "hE": 403,
+            "tags": [
+              "动物保护",
+              "乌克兰"
+            ]
+          },
+          {
+            "eventId": "102a604860a2a19810181118",
+            "img": "22.png",
+            "pointPro": 99.7,
+            "firstType": "娱乐",
+            "name": "羊年春晚官宣",
+            "startTime": 1797436800000,
+            "oldPoint": 5,
+            "pro": 2.91,
+            "hE": 324,
+            "tags": [
+              "春晚"
+            ]
+          },
+          {
+            "eventId": "25449426d0b9dc6e10181124",
+            "img": "ScreenShot_2026-12-18_182139_521.png",
+            "pointPro": 99.67,
+            "firstType": "社会",
+            "name": "中国工程院院士王振义遭AI造谣",
+            "startTime": 1797436800000,
+            "oldPoint": 72,
+            "pro": 1.76,
+            "hE": 196,
+            "tags": [
+              "院士",
+              "AI",
+              "造谣"
+            ]
+          },
+          {
+            "eventId": "otherEventId",
+            "name": "其他",
+            "hE": 832
+          }
+        ]
+      },
+      {
+        "time": "2026-12-20 13",
+        "sumH": 12896,
+        "info": [
+          {
+            "eventId": "d0816ec012b10e5c10181047",
+            "img": "ScreenShot_2026-12-09_175010_181.png",
+            "pointPro": 100,
+            "firstType": "企业",
+            "name": "三台新车同位置断踏板，尊界V800陷信任危机",
+            "startTime": 1791388800000,
+            "oldPoint": 0,
+            "pro": 20.72,
+            "hE": 2672,
+            "tags": [
+              "江淮汽车",
+              "懂车帝",
+              "尊界",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "676677a9cc12533d10180644",
+            "img": "1794275654403.png",
+            "pointPro": 99.97,
+            "firstType": "娱乐",
+            "name": "综艺《后会友期》",
+            "startTime": 1792598400000,
+            "oldPoint": 1,
+            "pro": 18.54,
+            "hE": 2391,
+            "tags": [
+              "芒果TV",
+              "综艺节目"
+            ]
+          },
+          {
+            "eventId": "1bb5b28a909eeca310181095",
+            "img": "ScreenShot_2026-12-16_223432_189.png",
+            "pointPro": 99.93,
+            "firstType": "娱乐",
+            "name": "北京警方通报荣某某涉嫌强奸被刑拘",
+            "startTime": 1797350400000,
+            "oldPoint": 3,
+            "pro": 9.99,
+            "hE": 1288,
+            "tags": [
+              "荣梓杉",
+              "刑拘"
+            ]
+          },
+          {
+            "eventId": "02b38c91e944c3b510181117",
+            "img": "11.png",
+            "pointPro": 99.9,
+            "firstType": "国际",
+            "name": "博主回应网红宫百万白虎被带走",
+            "startTime": 1797350400000,
+            "oldPoint": 7,
+            "pro": 9.41,
+            "hE": 1214,
+            "tags": [
+              "动物保护",
+              "乌克兰"
+            ]
+          },
+          {
+            "eventId": "2b3833274c7b8eeb10181079",
+            "img": "11.png",
+            "pointPro": 99.86,
+            "firstType": "灾难",
+            "name": "甘肃会宁5.8级地震",
+            "startTime": 1797177600000,
+            "oldPoint": 2,
+            "pro": 6.99,
+            "hE": 901,
+            "tags": [
+              "地震",
+              "甘肃"
+            ]
+          },
+          {
+            "eventId": "18b324807c71d40e10181083",
+            "img": "44.png",
+            "pointPro": 99.83,
+            "firstType": "国际",
+            "name": "G20峰会迈阿密举行",
+            "startTime": 1797177600000,
+            "oldPoint": 5,
+            "pro": 6.39,
+            "hE": 824,
+            "tags": [
+              "G20"
+            ]
+          },
+          {
+            "eventId": "908a814a625bb3c810180825",
+            "img": "11.png",
+            "pointPro": 99.79,
+            "firstType": "企业",
+            "name": "黄仁勋重返英伟达",
+            "startTime": 1795363200000,
+            "oldPoint": 4,
+            "pro": 5.66,
+            "hE": 730,
+            "tags": [
+              "黄仁勋",
+              "英伟达",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "46c6730eb0a091db10181110",
+            "img": "ScreenShot_2026-12-17_235326_427.png",
+            "pointPro": 99.76,
+            "firstType": "企业",
+            "name": "快手幽灵外卖案被罚没4.17亿元",
+            "startTime": 1797436800000,
+            "oldPoint": 19,
+            "pro": 4.37,
+            "hE": 564,
+            "tags": [
+              "快手",
+              "外卖",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "0e35c958be818e6610181111",
+            "img": "ScreenShot_2026-12-17_235737_000.png",
+            "pointPro": 99.72,
+            "firstType": "企业",
+            "name": "红相股份连续六年财务造假被提起公诉",
+            "startTime": 1797436800000,
+            "oldPoint": 69,
+            "pro": 4.34,
+            "hE": 559,
+            "tags": [
+              "红相股份",
+              "起诉",
+              "财务造假",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "102a604860a2a19810181118",
+            "img": "22.png",
+            "pointPro": 99.69,
+            "firstType": "娱乐",
+            "name": "羊年春晚官宣",
+            "startTime": 1797436800000,
+            "oldPoint": 8,
+            "pro": 3.1,
+            "hE": 399,
+            "tags": [
+              "春晚"
+            ]
+          },
+          {
+            "eventId": "otherEventId",
+            "name": "其他",
+            "hE": 1354
+          }
+        ]
+      },
+      {
+        "time": "2026-12-20 14",
+        "sumH": 8778,
+        "info": [
+          {
+            "eventId": "676677a9cc12533d10180644",
+            "img": "1794275654403.png",
+            "pointPro": 100,
+            "firstType": "娱乐",
+            "name": "综艺《后会友期》",
+            "startTime": 1792598400000,
+            "oldPoint": 1,
+            "pro": 24.16,
+            "hE": 2121,
+            "tags": [
+              "芒果TV",
+              "综艺节目"
+            ]
+          },
+          {
+            "eventId": "d0816ec012b10e5c10181047",
+            "img": "ScreenShot_2026-12-09_175010_181.png",
+            "pointPro": 99.96,
+            "firstType": "企业",
+            "name": "三台新车同位置断踏板，尊界V800陷信任危机",
+            "startTime": 1791388800000,
+            "oldPoint": 0,
+            "pro": 19.55,
+            "hE": 1716,
+            "tags": [
+              "江淮汽车",
+              "懂车帝",
+              "尊界",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "908a814a625bb3c810180825",
+            "img": "11.png",
+            "pointPro": 99.92,
+            "firstType": "企业",
+            "name": "黄仁勋重返英伟达",
+            "startTime": 1795363200000,
+            "oldPoint": 6,
+            "pro": 8.98,
+            "hE": 788,
+            "tags": [
+              "黄仁勋",
+              "英伟达",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "2b3833274c7b8eeb10181079",
+            "img": "11.png",
+            "pointPro": 99.88,
+            "firstType": "灾难",
+            "name": "甘肃会宁5.8级地震",
+            "startTime": 1797177600000,
+            "oldPoint": 4,
+            "pro": 7.82,
+            "hE": 687,
+            "tags": [
+              "地震",
+              "甘肃"
+            ]
+          },
+          {
+            "eventId": "1bb5b28a909eeca310181095",
+            "img": "ScreenShot_2026-12-16_223432_189.png",
+            "pointPro": 99.83,
+            "firstType": "娱乐",
+            "name": "北京警方通报荣某某涉嫌强奸被刑拘",
+            "startTime": 1797350400000,
+            "oldPoint": 2,
+            "pro": 7.42,
+            "hE": 651,
+            "tags": [
+              "荣梓杉",
+              "刑拘"
+            ]
+          },
+          {
+            "eventId": "02b38c91e944c3b510181117",
+            "img": "11.png",
+            "pointPro": 99.79,
+            "firstType": "国际",
+            "name": "博主回应网红宫百万白虎被带走",
+            "startTime": 1797350400000,
+            "oldPoint": 3,
+            "pro": 7.04,
+            "hE": 618,
+            "tags": [
+              "动物保护",
+              "乌克兰"
+            ]
+          },
+          {
+            "eventId": "25449426d0b9dc6e10181124",
+            "img": "ScreenShot_2026-12-18_182139_521.png",
+            "pointPro": 99.75,
+            "firstType": "社会",
+            "name": "中国工程院院士王振义遭AI造谣",
+            "startTime": 1797436800000,
+            "oldPoint": 12,
+            "pro": 5.95,
+            "hE": 522,
+            "tags": [
+              "院士",
+              "AI",
+              "造谣"
+            ]
+          },
+          {
+            "eventId": "18b324807c71d40e10181083",
+            "img": "44.png",
+            "pointPro": 99.71,
+            "firstType": "国际",
+            "name": "G20峰会迈阿密举行",
+            "startTime": 1797177600000,
+            "oldPoint": 5,
+            "pro": 5.46,
+            "hE": 479,
+            "tags": [
+              "G20"
+            ]
+          },
+          {
+            "eventId": "102a604860a2a19810181118",
+            "img": "22.png",
+            "pointPro": 99.67,
+            "firstType": "娱乐",
+            "name": "羊年春晚官宣",
+            "startTime": 1797436800000,
+            "oldPoint": 9,
+            "pro": 3.35,
+            "hE": 295,
+            "tags": [
+              "春晚"
+            ]
+          },
+          {
+            "eventId": "1159e25206e494c310181087",
+            "img": "33.png",
+            "pointPro": 99.63,
+            "firstType": "国际",
+            "name": "巴菲特1600亿美元遗产曝光",
+            "startTime": 1797264000000,
+            "oldPoint": 46,
+            "pro": 2.89,
+            "hE": 253,
+            "tags": [
+              "巴菲特"
+            ]
+          },
+          {
+            "eventId": "otherEventId",
+            "name": "其他",
+            "hE": 648
+          }
+        ]
+      },
+      {
+        "time": "2026-12-20 15",
+        "sumH": 9880,
+        "info": [
+          {
+            "eventId": "676677a9cc12533d10180644",
+            "img": "1794275654403.png",
+            "pointPro": 100,
+            "firstType": "娱乐",
+            "name": "综艺《后会友期》",
+            "startTime": 1792598400000,
+            "oldPoint": 0,
+            "pro": 39.97,
+            "hE": 3950,
+            "tags": [
+              "芒果TV",
+              "综艺节目"
+            ]
+          },
+          {
+            "eventId": "d0816ec012b10e5c10181047",
+            "img": "ScreenShot_2026-12-09_175010_181.png",
+            "pointPro": 99.96,
+            "firstType": "企业",
+            "name": "三台新车同位置断踏板，尊界V800陷信任危机",
+            "startTime": 1791388800000,
+            "oldPoint": 1,
+            "pro": 21.06,
+            "hE": 2081,
+            "tags": [
+              "江淮汽车",
+              "懂车帝",
+              "尊界",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "02b38c91e944c3b510181117",
+            "img": "11.png",
+            "pointPro": 99.93,
+            "firstType": "国际",
+            "name": "博主回应网红宫百万白虎被带走",
+            "startTime": 1797350400000,
+            "oldPoint": 5,
+            "pro": 6.5,
+            "hE": 642,
+            "tags": [
+              "动物保护",
+              "乌克兰"
+            ]
+          },
+          {
+            "eventId": "2b3833274c7b8eeb10181079",
+            "img": "11.png",
+            "pointPro": 99.89,
+            "firstType": "灾难",
+            "name": "甘肃会宁5.8级地震",
+            "startTime": 1797177600000,
+            "oldPoint": 3,
+            "pro": 6.02,
+            "hE": 595,
+            "tags": [
+              "地震",
+              "甘肃"
+            ]
+          },
+          {
+            "eventId": "1bb5b28a909eeca310181095",
+            "img": "ScreenShot_2026-12-16_223432_189.png",
+            "pointPro": 99.86,
+            "firstType": "娱乐",
+            "name": "北京警方通报荣某某涉嫌强奸被刑拘",
+            "startTime": 1797350400000,
+            "oldPoint": 4,
+            "pro": 4.76,
+            "hE": 471,
+            "tags": [
+              "荣梓杉",
+              "刑拘"
+            ]
+          },
+          {
+            "eventId": "25449426d0b9dc6e10181124",
+            "img": "ScreenShot_2026-12-18_182139_521.png",
+            "pointPro": 99.82,
+            "firstType": "社会",
+            "name": "中国工程院院士王振义遭AI造谣",
+            "startTime": 1797436800000,
+            "oldPoint": 6,
+            "pro": 3.89,
+            "hE": 384,
+            "tags": [
+              "院士",
+              "AI",
+              "造谣"
+            ]
+          },
+          {
+            "eventId": "102a604860a2a19810181118",
+            "img": "22.png",
+            "pointPro": 99.79,
+            "firstType": "娱乐",
+            "name": "羊年春晚官宣",
+            "startTime": 1797436800000,
+            "oldPoint": 8,
+            "pro": 2.68,
+            "hE": 265,
+            "tags": [
+              "春晚"
+            ]
+          },
+          {
+            "eventId": "18b324807c71d40e10181083",
+            "img": "44.png",
+            "pointPro": 99.75,
+            "firstType": "国际",
+            "name": "G20峰会迈阿密举行",
+            "startTime": 1797177600000,
+            "oldPoint": 7,
+            "pro": 2.21,
+            "hE": 219,
+            "tags": [
+              "G20"
+            ]
+          },
+          {
+            "eventId": "ca27e66d33bcda7b10180758",
+            "img": "1794887894738.png",
+            "pointPro": 99.71,
+            "firstType": "政务",
+            "name": "2026 APEC深圳峰会",
+            "startTime": 1794758400000,
+            "oldPoint": 11,
+            "pro": 2.19,
+            "hE": 216,
+            "tags": [
+              "APEC会议"
+            ]
+          },
+          {
+            "eventId": "d710aa65249d8c9e10181102",
+            "img": "11.png",
+            "pointPro": 99.68,
+            "firstType": "娱乐",
+            "name": "复联5口碑两极分化",
+            "startTime": 1797350400000,
+            "oldPoint": 12,
+            "pro": 1.58,
+            "hE": 156,
+            "tags": [
+              "复仇者联盟5"
+            ]
+          },
+          {
+            "eventId": "otherEventId",
+            "name": "其他",
+            "hE": 901
+          }
+        ]
+      },
+      {
+        "time": "2026-12-20 16",
+        "sumH": 11754,
+        "info": [
+          {
+            "eventId": "676677a9cc12533d10180644",
+            "img": "1794275654403.png",
+            "pointPro": 100,
+            "firstType": "娱乐",
+            "name": "综艺《后会友期》",
+            "startTime": 1792598400000,
+            "oldPoint": 0,
+            "pro": 36.27,
+            "hE": 4263,
+            "tags": [
+              "芒果TV",
+              "综艺节目"
+            ]
+          },
+          {
+            "eventId": "d0816ec012b10e5c10181047",
+            "img": "ScreenShot_2026-12-09_175010_181.png",
+            "pointPro": 99.97,
+            "firstType": "企业",
+            "name": "三台新车同位置断踏板，尊界V800陷信任危机",
+            "startTime": 1791388800000,
+            "oldPoint": 1,
+            "pro": 26.82,
+            "hE": 3152,
+            "tags": [
+              "江淮汽车",
+              "懂车帝",
+              "尊界",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "2b3833274c7b8eeb10181079",
+            "img": "11.png",
+            "pointPro": 99.94,
+            "firstType": "灾难",
+            "name": "甘肃会宁5.8级地震",
+            "startTime": 1797177600000,
+            "oldPoint": 3,
+            "pro": 13.49,
+            "hE": 1585,
+            "tags": [
+              "地震",
+              "甘肃"
+            ]
+          },
+          {
+            "eventId": "02b38c91e944c3b510181117",
+            "img": "11.png",
+            "pointPro": 99.9,
+            "firstType": "国际",
+            "name": "博主回应网红宫百万白虎被带走",
+            "startTime": 1797350400000,
+            "oldPoint": 2,
+            "pro": 3.8,
+            "hE": 447,
+            "tags": [
+              "动物保护",
+              "乌克兰"
+            ]
+          },
+          {
+            "eventId": "1bb5b28a909eeca310181095",
+            "img": "ScreenShot_2026-12-16_223432_189.png",
+            "pointPro": 99.87,
+            "firstType": "娱乐",
+            "name": "北京警方通报荣某某涉嫌强奸被刑拘",
+            "startTime": 1797350400000,
+            "oldPoint": 4,
+            "pro": 2.96,
+            "hE": 348,
+            "tags": [
+              "荣梓杉",
+              "刑拘"
+            ]
+          },
+          {
+            "eventId": "ca27e66d33bcda7b10180758",
+            "img": "1794887894738.png",
+            "pointPro": 99.84,
+            "firstType": "政务",
+            "name": "2026 APEC深圳峰会",
+            "startTime": 1794758400000,
+            "oldPoint": 8,
+            "pro": 2.51,
+            "hE": 295,
+            "tags": [
+              "APEC会议"
+            ]
+          },
+          {
+            "eventId": "102a604860a2a19810181118",
+            "img": "22.png",
+            "pointPro": 99.81,
+            "firstType": "娱乐",
+            "name": "羊年春晚官宣",
+            "startTime": 1797436800000,
+            "oldPoint": 6,
+            "pro": 2.38,
+            "hE": 280,
+            "tags": [
+              "春晚"
+            ]
+          },
+          {
+            "eventId": "18b324807c71d40e10181083",
+            "img": "44.png",
+            "pointPro": 99.77,
+            "firstType": "国际",
+            "name": "G20峰会迈阿密举行",
+            "startTime": 1797177600000,
+            "oldPoint": 7,
+            "pro": 2.29,
+            "hE": 269,
+            "tags": [
+              "G20"
+            ]
+          },
+          {
+            "eventId": "908a814a625bb3c810180825",
+            "img": "11.png",
+            "pointPro": 99.74,
+            "firstType": "企业",
+            "name": "黄仁勋重返英伟达",
+            "startTime": 1795363200000,
+            "oldPoint": 10,
+            "pro": 2.06,
+            "hE": 242,
+            "tags": [
+              "黄仁勋",
+              "英伟达",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "25449426d0b9dc6e10181124",
+            "img": "ScreenShot_2026-12-18_182139_521.png",
+            "pointPro": 99.71,
+            "firstType": "社会",
+            "name": "中国工程院院士王振义遭AI造谣",
+            "startTime": 1797436800000,
+            "oldPoint": 5,
+            "pro": 1.91,
+            "hE": 225,
+            "tags": [
+              "院士",
+              "AI",
+              "造谣"
+            ]
+          },
+          {
+            "eventId": "otherEventId",
+            "name": "其他",
+            "hE": 648
+          }
+        ]
+      },
+      {
+        "time": "2026-12-20 17",
+        "sumH": 8872,
+        "info": [
+          {
+            "eventId": "676677a9cc12533d10180644",
+            "img": "1794275654403.png",
+            "pointPro": 100,
+            "firstType": "娱乐",
+            "name": "综艺《后会友期》",
+            "startTime": 1792598400000,
+            "oldPoint": 0,
+            "pro": 28.78,
+            "hE": 2554,
+            "tags": [
+              "芒果TV",
+              "综艺节目"
+            ]
+          },
+          {
+            "eventId": "d0816ec012b10e5c10181047",
+            "img": "ScreenShot_2026-12-09_175010_181.png",
+            "pointPro": 99.96,
+            "firstType": "企业",
+            "name": "三台新车同位置断踏板，尊界V800陷信任危机",
+            "startTime": 1791388800000,
+            "oldPoint": 1,
+            "pro": 23.13,
+            "hE": 2052,
+            "tags": [
+              "江淮汽车",
+              "懂车帝",
+              "尊界",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "2b3833274c7b8eeb10181079",
+            "img": "11.png",
+            "pointPro": 99.92,
+            "firstType": "灾难",
+            "name": "甘肃会宁5.8级地震",
+            "startTime": 1797177600000,
+            "oldPoint": 2,
+            "pro": 12.75,
+            "hE": 1131,
+            "tags": [
+              "地震",
+              "甘肃"
+            ]
+          },
+          {
+            "eventId": "02b38c91e944c3b510181117",
+            "img": "11.png",
+            "pointPro": 99.88,
+            "firstType": "国际",
+            "name": "博主回应网红宫百万白虎被带走",
+            "startTime": 1797350400000,
+            "oldPoint": 3,
+            "pro": 10.48,
+            "hE": 930,
+            "tags": [
+              "动物保护",
+              "乌克兰"
+            ]
+          },
+          {
+            "eventId": "18b324807c71d40e10181083",
+            "img": "44.png",
+            "pointPro": 99.84,
+            "firstType": "国际",
+            "name": "G20峰会迈阿密举行",
+            "startTime": 1797177600000,
+            "oldPoint": 7,
+            "pro": 7.41,
+            "hE": 657,
+            "tags": [
+              "G20"
+            ]
+          },
+          {
+            "eventId": "1bb5b28a909eeca310181095",
+            "img": "ScreenShot_2026-12-16_223432_189.png",
+            "pointPro": 99.8,
+            "firstType": "娱乐",
+            "name": "北京警方通报荣某某涉嫌强奸被刑拘",
+            "startTime": 1797350400000,
+            "oldPoint": 4,
+            "pro": 3.38,
+            "hE": 300,
+            "tags": [
+              "荣梓杉",
+              "刑拘"
+            ]
+          },
+          {
+            "eventId": "25449426d0b9dc6e10181124",
+            "img": "ScreenShot_2026-12-18_182139_521.png",
+            "pointPro": 99.76,
+            "firstType": "社会",
+            "name": "中国工程院院士王振义遭AI造谣",
+            "startTime": 1797436800000,
+            "oldPoint": 9,
+            "pro": 2.62,
+            "hE": 233,
+            "tags": [
+              "院士",
+              "AI",
+              "造谣"
+            ]
+          },
+          {
+            "eventId": "102a604860a2a19810181118",
+            "img": "22.png",
+            "pointPro": 99.72,
+            "firstType": "娱乐",
+            "name": "羊年春晚官宣",
+            "startTime": 1797436800000,
+            "oldPoint": 6,
+            "pro": 1.83,
+            "hE": 162,
+            "tags": [
+              "春晚"
+            ]
+          },
+          {
+            "eventId": "d710aa65249d8c9e10181102",
+            "img": "11.png",
+            "pointPro": 99.68,
+            "firstType": "娱乐",
+            "name": "复联5口碑两极分化",
+            "startTime": 1797350400000,
+            "oldPoint": 13,
+            "pro": 1.54,
+            "hE": 137,
+            "tags": [
+              "复仇者联盟5"
+            ]
+          },
+          {
+            "eventId": "4dcd3c3251d8ab6c10178799",
+            "img": "ScreenShot_2026-05-21_100430_708.png",
+            "pointPro": 99.64,
+            "firstType": "体育",
+            "name": " 2026“苏超”开赛",
+            "startTime": 1775836800000,
+            "oldPoint": 18,
+            "pro": 1.02,
+            "hE": 91,
+            "tags": [
+              "苏超",
+              "足球"
+            ]
+          },
+          {
+            "eventId": "otherEventId",
+            "name": "其他",
+            "hE": 625
+          }
+        ]
+      },
+      {
+        "time": "2026-12-20 18",
+        "sumH": 6852,
+        "info": [
+          {
+            "eventId": "676677a9cc12533d10180644",
+            "img": "1794275654403.png",
+            "pointPro": 100,
+            "firstType": "娱乐",
+            "name": "综艺《后会友期》",
+            "startTime": 1792598400000,
+            "oldPoint": 0,
+            "pro": 31.94,
+            "hE": 2188,
+            "tags": [
+              "芒果TV",
+              "综艺节目"
+            ]
+          },
+          {
+            "eventId": "d0816ec012b10e5c10181047",
+            "img": "ScreenShot_2026-12-09_175010_181.png",
+            "pointPro": 99.95,
+            "firstType": "企业",
+            "name": "三台新车同位置断踏板，尊界V800陷信任危机",
+            "startTime": 1791388800000,
+            "oldPoint": 1,
+            "pro": 23.62,
+            "hE": 1618,
+            "tags": [
+              "江淮汽车",
+              "懂车帝",
+              "尊界",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "2b3833274c7b8eeb10181079",
+            "img": "11.png",
+            "pointPro": 99.91,
+            "firstType": "灾难",
+            "name": "甘肃会宁5.8级地震",
+            "startTime": 1797177600000,
+            "oldPoint": 2,
+            "pro": 11.62,
+            "hE": 796,
+            "tags": [
+              "地震",
+              "甘肃"
+            ]
+          },
+          {
+            "eventId": "02b38c91e944c3b510181117",
+            "img": "11.png",
+            "pointPro": 99.86,
+            "firstType": "国际",
+            "name": "博主回应网红宫百万白虎被带走",
+            "startTime": 1797350400000,
+            "oldPoint": 3,
+            "pro": 10.28,
+            "hE": 704,
+            "tags": [
+              "动物保护",
+              "乌克兰"
+            ]
+          },
+          {
+            "eventId": "102a604860a2a19810181118",
+            "img": "22.png",
+            "pointPro": 99.82,
+            "firstType": "娱乐",
+            "name": "羊年春晚官宣",
+            "startTime": 1797436800000,
+            "oldPoint": 7,
+            "pro": 6.42,
+            "hE": 440,
+            "tags": [
+              "春晚"
+            ]
+          },
+          {
+            "eventId": "18b324807c71d40e10181083",
+            "img": "44.png",
+            "pointPro": 99.77,
+            "firstType": "国际",
+            "name": "G20峰会迈阿密举行",
+            "startTime": 1797177600000,
+            "oldPoint": 4,
+            "pro": 4.94,
+            "hE": 338,
+            "tags": [
+              "G20"
+            ]
+          },
+          {
+            "eventId": "bccc45dacc26a21510181082",
+            "img": "33.png",
+            "pointPro": 99.73,
+            "firstType": "企业",
+            "name": "贾跃亭宣布放弃造车",
+            "startTime": 1797177600000,
+            "oldPoint": 13,
+            "pro": 1.71,
+            "hE": 117,
+            "tags": [
+              "贾跃亭",
+              "法拉第",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "46c6730eb0a091db10181110",
+            "img": "ScreenShot_2026-12-17_235326_427.png",
+            "pointPro": 99.68,
+            "firstType": "企业",
+            "name": "快手幽灵外卖案被罚没4.17亿元",
+            "startTime": 1797436800000,
+            "oldPoint": 16,
+            "pro": 1.69,
+            "hE": 116,
+            "tags": [
+              "快手",
+              "外卖",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "d710aa65249d8c9e10181102",
+            "img": "11.png",
+            "pointPro": 99.64,
+            "firstType": "娱乐",
+            "name": "复联5口碑两极分化",
+            "startTime": 1797350400000,
+            "oldPoint": 8,
+            "pro": 1.56,
+            "hE": 107,
+            "tags": [
+              "复仇者联盟5"
+            ]
+          },
+          {
+            "eventId": "ca27e66d33bcda7b10180758",
+            "img": "1794887894738.png",
+            "pointPro": 99.59,
+            "firstType": "政务",
+            "name": "2026 APEC深圳峰会",
+            "startTime": 1794758400000,
+            "oldPoint": 12,
+            "pro": 1.21,
+            "hE": 83,
+            "tags": [
+              "APEC会议"
+            ]
+          },
+          {
+            "eventId": "otherEventId",
+            "name": "其他",
+            "hE": 345
+          }
+        ]
+      },
+      {
+        "time": "2026-12-20 19",
+        "sumH": 9516,
+        "info": [
+          {
+            "eventId": "676677a9cc12533d10180644",
+            "img": "1794275654403.png",
+            "pointPro": 100,
+            "firstType": "娱乐",
+            "name": "综艺《后会友期》",
+            "startTime": 1792598400000,
+            "oldPoint": 0,
+            "pro": 30.81,
+            "hE": 2932,
+            "tags": [
+              "芒果TV",
+              "综艺节目"
+            ]
+          },
+          {
+            "eventId": "02b38c91e944c3b510181117",
+            "img": "11.png",
+            "pointPro": 99.96,
+            "firstType": "国际",
+            "name": "博主回应网红宫百万白虎被带走",
+            "startTime": 1797350400000,
+            "oldPoint": 3,
+            "pro": 27.01,
+            "hE": 2570,
+            "tags": [
+              "动物保护",
+              "乌克兰"
+            ]
+          },
+          {
+            "eventId": "d0816ec012b10e5c10181047",
+            "img": "ScreenShot_2026-12-09_175010_181.png",
+            "pointPro": 99.91,
+            "firstType": "企业",
+            "name": "三台新车同位置断踏板，尊界V800陷信任危机",
+            "startTime": 1791388800000,
+            "oldPoint": 1,
+            "pro": 19.6,
+            "hE": 1865,
+            "tags": [
+              "江淮汽车",
+              "懂车帝",
+              "尊界",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "18b324807c71d40e10181083",
+            "img": "44.png",
+            "pointPro": 99.87,
+            "firstType": "国际",
+            "name": "G20峰会迈阿密举行",
+            "startTime": 1797177600000,
+            "oldPoint": 5,
+            "pro": 6.47,
+            "hE": 616,
+            "tags": [
+              "G20"
+            ]
+          },
+          {
+            "eventId": "1bb5b28a909eeca310181095",
+            "img": "ScreenShot_2026-12-16_223432_189.png",
+            "pointPro": 99.83,
+            "firstType": "娱乐",
+            "name": "北京警方通报荣某某涉嫌强奸被刑拘",
+            "startTime": 1797350400000,
+            "oldPoint": 11,
+            "pro": 6.13,
+            "hE": 583,
+            "tags": [
+              "荣梓杉",
+              "刑拘"
+            ]
+          },
+          {
+            "eventId": "2b3833274c7b8eeb10181079",
+            "img": "11.png",
+            "pointPro": 99.78,
+            "firstType": "灾难",
+            "name": "甘肃会宁5.8级地震",
+            "startTime": 1797177600000,
+            "oldPoint": 2,
+            "pro": 3.12,
+            "hE": 297,
+            "tags": [
+              "地震",
+              "甘肃"
+            ]
+          },
+          {
+            "eventId": "908a814a625bb3c810180825",
+            "img": "11.png",
+            "pointPro": 99.74,
+            "firstType": "企业",
+            "name": "黄仁勋重返英伟达",
+            "startTime": 1795363200000,
+            "oldPoint": 19,
+            "pro": 1.85,
+            "hE": 176,
+            "tags": [
+              "黄仁勋",
+              "英伟达",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "46c6730eb0a091db10181110",
+            "img": "ScreenShot_2026-12-17_235326_427.png",
+            "pointPro": 99.7,
+            "firstType": "企业",
+            "name": "快手幽灵外卖案被罚没4.17亿元",
+            "startTime": 1797436800000,
+            "oldPoint": 7,
+            "pro": 1.4,
+            "hE": 133,
+            "tags": [
+              "快手",
+              "外卖",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "25449426d0b9dc6e10181124",
+            "img": "ScreenShot_2026-12-18_182139_521.png",
+            "pointPro": 99.65,
+            "firstType": "社会",
+            "name": "中国工程院院士王振义遭AI造谣",
+            "startTime": 1797436800000,
+            "oldPoint": 12,
+            "pro": 0.95,
+            "hE": 90,
+            "tags": [
+              "院士",
+              "AI",
+              "造谣"
+            ]
+          },
+          {
+            "eventId": "ca27e66d33bcda7b10180758",
+            "img": "1794887894738.png",
+            "pointPro": 99.61,
+            "firstType": "政务",
+            "name": "2026 APEC深圳峰会",
+            "startTime": 1794758400000,
+            "oldPoint": 9,
+            "pro": 0.67,
+            "hE": 63,
+            "tags": [
+              "APEC会议"
+            ]
+          },
+          {
+            "eventId": "otherEventId",
+            "name": "其他",
+            "hE": 191
+          }
+        ]
+      }
+    ]
+  },
+  "message": "操作成功",
+  "state": true
+}
