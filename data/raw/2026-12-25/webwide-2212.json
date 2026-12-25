@@ -1,0 +1,3012 @@
+{
+  "code": "200",
+  "data": {
+    "dayHotSum": 761520,
+    "dayHotLevel": "高",
+    "rankDay": [
+      {
+        "time": "2026-12-18",
+        "sumH": 662243,
+        "info": [
+          {
+            "eventId": "676677a9cc12533d10180644",
+            "img": "1794275654403.png",
+            "pointPro": 100,
+            "firstType": "娱乐",
+            "name": "综艺《后会友期》",
+            "startTime": 1792598400000,
+            "oldPoint": 0,
+            "pro": 22.48,
+            "hE": 148888,
+            "tags": [
+              "芒果TV",
+              "综艺节目"
+            ]
+          },
+          {
+            "eventId": "1bb5b28a909eeca310181095",
+            "img": "ScreenShot_2026-12-16_223432_189.png",
+            "pointPro": 99.98,
+            "firstType": "娱乐",
+            "name": "北京警方通报荣某某涉嫌强奸被刑拘",
+            "startTime": 1797350400000,
+            "oldPoint": 0,
+            "pro": 17.85,
+            "hE": 118220,
+            "tags": [
+              "荣梓杉",
+              "刑拘"
+            ]
+          },
+          {
+            "eventId": "bb3d8d33a851ad0010181144",
+            "img": "ScreenShot_2026-12-23_022139_522.png",
+            "pointPro": 99.97,
+            "firstType": "社会",
+            "name": "西南交通大学一学生因取餐纠纷向店员泼咖啡",
+            "startTime": 1797436800000,
+            "oldPoint": 0,
+            "pro": 12.04,
+            "hE": 79746,
+            "tags": [
+              "西南交通大学",
+              "咖啡"
+            ]
+          },
+          {
+            "eventId": "102a604860a2a19810181118",
+            "img": "22.png",
+            "pointPro": 99.95,
+            "firstType": "娱乐",
+            "name": "羊年春晚官宣",
+            "startTime": 1797436800000,
+            "oldPoint": 0,
+            "pro": 10.66,
+            "hE": 70597,
+            "tags": [
+              "春晚"
+            ]
+          },
+          {
+            "eventId": "46c6730eb0a091db10181110",
+            "img": "ScreenShot_2026-12-17_235326_427.png",
+            "pointPro": 99.93,
+            "firstType": "企业",
+            "name": "快手幽灵外卖案被罚没4.17亿元",
+            "startTime": 1797436800000,
+            "oldPoint": 0,
+            "pro": 6.39,
+            "hE": 42328,
+            "tags": [
+              "快手",
+              "外卖",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "2b3833274c7b8eeb10181079",
+            "img": "11.png",
+            "pointPro": 99.92,
+            "firstType": "灾难",
+            "name": "甘肃会宁5.8级地震",
+            "startTime": 1797177600000,
+            "oldPoint": 0,
+            "pro": 6.36,
+            "hE": 42150,
+            "tags": [
+              "地震",
+              "甘肃"
+            ]
+          },
+          {
+            "eventId": "d710aa65249d8c9e10181102",
+            "img": "11.png",
+            "pointPro": 99.9,
+            "firstType": "娱乐",
+            "name": "复联5口碑两极分化",
+            "startTime": 1797350400000,
+            "oldPoint": 0,
+            "pro": 4.17,
+            "hE": 27586,
+            "tags": [
+              "复仇者联盟5"
+            ]
+          },
+          {
+            "eventId": "18b324807c71d40e10181083",
+            "img": "44.png",
+            "pointPro": 99.88,
+            "firstType": "国际",
+            "name": "G20峰会迈阿密举行",
+            "startTime": 1797177600000,
+            "oldPoint": 0,
+            "pro": 3.64,
+            "hE": 24100,
+            "tags": [
+              "G20"
+            ]
+          },
+          {
+            "eventId": "065e7da3c3a01cc410181125",
+            "img": "ScreenShot_2026-12-18_202659_710.png",
+            "pointPro": 99.86,
+            "firstType": "社会",
+            "name": "China GT上海站赛车碰撞起火致2伤，承办单位被罚50万",
+            "startTime": 1797523200000,
+            "oldPoint": 0,
+            "pro": 2.18,
+            "hE": 14406,
+            "tags": [
+              "China GT",
+              "赛车",
+              "起火"
+            ]
+          },
+          {
+            "eventId": "9114e2b047c5283410181121",
+            "img": "44.png",
+            "pointPro": 99.85,
+            "firstType": "企业",
+            "name": "苹果收紧Apple账户换区限制",
+            "startTime": 1797436800000,
+            "oldPoint": 0,
+            "pro": 2.13,
+            "hE": 14130,
+            "tags": [
+              "苹果",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "otherEventId",
+            "name": "其他",
+            "hE": 80092
+          }
+        ]
+      },
+      {
+        "time": "2026-12-19",
+        "sumH": 976587,
+        "info": [
+          {
+            "eventId": "69401c4c409142c410181128",
+            "img": "11.png",
+            "pointPro": 100,
+            "firstType": "企业",
+            "name": "江淮汽车召回超2.5万辆尊界汽车",
+            "startTime": 1797609600000,
+            "oldPoint": 59,
+            "pro": 41.46,
+            "hE": 404884,
+            "tags": [
+              "尊界",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "d0816ec012b10e5c10181047",
+            "img": "ScreenShot_2026-12-09_175010_181.png",
+            "pointPro": 99.98,
+            "firstType": "企业",
+            "name": "三台新车同位置断踏板，尊界V800陷信任危机",
+            "startTime": 1791388800000,
+            "oldPoint": 46,
+            "pro": 37.01,
+            "hE": 361412,
+            "tags": [
+              "江淮汽车",
+              "懂车帝",
+              "尊界",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "676677a9cc12533d10180644",
+            "img": "1794275654403.png",
+            "pointPro": 99.97,
+            "firstType": "娱乐",
+            "name": "综艺《后会友期》",
+            "startTime": 1792598400000,
+            "oldPoint": 0,
+            "pro": 8.15,
+            "hE": 79612,
+            "tags": [
+              "芒果TV",
+              "综艺节目"
+            ]
+          },
+          {
+            "eventId": "18b324807c71d40e10181083",
+            "img": "44.png",
+            "pointPro": 99.95,
+            "firstType": "国际",
+            "name": "G20峰会迈阿密举行",
+            "startTime": 1797177600000,
+            "oldPoint": 7,
+            "pro": 3.79,
+            "hE": 36987,
+            "tags": [
+              "G20"
+            ]
+          },
+          {
+            "eventId": "1bb5b28a909eeca310181095",
+            "img": "ScreenShot_2026-12-16_223432_189.png",
+            "pointPro": 99.93,
+            "firstType": "娱乐",
+            "name": "北京警方通报荣某某涉嫌强奸被刑拘",
+            "startTime": 1797350400000,
+            "oldPoint": 1,
+            "pro": 1.6,
+            "hE": 15626,
+            "tags": [
+              "荣梓杉",
+              "刑拘"
+            ]
+          },
+          {
+            "eventId": "2b3833274c7b8eeb10181079",
+            "img": "11.png",
+            "pointPro": 99.92,
+            "firstType": "灾难",
+            "name": "甘肃会宁5.8级地震",
+            "startTime": 1797177600000,
+            "oldPoint": 5,
+            "pro": 1.57,
+            "hE": 15293,
+            "tags": [
+              "地震",
+              "甘肃"
+            ]
+          },
+          {
+            "eventId": "102a604860a2a19810181118",
+            "img": "22.png",
+            "pointPro": 99.9,
+            "firstType": "娱乐",
+            "name": "羊年春晚官宣",
+            "startTime": 1797436800000,
+            "oldPoint": 3,
+            "pro": 1.11,
+            "hE": 10833,
+            "tags": [
+              "春晚"
+            ]
+          },
+          {
+            "eventId": "bb3d8d33a851ad0010181144",
+            "img": "ScreenShot_2026-12-23_022139_522.png",
+            "pointPro": 99.88,
+            "firstType": "社会",
+            "name": "西南交通大学一学生因取餐纠纷向店员泼咖啡",
+            "startTime": 1797436800000,
+            "oldPoint": 2,
+            "pro": 0.74,
+            "hE": 7182,
+            "tags": [
+              "西南交通大学",
+              "咖啡"
+            ]
+          },
+          {
+            "eventId": "7e14078d578eac3210181129",
+            "img": "22.png",
+            "pointPro": 99.86,
+            "firstType": "企业",
+            "name": "泡泡玛特美国首家旗舰店在纽约揭幕",
+            "startTime": 1797523200000,
+            "oldPoint": 22,
+            "pro": 0.73,
+            "hE": 7124,
+            "tags": [
+              "泡泡玛特"
+            ]
+          },
+          {
+            "eventId": "d710aa65249d8c9e10181102",
+            "img": "11.png",
+            "pointPro": 99.85,
+            "firstType": "娱乐",
+            "name": "复联5口碑两极分化",
+            "startTime": 1797350400000,
+            "oldPoint": 6,
+            "pro": 0.49,
+            "hE": 4832,
+            "tags": [
+              "复仇者联盟5"
+            ]
+          },
+          {
+            "eventId": "otherEventId",
+            "name": "其他",
+            "hE": 32802
+          }
+        ]
+      },
+      {
+        "time": "2026-12-20",
+        "sumH": 254641,
+        "info": [
+          {
+            "eventId": "d0816ec012b10e5c10181047",
+            "img": "ScreenShot_2026-12-09_175010_181.png",
+            "pointPro": 100,
+            "firstType": "企业",
+            "name": "三台新车同位置断踏板，尊界V800陷信任危机",
+            "startTime": 1791388800000,
+            "oldPoint": 1,
+            "pro": 20.83,
+            "hE": 53049,
+            "tags": [
+              "江淮汽车",
+              "懂车帝",
+              "尊界",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "676677a9cc12533d10180644",
+            "img": "1794275654403.png",
+            "pointPro": 99.98,
+            "firstType": "娱乐",
+            "name": "综艺《后会友期》",
+            "startTime": 1792598400000,
+            "oldPoint": 2,
+            "pro": 18.29,
+            "hE": 46567,
+            "tags": [
+              "芒果TV",
+              "综艺节目"
+            ]
+          },
+          {
+            "eventId": "69401c4c409142c410181128",
+            "img": "11.png",
+            "pointPro": 99.97,
+            "firstType": "企业",
+            "name": "江淮汽车召回超2.5万辆尊界汽车",
+            "startTime": 1797609600000,
+            "oldPoint": 0,
+            "pro": 17.4,
+            "hE": 44308,
+            "tags": [
+              "尊界",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "18b324807c71d40e10181083",
+            "img": "44.png",
+            "pointPro": 99.95,
+            "firstType": "国际",
+            "name": "G20峰会迈阿密举行",
+            "startTime": 1797177600000,
+            "oldPoint": 3,
+            "pro": 7.67,
+            "hE": 19524,
+            "tags": [
+              "G20"
+            ]
+          },
+          {
+            "eventId": "2b3833274c7b8eeb10181079",
+            "img": "11.png",
+            "pointPro": 99.93,
+            "firstType": "灾难",
+            "name": "甘肃会宁5.8级地震",
+            "startTime": 1797177600000,
+            "oldPoint": 5,
+            "pro": 6.72,
+            "hE": 17112,
+            "tags": [
+              "地震",
+              "甘肃"
+            ]
+          },
+          {
+            "eventId": "02b38c91e944c3b510181117",
+            "img": "11.png",
+            "pointPro": 99.92,
+            "firstType": "国际",
+            "name": "博主回应网红宫百万白虎被带走",
+            "startTime": 1797350400000,
+            "oldPoint": 16,
+            "pro": 4.19,
+            "hE": 10657,
+            "tags": [
+              "动物保护",
+              "乌克兰"
+            ]
+          },
+          {
+            "eventId": "1bb5b28a909eeca310181095",
+            "img": "ScreenShot_2026-12-16_223432_189.png",
+            "pointPro": 99.9,
+            "firstType": "娱乐",
+            "name": "北京警方通报荣某某涉嫌强奸被刑拘",
+            "startTime": 1797350400000,
+            "oldPoint": 4,
+            "pro": 4.12,
+            "hE": 10489,
+            "tags": [
+              "荣梓杉",
+              "刑拘"
+            ]
+          },
+          {
+            "eventId": "921a6664e486e2a210181130",
+            "img": "33.png",
+            "pointPro": 99.89,
+            "firstType": "社会",
+            "name": "上海官方回应清退几万辆网约车",
+            "startTime": 1797696000000,
+            "oldPoint": 23,
+            "pro": 3.14,
+            "hE": 8005,
+            "tags": [
+              "交通",
+              "上海"
+            ]
+          },
+          {
+            "eventId": "908a814a625bb3c810180825",
+            "img": "11.png",
+            "pointPro": 99.87,
+            "firstType": "企业",
+            "name": "黄仁勋重返英伟达",
+            "startTime": 1795363200000,
+            "oldPoint": 13,
+            "pro": 2.83,
+            "hE": 7202,
+            "tags": [
+              "黄仁勋",
+              "英伟达",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "72a13e4b5e145d9e10181131",
+            "img": "44.png",
+            "pointPro": 99.85,
+            "firstType": "娱乐",
+            "name": "晴雯扮演者安雯去世",
+            "startTime": 1797696000000,
+            "oldPoint": 65,
+            "pro": 2.07,
+            "hE": 5265,
+            "tags": [
+              "去世"
+            ]
+          },
+          {
+            "eventId": "otherEventId",
+            "name": "其他",
+            "hE": 32463
+          }
+        ]
+      },
+      {
+        "time": "2026-12-21",
+        "sumH": 477148,
+        "info": [
+          {
+            "eventId": "921a6664e486e2a210181130",
+            "img": "33.png",
+            "pointPro": 100,
+            "firstType": "社会",
+            "name": "上海官方回应清退几万辆网约车",
+            "startTime": 1797696000000,
+            "oldPoint": 7,
+            "pro": 24.01,
+            "hE": 114580,
+            "tags": [
+              "交通",
+              "上海"
+            ]
+          },
+          {
+            "eventId": "72a13e4b5e145d9e10181131",
+            "img": "44.png",
+            "pointPro": 99.99,
+            "firstType": "娱乐",
+            "name": "晴雯扮演者安雯去世",
+            "startTime": 1797696000000,
+            "oldPoint": 9,
+            "pro": 15.73,
+            "hE": 75043,
+            "tags": [
+              "去世"
+            ]
+          },
+          {
+            "eventId": "92ce37b02d9ad43b10181139",
+            "img": "ScreenShot_2026-12-21_230741_787.png",
+            "pointPro": 99.97,
+            "firstType": "社会",
+            "name": "十四届全国人大财政经济委员会原副主任委员易炼红被“双开”",
+            "startTime": 1797782400000,
+            "oldPoint": 72,
+            "pro": 8.67,
+            "hE": 41366,
+            "tags": [
+              "双开",
+              "查处"
+            ]
+          },
+          {
+            "eventId": "676677a9cc12533d10180644",
+            "img": "1794275654403.png",
+            "pointPro": 99.96,
+            "firstType": "娱乐",
+            "name": "综艺《后会友期》",
+            "startTime": 1792598400000,
+            "oldPoint": 1,
+            "pro": 8.42,
+            "hE": 40179,
+            "tags": [
+              "芒果TV",
+              "综艺节目"
+            ]
+          },
+          {
+            "eventId": "69401c4c409142c410181128",
+            "img": "11.png",
+            "pointPro": 99.94,
+            "firstType": "企业",
+            "name": "江淮汽车召回超2.5万辆尊界汽车",
+            "startTime": 1797609600000,
+            "oldPoint": 2,
+            "pro": 5.98,
+            "hE": 28519,
+            "tags": [
+              "尊界",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "d0816ec012b10e5c10181047",
+            "img": "ScreenShot_2026-12-09_175010_181.png",
+            "pointPro": 99.93,
+            "firstType": "企业",
+            "name": "三台新车同位置断踏板，尊界V800陷信任危机",
+            "startTime": 1791388800000,
+            "oldPoint": 0,
+            "pro": 5.33,
+            "hE": 25445,
+            "tags": [
+              "江淮汽车",
+              "懂车帝",
+              "尊界",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "1aaec5bbc1ad38c210181137",
+            "img": "ScreenShot_2026-12-21_225546_542.png",
+            "pointPro": 99.91,
+            "firstType": "国际",
+            "name": "塞尔维亚前总理武切维奇等9人被捕",
+            "startTime": 1797782400000,
+            "oldPoint": 80,
+            "pro": 4.21,
+            "hE": 20072,
+            "tags": [
+              "武切维奇",
+              "塞尔维亚"
+            ]
+          },
+          {
+            "eventId": "5672ac635259eb1b10181141",
+            "img": "22.png",
+            "pointPro": 99.9,
+            "firstType": "社会",
+            "name": "张雪峰已下葬",
+            "startTime": 1797782400000,
+            "oldPoint": 74,
+            "pro": 3.71,
+            "hE": 17694,
+            "tags": [
+              "张雪峰"
+            ]
+          },
+          {
+            "eventId": "909186131c03c42910181136",
+            "img": "ScreenShot_2026-12-21_225202_561.png",
+            "pointPro": 99.88,
+            "firstType": "企业",
+            "name": "DeepSeek将首次向普通用户收费",
+            "startTime": 1797782400000,
+            "oldPoint": 49,
+            "pro": 3.46,
+            "hE": 16486,
+            "tags": [
+              "DeepSeek",
+              "大模型",
+              "收费"
+            ]
+          },
+          {
+            "eventId": "d9b2e8513490843610181143",
+            "img": "44.png",
+            "pointPro": 99.87,
+            "firstType": "社会",
+            "name": "6岁女童误饮父亲后备厢饮料瓶内液体死亡",
+            "startTime": 1797782400000,
+            "oldPoint": 75,
+            "pro": 2.19,
+            "hE": 10443,
+            "tags": [
+              "意外事件"
+            ]
+          },
+          {
+            "eventId": "otherEventId",
+            "name": "其他",
+            "hE": 87321
+          }
+        ]
+      },
+      {
+        "time": "2026-12-22",
+        "sumH": 839398,
+        "info": [
+          {
+            "eventId": "70bd896b0794821310181149",
+            "img": "ScreenShot_2026-12-23_025732_229.png",
+            "pointPro": 100,
+            "firstType": "企业",
+            "name": "京东发布声明拟注资追觅科技助其纾困",
+            "startTime": 1797868800000,
+            "oldPoint": 68,
+            "pro": 23.12,
+            "hE": 194098,
+            "tags": [
+              "京东",
+              "追觅"
+            ]
+          },
+          {
+            "eventId": "676677a9cc12533d10180644",
+            "img": "1794275654403.png",
+            "pointPro": 99.99,
+            "firstType": "娱乐",
+            "name": "综艺《后会友期》",
+            "startTime": 1792598400000,
+            "oldPoint": 3,
+            "pro": 13.63,
+            "hE": 114416,
+            "tags": [
+              "芒果TV",
+              "综艺节目"
+            ]
+          },
+          {
+            "eventId": "909186131c03c42910181136",
+            "img": "ScreenShot_2026-12-21_225202_561.png",
+            "pointPro": 99.97,
+            "firstType": "企业",
+            "name": "DeepSeek将首次向普通用户收费",
+            "startTime": 1797782400000,
+            "oldPoint": 8,
+            "pro": 7.63,
+            "hE": 64070,
+            "tags": [
+              "DeepSeek",
+              "大模型",
+              "收费"
+            ]
+          },
+          {
+            "eventId": "dee27857aad9c23410181150",
+            "img": "11.png",
+            "pointPro": 99.96,
+            "firstType": "社会",
+            "name": "3名中管干部因浏阳烟花厂爆炸被问责",
+            "startTime": 1797868800000,
+            "oldPoint": 79,
+            "pro": 5.4,
+            "hE": 45335,
+            "tags": [
+              "安全事故"
+            ]
+          },
+          {
+            "eventId": "921a6664e486e2a210181130",
+            "img": "33.png",
+            "pointPro": 99.94,
+            "firstType": "社会",
+            "name": "上海官方回应清退几万辆网约车",
+            "startTime": 1797696000000,
+            "oldPoint": 0,
+            "pro": 5.05,
+            "hE": 42409,
+            "tags": [
+              "交通",
+              "上海"
+            ]
+          },
+          {
+            "eventId": "aad4da900005aa6e10181153",
+            "img": "ScreenShot_2026-12-23_193102_762.png",
+            "pointPro": 99.93,
+            "firstType": "企业",
+            "name": "小鹏悠游Robotaxi在广州正式面向公众开放",
+            "startTime": 1797868800000,
+            "oldPoint": 81,
+            "pro": 4.35,
+            "hE": 36541,
+            "tags": [
+              "何小鹏",
+              "小鹏汽车"
+            ]
+          },
+          {
+            "eventId": "3a9a2b95ce8d0dc410181146",
+            "img": "ScreenShot_2026-12-23_024706_583.png",
+            "pointPro": 99.91,
+            "firstType": "社会",
+            "name": "泸州花坛藏尸案二审开庭",
+            "startTime": 1797868800000,
+            "oldPoint": 29,
+            "pro": 3.86,
+            "hE": 32400,
+            "tags": [
+              "二审",
+              "刑事案件",
+              "泸州"
+            ]
+          },
+          {
+            "eventId": "9a4ba06b75068c0610181142",
+            "img": "33.png",
+            "pointPro": 99.9,
+            "firstType": "企业",
+            "name": "耐克与杜兰特解约",
+            "startTime": 1797782400000,
+            "oldPoint": 78,
+            "pro": 3.74,
+            "hE": 31367,
+            "tags": [
+              "耐克",
+              "解约",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "d9b2e8513490843610181143",
+            "img": "44.png",
+            "pointPro": 99.89,
+            "firstType": "社会",
+            "name": "6岁女童误饮父亲后备厢饮料瓶内液体死亡",
+            "startTime": 1797782400000,
+            "oldPoint": 9,
+            "pro": 3.36,
+            "hE": 28236,
+            "tags": [
+              "意外事件"
+            ]
+          },
+          {
+            "eventId": "02b38c91e944c3b510181117",
+            "img": "11.png",
+            "pointPro": 99.87,
+            "firstType": "国际",
+            "name": "博主回应网红宫百万白虎被带走",
+            "startTime": 1797350400000,
+            "oldPoint": 10,
+            "pro": 3.28,
+            "hE": 27515,
+            "tags": [
+              "动物保护",
+              "乌克兰"
+            ]
+          },
+          {
+            "eventId": "otherEventId",
+            "name": "其他",
+            "hE": 223011
+          }
+        ]
+      },
+      {
+        "time": "2026-12-23",
+        "sumH": 554810,
+        "info": [
+          {
+            "eventId": "70bd896b0794821310181149",
+            "img": "ScreenShot_2026-12-23_025732_229.png",
+            "pointPro": 100,
+            "firstType": "企业",
+            "name": "京东发布声明拟注资追觅科技助其纾困",
+            "startTime": 1797868800000,
+            "oldPoint": 0,
+            "pro": 24.9,
+            "hE": 138127,
+            "tags": [
+              "京东",
+              "追觅"
+            ]
+          },
+          {
+            "eventId": "676677a9cc12533d10180644",
+            "img": "1794275654403.png",
+            "pointPro": 99.99,
+            "firstType": "娱乐",
+            "name": "综艺《后会友期》",
+            "startTime": 1792598400000,
+            "oldPoint": 1,
+            "pro": 14.01,
+            "hE": 77741,
+            "tags": [
+              "芒果TV",
+              "综艺节目"
+            ]
+          },
+          {
+            "eventId": "358ed4b40272116110181154",
+            "img": "ScreenShot_2026-12-23_194523_156.png",
+            "pointPro": 99.97,
+            "firstType": "社会",
+            "name": "31岁女子做游戏陪玩被父亲送戒瘾机构159天",
+            "startTime": 1797955200000,
+            "oldPoint": 44,
+            "pro": 9.13,
+            "hE": 50630,
+            "tags": [
+              "网瘾",
+              "陪玩"
+            ]
+          },
+          {
+            "eventId": "921a6664e486e2a210181130",
+            "img": "33.png",
+            "pointPro": 99.96,
+            "firstType": "社会",
+            "name": "上海官方回应清退几万辆网约车",
+            "startTime": 1797696000000,
+            "oldPoint": 4,
+            "pro": 6.85,
+            "hE": 37980,
+            "tags": [
+              "交通",
+              "上海"
+            ]
+          },
+          {
+            "eventId": "908a814a625bb3c810180825",
+            "img": "11.png",
+            "pointPro": 99.94,
+            "firstType": "企业",
+            "name": "黄仁勋重返英伟达",
+            "startTime": 1795363200000,
+            "oldPoint": 12,
+            "pro": 4.5,
+            "hE": 24941,
+            "tags": [
+              "黄仁勋",
+              "英伟达",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "102a604860a2a19810181118",
+            "img": "22.png",
+            "pointPro": 99.93,
+            "firstType": "娱乐",
+            "name": "羊年春晚官宣",
+            "startTime": 1797436800000,
+            "oldPoint": 18,
+            "pro": 4.26,
+            "hE": 23617,
+            "tags": [
+              "春晚"
+            ]
+          },
+          {
+            "eventId": "adc338c58e97e9c710181152",
+            "img": "ScreenShot_2026-12-23_191617_761.png",
+            "pointPro": 99.92,
+            "firstType": "社会",
+            "name": "“陕北版孙小果”郭二娃被执行死刑",
+            "startTime": 1797955200000,
+            "oldPoint": 79,
+            "pro": 3.93,
+            "hE": 21805,
+            "tags": [
+              "郭二娃",
+              "死刑"
+            ]
+          },
+          {
+            "eventId": "7cc158e4be9c317b10181157",
+            "img": "33.png",
+            "pointPro": 99.9,
+            "firstType": "社会",
+            "name": "央视起底“社保挂靠代缴”黑灰链条",
+            "startTime": 1797955200000,
+            "oldPoint": 39,
+            "pro": 3.32,
+            "hE": 18418,
+            "tags": [
+              "社保"
+            ]
+          },
+          {
+            "eventId": "9a4ba06b75068c0610181142",
+            "img": "33.png",
+            "pointPro": 99.89,
+            "firstType": "企业",
+            "name": "耐克与杜兰特解约",
+            "startTime": 1797782400000,
+            "oldPoint": 7,
+            "pro": 2.93,
+            "hE": 16243,
+            "tags": [
+              "耐克",
+              "解约",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "03910ab615da63b610181160",
+            "img": "ScreenShot_2026-12-24_182815_491.png",
+            "pointPro": 99.88,
+            "firstType": "社会",
+            "name": "山西运城新绛一化工厂发生爆炸",
+            "startTime": 1797955200000,
+            "oldPoint": 52,
+            "pro": 2.72,
+            "hE": 15080,
+            "tags": [
+              "化工厂",
+              "运城",
+              "爆炸"
+            ]
+          },
+          {
+            "eventId": "otherEventId",
+            "name": "其他",
+            "hE": 130228
+          }
+        ]
+      },
+      {
+        "time": "2026-12-24",
+        "sumH": 642740,
+        "info": [
+          {
+            "eventId": "676677a9cc12533d10180644",
+            "img": "1794275654403.png",
+            "pointPro": 100,
+            "firstType": "娱乐",
+            "name": "综艺《后会友期》",
+            "startTime": 1792598400000,
+            "oldPoint": 1,
+            "pro": 35.69,
+            "hE": 229405,
+            "tags": [
+              "芒果TV",
+              "综艺节目"
+            ]
+          },
+          {
+            "eventId": "03910ab615da63b610181160",
+            "img": "ScreenShot_2026-12-24_182815_491.png",
+            "pointPro": 99.99,
+            "firstType": "社会",
+            "name": "山西运城新绛一化工厂发生爆炸",
+            "startTime": 1797955200000,
+            "oldPoint": 9,
+            "pro": 23.8,
+            "hE": 153003,
+            "tags": [
+              "化工厂",
+              "运城",
+              "爆炸"
+            ]
+          },
+          {
+            "eventId": "70bd896b0794821310181149",
+            "img": "ScreenShot_2026-12-23_025732_229.png",
+            "pointPro": 99.97,
+            "firstType": "企业",
+            "name": "京东发布声明拟注资追觅科技助其纾困",
+            "startTime": 1797868800000,
+            "oldPoint": 0,
+            "pro": 6.62,
+            "hE": 42556,
+            "tags": [
+              "京东",
+              "追觅"
+            ]
+          },
+          {
+            "eventId": "921a6664e486e2a210181130",
+            "img": "33.png",
+            "pointPro": 99.96,
+            "firstType": "社会",
+            "name": "上海官方回应清退几万辆网约车",
+            "startTime": 1797696000000,
+            "oldPoint": 3,
+            "pro": 5.08,
+            "hE": 32683,
+            "tags": [
+              "交通",
+              "上海"
+            ]
+          },
+          {
+            "eventId": "41a1a7a0508a847910181162",
+            "img": "ScreenShot_2026-12-24_184740_013.png",
+            "pointPro": 99.94,
+            "firstType": "企业",
+            "name": "特斯拉首次向个人客户交付无方向盘、无踏板Cybercab",
+            "startTime": 1797955200000,
+            "oldPoint": 29,
+            "pro": 4.27,
+            "hE": 27413,
+            "tags": [
+              "特斯拉"
+            ]
+          },
+          {
+            "eventId": "7cc158e4be9c317b10181157",
+            "img": "33.png",
+            "pointPro": 99.93,
+            "firstType": "社会",
+            "name": "央视起底“社保挂靠代缴”黑灰链条",
+            "startTime": 1797955200000,
+            "oldPoint": 7,
+            "pro": 3.76,
+            "hE": 24146,
+            "tags": [
+              "社保"
+            ]
+          },
+          {
+            "eventId": "2dc172610c18751a10181174",
+            "pointPro": 99.91,
+            "firstType": "企业",
+            "name": "海底捞回应午餐肉网络争议",
+            "startTime": 1798041600000,
+            "oldPoint": 73,
+            "pro": 2.69,
+            "hE": 17266,
+            "tags": [
+              "海底捞"
+            ]
+          },
+          {
+            "eventId": "c19d23d894ba03eb10181171",
+            "img": "ScreenShot_2026-12-25_172253_917.png",
+            "pointPro": 99.9,
+            "firstType": "企业",
+            "name": "金晨直播评价午餐肉像假的引发舆论争议",
+            "startTime": 1798041600000,
+            "oldPoint": 76,
+            "pro": 2.68,
+            "hE": 17239,
+            "tags": [
+              "金晨",
+              "海底捞",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "102a604860a2a19810181118",
+            "img": "22.png",
+            "pointPro": 99.88,
+            "firstType": "娱乐",
+            "name": "羊年春晚官宣",
+            "startTime": 1797436800000,
+            "oldPoint": 5,
+            "pro": 1.51,
+            "hE": 9712,
+            "tags": [
+              "春晚"
+            ]
+          },
+          {
+            "eventId": "ca27e66d33bcda7b10180758",
+            "img": "1794887894738.png",
+            "pointPro": 99.87,
+            "firstType": "政务",
+            "name": "2026 APEC深圳峰会",
+            "startTime": 1794758400000,
+            "oldPoint": 19,
+            "pro": 1.28,
+            "hE": 8223,
+            "tags": [
+              "APEC会议"
+            ]
+          },
+          {
+            "eventId": "otherEventId",
+            "name": "其他",
+            "hE": 81094
+          }
+        ]
+      }
+    ],
+    "rankHour": [
+      {
+        "time": "2026-12-25 10",
+        "sumH": 48703,
+        "info": [
+          {
+            "eventId": "c19d23d894ba03eb10181171",
+            "img": "ScreenShot_2026-12-25_172253_917.png",
+            "pointPro": 100,
+            "firstType": "企业",
+            "name": "金晨直播评价午餐肉像假的引发舆论争议",
+            "startTime": 1798041600000,
+            "oldPoint": 0,
+            "pro": 17.24,
+            "hE": 8398,
+            "tags": [
+              "金晨",
+              "海底捞",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "2dc172610c18751a10181174",
+            "pointPro": 99.98,
+            "firstType": "企业",
+            "name": "海底捞回应午餐肉网络争议",
+            "startTime": 1798041600000,
+            "oldPoint": 0,
+            "pro": 17.24,
+            "hE": 8397,
+            "tags": [
+              "海底捞"
+            ]
+          },
+          {
+            "eventId": "895e839d2cb23d7010181172",
+            "pointPro": 99.96,
+            "firstType": "企业",
+            "name": "香港中文大学校友许艺馨离世",
+            "startTime": 1797782400000,
+            "oldPoint": 0,
+            "pro": 14.96,
+            "hE": 7285,
+            "tags": [
+              "华为"
+            ]
+          },
+          {
+            "eventId": "4baa5b197b325a8a10181164",
+            "pointPro": 99.93,
+            "firstType": "社会",
+            "name": "中国人寿“老人贷款买880万保险”风波",
+            "startTime": 1798041600000,
+            "oldPoint": 0,
+            "pro": 13.11,
+            "hE": 6384,
+            "tags": [
+              "中国人寿"
+            ]
+          },
+          {
+            "eventId": "676677a9cc12533d10180644",
+            "img": "1794275654403.png",
+            "pointPro": 99.91,
+            "firstType": "娱乐",
+            "name": "综艺《后会友期》",
+            "startTime": 1792598400000,
+            "oldPoint": 0,
+            "pro": 11.26,
+            "hE": 5486,
+            "tags": [
+              "芒果TV",
+              "综艺节目"
+            ]
+          },
+          {
+            "eventId": "76b0ddd01087719c10181168",
+            "img": "ScreenShot_2026-12-25_171418_577.png",
+            "pointPro": 99.89,
+            "firstType": "社会",
+            "name": "广东湛江15岁少年CT检查时摔落身亡",
+            "startTime": 1798128000000,
+            "oldPoint": 0,
+            "pro": 4.98,
+            "hE": 2426,
+            "tags": [
+              "医疗事故"
+            ]
+          },
+          {
+            "eventId": "7cc158e4be9c317b10181157",
+            "img": "33.png",
+            "pointPro": 99.87,
+            "firstType": "社会",
+            "name": "央视起底“社保挂靠代缴”黑灰链条",
+            "startTime": 1797955200000,
+            "oldPoint": 0,
+            "pro": 2.46,
+            "hE": 1200,
+            "tags": [
+              "社保"
+            ]
+          },
+          {
+            "eventId": "0062d4c27282ae1c10181165",
+            "img": "ScreenShot_2026-12-25_170300_699.png",
+            "pointPro": 99.85,
+            "firstType": "企业",
+            "name": "宏胜被曝多部门降薪，娃哈哈新董事会筹备中",
+            "startTime": 1797955200000,
+            "oldPoint": 0,
+            "pro": 2.37,
+            "hE": 1155,
+            "tags": [
+              "娃哈哈",
+              "宏胜",
+              "降薪",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "ca27e66d33bcda7b10180758",
+            "img": "1794887894738.png",
+            "pointPro": 99.83,
+            "firstType": "政务",
+            "name": "2026 APEC深圳峰会",
+            "startTime": 1794758400000,
+            "oldPoint": 0,
+            "pro": 2.37,
+            "hE": 1153,
+            "tags": [
+              "APEC会议"
+            ]
+          },
+          {
+            "eventId": "921a6664e486e2a210181130",
+            "img": "33.png",
+            "pointPro": 99.8,
+            "firstType": "社会",
+            "name": "上海官方回应清退几万辆网约车",
+            "startTime": 1797696000000,
+            "oldPoint": 0,
+            "pro": 1.58,
+            "hE": 770,
+            "tags": [
+              "交通",
+              "上海"
+            ]
+          },
+          {
+            "eventId": "otherEventId",
+            "name": "其他",
+            "hE": 6049
+          }
+        ]
+      },
+      {
+        "time": "2026-12-25 11",
+        "sumH": 51063,
+        "info": [
+          {
+            "eventId": "895e839d2cb23d7010181172",
+            "pointPro": 100,
+            "firstType": "企业",
+            "name": "香港中文大学校友许艺馨离世",
+            "startTime": 1797782400000,
+            "oldPoint": 2,
+            "pro": 19.19,
+            "hE": 9801,
+            "tags": [
+              "华为"
+            ]
+          },
+          {
+            "eventId": "676677a9cc12533d10180644",
+            "img": "1794275654403.png",
+            "pointPro": 99.98,
+            "firstType": "娱乐",
+            "name": "综艺《后会友期》",
+            "startTime": 1792598400000,
+            "oldPoint": 4,
+            "pro": 18.27,
+            "hE": 9328,
+            "tags": [
+              "芒果TV",
+              "综艺节目"
+            ]
+          },
+          {
+            "eventId": "2dc172610c18751a10181174",
+            "pointPro": 99.95,
+            "firstType": "企业",
+            "name": "海底捞回应午餐肉网络争议",
+            "startTime": 1798041600000,
+            "oldPoint": 1,
+            "pro": 17.28,
+            "hE": 8825,
+            "tags": [
+              "海底捞"
+            ]
+          },
+          {
+            "eventId": "c19d23d894ba03eb10181171",
+            "img": "ScreenShot_2026-12-25_172253_917.png",
+            "pointPro": 99.93,
+            "firstType": "企业",
+            "name": "金晨直播评价午餐肉像假的引发舆论争议",
+            "startTime": 1798041600000,
+            "oldPoint": 0,
+            "pro": 14.94,
+            "hE": 7627,
+            "tags": [
+              "金晨",
+              "海底捞",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "4baa5b197b325a8a10181164",
+            "pointPro": 99.9,
+            "firstType": "社会",
+            "name": "中国人寿“老人贷款买880万保险”风波",
+            "startTime": 1798041600000,
+            "oldPoint": 3,
+            "pro": 6.36,
+            "hE": 3246,
+            "tags": [
+              "中国人寿"
+            ]
+          },
+          {
+            "eventId": "76b0ddd01087719c10181168",
+            "img": "ScreenShot_2026-12-25_171418_577.png",
+            "pointPro": 99.88,
+            "firstType": "社会",
+            "name": "广东湛江15岁少年CT检查时摔落身亡",
+            "startTime": 1798128000000,
+            "oldPoint": 5,
+            "pro": 4.34,
+            "hE": 2216,
+            "tags": [
+              "医疗事故"
+            ]
+          },
+          {
+            "eventId": "70bd896b0794821310181149",
+            "img": "ScreenShot_2026-12-23_025732_229.png",
+            "pointPro": 99.85,
+            "firstType": "企业",
+            "name": "京东发布声明拟注资追觅科技助其纾困",
+            "startTime": 1797868800000,
+            "oldPoint": 10,
+            "pro": 3.96,
+            "hE": 2021,
+            "tags": [
+              "京东",
+              "追觅"
+            ]
+          },
+          {
+            "eventId": "7cc158e4be9c317b10181157",
+            "img": "33.png",
+            "pointPro": 99.83,
+            "firstType": "社会",
+            "name": "央视起底“社保挂靠代缴”黑灰链条",
+            "startTime": 1797955200000,
+            "oldPoint": 6,
+            "pro": 2.35,
+            "hE": 1200,
+            "tags": [
+              "社保"
+            ]
+          },
+          {
+            "eventId": "909186131c03c42910181136",
+            "img": "ScreenShot_2026-12-21_225202_561.png",
+            "pointPro": 99.8,
+            "firstType": "企业",
+            "name": "DeepSeek将首次向普通用户收费",
+            "startTime": 1797782400000,
+            "oldPoint": 17,
+            "pro": 1.72,
+            "hE": 879,
+            "tags": [
+              "DeepSeek",
+              "大模型",
+              "收费"
+            ]
+          },
+          {
+            "eventId": "82ec9991db5b1e5b10181169",
+            "img": "ScreenShot_2026-12-25_171917_149.png",
+            "pointPro": 99.78,
+            "firstType": "企业",
+            "name": "好想来母公司万辰集团信披违规拟罚530万",
+            "startTime": 1798128000000,
+            "oldPoint": 13,
+            "pro": 1.69,
+            "hE": 861,
+            "tags": [
+              "好想来",
+              "万辰集团",
+              "罚款",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "otherEventId",
+            "name": "其他",
+            "hE": 5059
+          }
+        ]
+      },
+      {
+        "time": "2026-12-25 12",
+        "sumH": 89100,
+        "info": [
+          {
+            "eventId": "676677a9cc12533d10180644",
+            "img": "1794275654403.png",
+            "pointPro": 100,
+            "firstType": "娱乐",
+            "name": "综艺《后会友期》",
+            "startTime": 1792598400000,
+            "oldPoint": 1,
+            "pro": 62.55,
+            "hE": 55729,
+            "tags": [
+              "芒果TV",
+              "综艺节目"
+            ]
+          },
+          {
+            "eventId": "895e839d2cb23d7010181172",
+            "pointPro": 99.97,
+            "firstType": "企业",
+            "name": "香港中文大学校友许艺馨离世",
+            "startTime": 1797782400000,
+            "oldPoint": 0,
+            "pro": 10.08,
+            "hE": 8978,
+            "tags": [
+              "华为"
+            ]
+          },
+          {
+            "eventId": "76b0ddd01087719c10181168",
+            "img": "ScreenShot_2026-12-25_171418_577.png",
+            "pointPro": 99.95,
+            "firstType": "社会",
+            "name": "广东湛江15岁少年CT检查时摔落身亡",
+            "startTime": 1798128000000,
+            "oldPoint": 5,
+            "pro": 8.93,
+            "hE": 7957,
+            "tags": [
+              "医疗事故"
+            ]
+          },
+          {
+            "eventId": "2dc172610c18751a10181174",
+            "pointPro": 99.92,
+            "firstType": "企业",
+            "name": "海底捞回应午餐肉网络争议",
+            "startTime": 1798041600000,
+            "oldPoint": 2,
+            "pro": 6.62,
+            "hE": 5895,
+            "tags": [
+              "海底捞"
+            ]
+          },
+          {
+            "eventId": "c19d23d894ba03eb10181171",
+            "img": "ScreenShot_2026-12-25_172253_917.png",
+            "pointPro": 99.89,
+            "firstType": "企业",
+            "name": "金晨直播评价午餐肉像假的引发舆论争议",
+            "startTime": 1798041600000,
+            "oldPoint": 3,
+            "pro": 5.36,
+            "hE": 4774,
+            "tags": [
+              "金晨",
+              "海底捞",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "7cc158e4be9c317b10181157",
+            "img": "33.png",
+            "pointPro": 99.86,
+            "firstType": "社会",
+            "name": "央视起底“社保挂靠代缴”黑灰链条",
+            "startTime": 1797955200000,
+            "oldPoint": 7,
+            "pro": 0.98,
+            "hE": 870,
+            "tags": [
+              "社保"
+            ]
+          },
+          {
+            "eventId": "921a6664e486e2a210181130",
+            "img": "33.png",
+            "pointPro": 99.84,
+            "firstType": "社会",
+            "name": "上海官方回应清退几万辆网约车",
+            "startTime": 1797696000000,
+            "oldPoint": 11,
+            "pro": 0.86,
+            "hE": 765,
+            "tags": [
+              "交通",
+              "上海"
+            ]
+          },
+          {
+            "eventId": "4baa5b197b325a8a10181164",
+            "pointPro": 99.81,
+            "firstType": "社会",
+            "name": "中国人寿“老人贷款买880万保险”风波",
+            "startTime": 1798041600000,
+            "oldPoint": 4,
+            "pro": 0.79,
+            "hE": 703,
+            "tags": [
+              "中国人寿"
+            ]
+          },
+          {
+            "eventId": "909186131c03c42910181136",
+            "img": "ScreenShot_2026-12-21_225202_561.png",
+            "pointPro": 99.78,
+            "firstType": "企业",
+            "name": "DeepSeek将首次向普通用户收费",
+            "startTime": 1797782400000,
+            "oldPoint": 8,
+            "pro": 0.53,
+            "hE": 469,
+            "tags": [
+              "DeepSeek",
+              "大模型",
+              "收费"
+            ]
+          },
+          {
+            "eventId": "70bd896b0794821310181149",
+            "img": "ScreenShot_2026-12-23_025732_229.png",
+            "pointPro": 99.76,
+            "firstType": "企业",
+            "name": "京东发布声明拟注资追觅科技助其纾困",
+            "startTime": 1797868800000,
+            "oldPoint": 6,
+            "pro": 0.38,
+            "hE": 336,
+            "tags": [
+              "京东",
+              "追觅"
+            ]
+          },
+          {
+            "eventId": "otherEventId",
+            "name": "其他",
+            "hE": 2624
+          }
+        ]
+      },
+      {
+        "time": "2026-12-25 13",
+        "sumH": 81250,
+        "info": [
+          {
+            "eventId": "676677a9cc12533d10180644",
+            "img": "1794275654403.png",
+            "pointPro": 100,
+            "firstType": "娱乐",
+            "name": "综艺《后会友期》",
+            "startTime": 1792598400000,
+            "oldPoint": 0,
+            "pro": 56.37,
+            "hE": 45799,
+            "tags": [
+              "芒果TV",
+              "综艺节目"
+            ]
+          },
+          {
+            "eventId": "2dc172610c18751a10181174",
+            "pointPro": 99.97,
+            "firstType": "企业",
+            "name": "海底捞回应午餐肉网络争议",
+            "startTime": 1798041600000,
+            "oldPoint": 3,
+            "pro": 14.77,
+            "hE": 12004,
+            "tags": [
+              "海底捞"
+            ]
+          },
+          {
+            "eventId": "895e839d2cb23d7010181172",
+            "pointPro": 99.94,
+            "firstType": "企业",
+            "name": "香港中文大学校友许艺馨离世",
+            "startTime": 1797782400000,
+            "oldPoint": 1,
+            "pro": 9.29,
+            "hE": 7547,
+            "tags": [
+              "华为"
+            ]
+          },
+          {
+            "eventId": "c19d23d894ba03eb10181171",
+            "img": "ScreenShot_2026-12-25_172253_917.png",
+            "pointPro": 99.9,
+            "firstType": "企业",
+            "name": "金晨直播评价午餐肉像假的引发舆论争议",
+            "startTime": 1798041600000,
+            "oldPoint": 4,
+            "pro": 6.96,
+            "hE": 5654,
+            "tags": [
+              "金晨",
+              "海底捞",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "76b0ddd01087719c10181168",
+            "img": "ScreenShot_2026-12-25_171418_577.png",
+            "pointPro": 99.87,
+            "firstType": "社会",
+            "name": "广东湛江15岁少年CT检查时摔落身亡",
+            "startTime": 1798128000000,
+            "oldPoint": 2,
+            "pro": 6.87,
+            "hE": 5585,
+            "tags": [
+              "医疗事故"
+            ]
+          },
+          {
+            "eventId": "70bd896b0794821310181149",
+            "img": "ScreenShot_2026-12-23_025732_229.png",
+            "pointPro": 99.84,
+            "firstType": "企业",
+            "name": "京东发布声明拟注资追觅科技助其纾困",
+            "startTime": 1797868800000,
+            "oldPoint": 9,
+            "pro": 1.11,
+            "hE": 900,
+            "tags": [
+              "京东",
+              "追觅"
+            ]
+          },
+          {
+            "eventId": "7cc158e4be9c317b10181157",
+            "img": "33.png",
+            "pointPro": 99.81,
+            "firstType": "社会",
+            "name": "央视起底“社保挂靠代缴”黑灰链条",
+            "startTime": 1797955200000,
+            "oldPoint": 5,
+            "pro": 0.8,
+            "hE": 649,
+            "tags": [
+              "社保"
+            ]
+          },
+          {
+            "eventId": "ca27e66d33bcda7b10180758",
+            "img": "1794887894738.png",
+            "pointPro": 99.77,
+            "firstType": "政务",
+            "name": "2026 APEC深圳峰会",
+            "startTime": 1794758400000,
+            "oldPoint": 10,
+            "pro": 0.61,
+            "hE": 499,
+            "tags": [
+              "APEC会议"
+            ]
+          },
+          {
+            "eventId": "921a6664e486e2a210181130",
+            "img": "33.png",
+            "pointPro": 99.74,
+            "firstType": "社会",
+            "name": "上海官方回应清退几万辆网约车",
+            "startTime": 1797696000000,
+            "oldPoint": 6,
+            "pro": 0.5,
+            "hE": 404,
+            "tags": [
+              "交通",
+              "上海"
+            ]
+          },
+          {
+            "eventId": "4baa5b197b325a8a10181164",
+            "pointPro": 99.71,
+            "firstType": "社会",
+            "name": "中国人寿“老人贷款买880万保险”风波",
+            "startTime": 1798041600000,
+            "oldPoint": 7,
+            "pro": 0.37,
+            "hE": 300,
+            "tags": [
+              "中国人寿"
+            ]
+          },
+          {
+            "eventId": "otherEventId",
+            "name": "其他",
+            "hE": 1909
+          }
+        ]
+      },
+      {
+        "time": "2026-12-25 14",
+        "sumH": 71347,
+        "info": [
+          {
+            "eventId": "676677a9cc12533d10180644",
+            "img": "1794275654403.png",
+            "pointPro": 100,
+            "firstType": "娱乐",
+            "name": "综艺《后会友期》",
+            "startTime": 1792598400000,
+            "oldPoint": 0,
+            "pro": 48.63,
+            "hE": 34694,
+            "tags": [
+              "芒果TV",
+              "综艺节目"
+            ]
+          },
+          {
+            "eventId": "2dc172610c18751a10181174",
+            "pointPro": 99.97,
+            "firstType": "企业",
+            "name": "海底捞回应午餐肉网络争议",
+            "startTime": 1798041600000,
+            "oldPoint": 1,
+            "pro": 19.74,
+            "hE": 14085,
+            "tags": [
+              "海底捞"
+            ]
+          },
+          {
+            "eventId": "c19d23d894ba03eb10181171",
+            "img": "ScreenShot_2026-12-25_172253_917.png",
+            "pointPro": 99.95,
+            "firstType": "企业",
+            "name": "金晨直播评价午餐肉像假的引发舆论争议",
+            "startTime": 1798041600000,
+            "oldPoint": 3,
+            "pro": 8.3,
+            "hE": 5919,
+            "tags": [
+              "金晨",
+              "海底捞",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "895e839d2cb23d7010181172",
+            "pointPro": 99.92,
+            "firstType": "企业",
+            "name": "香港中文大学校友许艺馨离世",
+            "startTime": 1797782400000,
+            "oldPoint": 2,
+            "pro": 7.3,
+            "hE": 5211,
+            "tags": [
+              "华为"
+            ]
+          },
+          {
+            "eventId": "76b0ddd01087719c10181168",
+            "img": "ScreenShot_2026-12-25_171418_577.png",
+            "pointPro": 99.9,
+            "firstType": "社会",
+            "name": "广东湛江15岁少年CT检查时摔落身亡",
+            "startTime": 1798128000000,
+            "oldPoint": 4,
+            "pro": 6.56,
+            "hE": 4682,
+            "tags": [
+              "医疗事故"
+            ]
+          },
+          {
+            "eventId": "41a1a7a0508a847910181162",
+            "img": "ScreenShot_2026-12-24_184740_013.png",
+            "pointPro": 99.87,
+            "firstType": "企业",
+            "name": "特斯拉首次向个人客户交付无方向盘、无踏板Cybercab",
+            "startTime": 1797955200000,
+            "oldPoint": 12,
+            "pro": 1.59,
+            "hE": 1133,
+            "tags": [
+              "特斯拉"
+            ]
+          },
+          {
+            "eventId": "82ec9991db5b1e5b10181169",
+            "img": "ScreenShot_2026-12-25_171917_149.png",
+            "pointPro": 99.85,
+            "firstType": "企业",
+            "name": "好想来母公司万辰集团信披违规拟罚530万",
+            "startTime": 1798128000000,
+            "oldPoint": 18,
+            "pro": 1.45,
+            "hE": 1033,
+            "tags": [
+              "好想来",
+              "万辰集团",
+              "罚款",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "921a6664e486e2a210181130",
+            "img": "33.png",
+            "pointPro": 99.82,
+            "firstType": "社会",
+            "name": "上海官方回应清退几万辆网约车",
+            "startTime": 1797696000000,
+            "oldPoint": 8,
+            "pro": 1.09,
+            "hE": 776,
+            "tags": [
+              "交通",
+              "上海"
+            ]
+          },
+          {
+            "eventId": "70bd896b0794821310181149",
+            "img": "ScreenShot_2026-12-23_025732_229.png",
+            "pointPro": 99.79,
+            "firstType": "企业",
+            "name": "京东发布声明拟注资追觅科技助其纾困",
+            "startTime": 1797868800000,
+            "oldPoint": 5,
+            "pro": 1.04,
+            "hE": 743,
+            "tags": [
+              "京东",
+              "追觅"
+            ]
+          },
+          {
+            "eventId": "4baa5b197b325a8a10181164",
+            "pointPro": 99.77,
+            "firstType": "社会",
+            "name": "中国人寿“老人贷款买880万保险”风波",
+            "startTime": 1798041600000,
+            "oldPoint": 9,
+            "pro": 1.03,
+            "hE": 738,
+            "tags": [
+              "中国人寿"
+            ]
+          },
+          {
+            "eventId": "otherEventId",
+            "name": "其他",
+            "hE": 2333
+          }
+        ]
+      },
+      {
+        "time": "2026-12-25 15",
+        "sumH": 64997,
+        "info": [
+          {
+            "eventId": "676677a9cc12533d10180644",
+            "img": "1794275654403.png",
+            "pointPro": 100,
+            "firstType": "娱乐",
+            "name": "综艺《后会友期》",
+            "startTime": 1792598400000,
+            "oldPoint": 0,
+            "pro": 50.9,
+            "hE": 33085,
+            "tags": [
+              "芒果TV",
+              "综艺节目"
+            ]
+          },
+          {
+            "eventId": "2dc172610c18751a10181174",
+            "pointPro": 99.98,
+            "firstType": "企业",
+            "name": "海底捞回应午餐肉网络争议",
+            "startTime": 1798041600000,
+            "oldPoint": 1,
+            "pro": 14.78,
+            "hE": 9609,
+            "tags": [
+              "海底捞"
+            ]
+          },
+          {
+            "eventId": "c19d23d894ba03eb10181171",
+            "img": "ScreenShot_2026-12-25_172253_917.png",
+            "pointPro": 99.95,
+            "firstType": "企业",
+            "name": "金晨直播评价午餐肉像假的引发舆论争议",
+            "startTime": 1798041600000,
+            "oldPoint": 2,
+            "pro": 9.01,
+            "hE": 5855,
+            "tags": [
+              "金晨",
+              "海底捞",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "76b0ddd01087719c10181168",
+            "img": "ScreenShot_2026-12-25_171418_577.png",
+            "pointPro": 99.93,
+            "firstType": "社会",
+            "name": "广东湛江15岁少年CT检查时摔落身亡",
+            "startTime": 1798128000000,
+            "oldPoint": 4,
+            "pro": 7.15,
+            "hE": 4645,
+            "tags": [
+              "医疗事故"
+            ]
+          },
+          {
+            "eventId": "895e839d2cb23d7010181172",
+            "pointPro": 99.91,
+            "firstType": "企业",
+            "name": "香港中文大学校友许艺馨离世",
+            "startTime": 1797782400000,
+            "oldPoint": 3,
+            "pro": 6.66,
+            "hE": 4326,
+            "tags": [
+              "华为"
+            ]
+          },
+          {
+            "eventId": "921a6664e486e2a210181130",
+            "img": "33.png",
+            "pointPro": 99.88,
+            "firstType": "社会",
+            "name": "上海官方回应清退几万辆网约车",
+            "startTime": 1797696000000,
+            "oldPoint": 7,
+            "pro": 2.23,
+            "hE": 1448,
+            "tags": [
+              "交通",
+              "上海"
+            ]
+          },
+          {
+            "eventId": "7cc158e4be9c317b10181157",
+            "img": "33.png",
+            "pointPro": 99.86,
+            "firstType": "社会",
+            "name": "央视起底“社保挂靠代缴”黑灰链条",
+            "startTime": 1797955200000,
+            "oldPoint": 10,
+            "pro": 1.44,
+            "hE": 933,
+            "tags": [
+              "社保"
+            ]
+          },
+          {
+            "eventId": "ca27e66d33bcda7b10180758",
+            "img": "1794887894738.png",
+            "pointPro": 99.84,
+            "firstType": "政务",
+            "name": "2026 APEC深圳峰会",
+            "startTime": 1794758400000,
+            "oldPoint": 12,
+            "pro": 1.4,
+            "hE": 908,
+            "tags": [
+              "APEC会议"
+            ]
+          },
+          {
+            "eventId": "82ec9991db5b1e5b10181169",
+            "img": "ScreenShot_2026-12-25_171917_149.png",
+            "pointPro": 99.81,
+            "firstType": "企业",
+            "name": "好想来母公司万辰集团信披违规拟罚530万",
+            "startTime": 1798128000000,
+            "oldPoint": 6,
+            "pro": 1.12,
+            "hE": 726,
+            "tags": [
+              "好想来",
+              "万辰集团",
+              "罚款",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "41a1a7a0508a847910181162",
+            "img": "ScreenShot_2026-12-24_184740_013.png",
+            "pointPro": 99.79,
+            "firstType": "企业",
+            "name": "特斯拉首次向个人客户交付无方向盘、无踏板Cybercab",
+            "startTime": 1797955200000,
+            "oldPoint": 5,
+            "pro": 0.76,
+            "hE": 493,
+            "tags": [
+              "特斯拉"
+            ]
+          },
+          {
+            "eventId": "otherEventId",
+            "name": "其他",
+            "hE": 2969
+          }
+        ]
+      },
+      {
+        "time": "2026-12-25 16",
+        "sumH": 54378,
+        "info": [
+          {
+            "eventId": "676677a9cc12533d10180644",
+            "img": "1794275654403.png",
+            "pointPro": 100,
+            "firstType": "娱乐",
+            "name": "综艺《后会友期》",
+            "startTime": 1792598400000,
+            "oldPoint": 0,
+            "pro": 43.38,
+            "hE": 23591,
+            "tags": [
+              "芒果TV",
+              "综艺节目"
+            ]
+          },
+          {
+            "eventId": "2dc172610c18751a10181174",
+            "pointPro": 99.97,
+            "firstType": "企业",
+            "name": "海底捞回应午餐肉网络争议",
+            "startTime": 1798041600000,
+            "oldPoint": 1,
+            "pro": 12.3,
+            "hE": 6687,
+            "tags": [
+              "海底捞"
+            ]
+          },
+          {
+            "eventId": "0442e71d87c9974210180387",
+            "img": "22.png",
+            "pointPro": 99.94,
+            "firstType": "国际",
+            "name": "ChinaHaul持续走红",
+            "startTime": 1790784000000,
+            "oldPoint": 12,
+            "pro": 10.87,
+            "hE": 5914,
+            "tags": [
+              "China Haul"
+            ]
+          },
+          {
+            "eventId": "c19d23d894ba03eb10181171",
+            "img": "ScreenShot_2026-12-25_172253_917.png",
+            "pointPro": 99.91,
+            "firstType": "企业",
+            "name": "金晨直播评价午餐肉像假的引发舆论争议",
+            "startTime": 1798041600000,
+            "oldPoint": 2,
+            "pro": 8.21,
+            "hE": 4464,
+            "tags": [
+              "金晨",
+              "海底捞",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "895e839d2cb23d7010181172",
+            "pointPro": 99.88,
+            "firstType": "企业",
+            "name": "香港中文大学校友许艺馨离世",
+            "startTime": 1797782400000,
+            "oldPoint": 4,
+            "pro": 6.71,
+            "hE": 3647,
+            "tags": [
+              "华为"
+            ]
+          },
+          {
+            "eventId": "76b0ddd01087719c10181168",
+            "img": "ScreenShot_2026-12-25_171418_577.png",
+            "pointPro": 99.85,
+            "firstType": "社会",
+            "name": "广东湛江15岁少年CT检查时摔落身亡",
+            "startTime": 1798128000000,
+            "oldPoint": 3,
+            "pro": 4.22,
+            "hE": 2295,
+            "tags": [
+              "医疗事故"
+            ]
+          },
+          {
+            "eventId": "921a6664e486e2a210181130",
+            "img": "33.png",
+            "pointPro": 99.82,
+            "firstType": "社会",
+            "name": "上海官方回应清退几万辆网约车",
+            "startTime": 1797696000000,
+            "oldPoint": 5,
+            "pro": 3.55,
+            "hE": 1929,
+            "tags": [
+              "交通",
+              "上海"
+            ]
+          },
+          {
+            "eventId": "102a604860a2a19810181118",
+            "img": "22.png",
+            "pointPro": 99.79,
+            "firstType": "娱乐",
+            "name": "羊年春晚官宣",
+            "startTime": 1797436800000,
+            "oldPoint": 17,
+            "pro": 2.89,
+            "hE": 1573,
+            "tags": [
+              "春晚"
+            ]
+          },
+          {
+            "eventId": "70bd896b0794821310181149",
+            "img": "ScreenShot_2026-12-23_025732_229.png",
+            "pointPro": 99.76,
+            "firstType": "企业",
+            "name": "京东发布声明拟注资追觅科技助其纾困",
+            "startTime": 1797868800000,
+            "oldPoint": 13,
+            "pro": 1.35,
+            "hE": 732,
+            "tags": [
+              "京东",
+              "追觅"
+            ]
+          },
+          {
+            "eventId": "ca27e66d33bcda7b10180758",
+            "img": "1794887894738.png",
+            "pointPro": 99.74,
+            "firstType": "政务",
+            "name": "2026 APEC深圳峰会",
+            "startTime": 1794758400000,
+            "oldPoint": 7,
+            "pro": 0.82,
+            "hE": 448,
+            "tags": [
+              "APEC会议"
+            ]
+          },
+          {
+            "eventId": "otherEventId",
+            "name": "其他",
+            "hE": 3098
+          }
+        ]
+      },
+      {
+        "time": "2026-12-25 17",
+        "sumH": 36872,
+        "info": [
+          {
+            "eventId": "676677a9cc12533d10180644",
+            "img": "1794275654403.png",
+            "pointPro": 100,
+            "firstType": "娱乐",
+            "name": "综艺《后会友期》",
+            "startTime": 1792598400000,
+            "oldPoint": 0,
+            "pro": 49.41,
+            "hE": 18217,
+            "tags": [
+              "芒果TV",
+              "综艺节目"
+            ]
+          },
+          {
+            "eventId": "895e839d2cb23d7010181172",
+            "pointPro": 99.98,
+            "firstType": "企业",
+            "name": "香港中文大学校友许艺馨离世",
+            "startTime": 1797782400000,
+            "oldPoint": 4,
+            "pro": 12.66,
+            "hE": 4667,
+            "tags": [
+              "华为"
+            ]
+          },
+          {
+            "eventId": "2dc172610c18751a10181174",
+            "pointPro": 99.95,
+            "firstType": "企业",
+            "name": "海底捞回应午餐肉网络争议",
+            "startTime": 1798041600000,
+            "oldPoint": 1,
+            "pro": 9.7,
+            "hE": 3575,
+            "tags": [
+              "海底捞"
+            ]
+          },
+          {
+            "eventId": "c19d23d894ba03eb10181171",
+            "img": "ScreenShot_2026-12-25_172253_917.png",
+            "pointPro": 99.93,
+            "firstType": "企业",
+            "name": "金晨直播评价午餐肉像假的引发舆论争议",
+            "startTime": 1798041600000,
+            "oldPoint": 3,
+            "pro": 8.03,
+            "hE": 2963,
+            "tags": [
+              "金晨",
+              "海底捞",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "76b0ddd01087719c10181168",
+            "img": "ScreenShot_2026-12-25_171418_577.png",
+            "pointPro": 99.9,
+            "firstType": "社会",
+            "name": "广东湛江15岁少年CT检查时摔落身亡",
+            "startTime": 1798128000000,
+            "oldPoint": 5,
+            "pro": 4.05,
+            "hE": 1493,
+            "tags": [
+              "医疗事故"
+            ]
+          },
+          {
+            "eventId": "70bd896b0794821310181149",
+            "img": "ScreenShot_2026-12-23_025732_229.png",
+            "pointPro": 99.88,
+            "firstType": "企业",
+            "name": "京东发布声明拟注资追觅科技助其纾困",
+            "startTime": 1797868800000,
+            "oldPoint": 8,
+            "pro": 2.14,
+            "hE": 788,
+            "tags": [
+              "京东",
+              "追觅"
+            ]
+          },
+          {
+            "eventId": "921a6664e486e2a210181130",
+            "img": "33.png",
+            "pointPro": 99.85,
+            "firstType": "社会",
+            "name": "上海官方回应清退几万辆网约车",
+            "startTime": 1797696000000,
+            "oldPoint": 6,
+            "pro": 1.91,
+            "hE": 704,
+            "tags": [
+              "交通",
+              "上海"
+            ]
+          },
+          {
+            "eventId": "908a814a625bb3c810180825",
+            "img": "11.png",
+            "pointPro": 99.83,
+            "firstType": "企业",
+            "name": "黄仁勋重返英伟达",
+            "startTime": 1795363200000,
+            "oldPoint": 12,
+            "pro": 1.57,
+            "hE": 580,
+            "tags": [
+              "黄仁勋",
+              "英伟达",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "82ec9991db5b1e5b10181169",
+            "img": "ScreenShot_2026-12-25_171917_149.png",
+            "pointPro": 99.8,
+            "firstType": "企业",
+            "name": "好想来母公司万辰集团信披违规拟罚530万",
+            "startTime": 1798128000000,
+            "oldPoint": 18,
+            "pro": 1.48,
+            "hE": 547,
+            "tags": [
+              "好想来",
+              "万辰集团",
+              "罚款",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "43ac480b86a23e7e10180420",
+            "img": "1792389140917.png",
+            "pointPro": 99.78,
+            "firstType": "娱乐",
+            "name": "盛艾敬被曝父母欠薪345万元被法院强制执行",
+            "startTime": 1791734400000,
+            "oldPoint": 33,
+            "pro": 1.38,
+            "hE": 508,
+            "tags": [
+              "盛艾敬"
+            ]
+          },
+          {
+            "eventId": "otherEventId",
+            "name": "其他",
+            "hE": 2830
+          }
+        ]
+      },
+      {
+        "time": "2026-12-25 18",
+        "sumH": 28638,
+        "info": [
+          {
+            "eventId": "676677a9cc12533d10180644",
+            "img": "1794275654403.png",
+            "pointPro": 100,
+            "firstType": "娱乐",
+            "name": "综艺《后会友期》",
+            "startTime": 1792598400000,
+            "oldPoint": 0,
+            "pro": 39.73,
+            "hE": 11378,
+            "tags": [
+              "芒果TV",
+              "综艺节目"
+            ]
+          },
+          {
+            "eventId": "895e839d2cb23d7010181172",
+            "pointPro": 99.97,
+            "firstType": "企业",
+            "name": "香港中文大学校友许艺馨离世",
+            "startTime": 1797782400000,
+            "oldPoint": 1,
+            "pro": 18.02,
+            "hE": 5161,
+            "tags": [
+              "华为"
+            ]
+          },
+          {
+            "eventId": "c19d23d894ba03eb10181171",
+            "img": "ScreenShot_2026-12-25_172253_917.png",
+            "pointPro": 99.94,
+            "firstType": "企业",
+            "name": "金晨直播评价午餐肉像假的引发舆论争议",
+            "startTime": 1798041600000,
+            "oldPoint": 3,
+            "pro": 9.26,
+            "hE": 2651,
+            "tags": [
+              "金晨",
+              "海底捞",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "2dc172610c18751a10181174",
+            "pointPro": 99.91,
+            "firstType": "企业",
+            "name": "海底捞回应午餐肉网络争议",
+            "startTime": 1798041600000,
+            "oldPoint": 2,
+            "pro": 7.75,
+            "hE": 2220,
+            "tags": [
+              "海底捞"
+            ]
+          },
+          {
+            "eventId": "76b0ddd01087719c10181168",
+            "img": "ScreenShot_2026-12-25_171418_577.png",
+            "pointPro": 99.89,
+            "firstType": "社会",
+            "name": "广东湛江15岁少年CT检查时摔落身亡",
+            "startTime": 1798128000000,
+            "oldPoint": 4,
+            "pro": 5.32,
+            "hE": 1523,
+            "tags": [
+              "医疗事故"
+            ]
+          },
+          {
+            "eventId": "70bd896b0794821310181149",
+            "img": "ScreenShot_2026-12-23_025732_229.png",
+            "pointPro": 99.86,
+            "firstType": "企业",
+            "name": "京东发布声明拟注资追觅科技助其纾困",
+            "startTime": 1797868800000,
+            "oldPoint": 5,
+            "pro": 4.43,
+            "hE": 1269,
+            "tags": [
+              "京东",
+              "追觅"
+            ]
+          },
+          {
+            "eventId": "921a6664e486e2a210181130",
+            "img": "33.png",
+            "pointPro": 99.83,
+            "firstType": "社会",
+            "name": "上海官方回应清退几万辆网约车",
+            "startTime": 1797696000000,
+            "oldPoint": 6,
+            "pro": 3.28,
+            "hE": 938,
+            "tags": [
+              "交通",
+              "上海"
+            ]
+          },
+          {
+            "eventId": "7cc158e4be9c317b10181157",
+            "img": "33.png",
+            "pointPro": 99.8,
+            "firstType": "社会",
+            "name": "央视起底“社保挂靠代缴”黑灰链条",
+            "startTime": 1797955200000,
+            "oldPoint": 11,
+            "pro": 2.8,
+            "hE": 801,
+            "tags": [
+              "社保"
+            ]
+          },
+          {
+            "eventId": "82ec9991db5b1e5b10181169",
+            "img": "ScreenShot_2026-12-25_171917_149.png",
+            "pointPro": 99.77,
+            "firstType": "企业",
+            "name": "好想来母公司万辰集团信披违规拟罚530万",
+            "startTime": 1798128000000,
+            "oldPoint": 8,
+            "pro": 1.74,
+            "hE": 499,
+            "tags": [
+              "好想来",
+              "万辰集团",
+              "罚款",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "102a604860a2a19810181118",
+            "img": "22.png",
+            "pointPro": 99.74,
+            "firstType": "娱乐",
+            "name": "羊年春晚官宣",
+            "startTime": 1797436800000,
+            "oldPoint": 14,
+            "pro": 0.97,
+            "hE": 279,
+            "tags": [
+              "春晚"
+            ]
+          },
+          {
+            "eventId": "otherEventId",
+            "name": "其他",
+            "hE": 1919
+          }
+        ]
+      },
+      {
+        "time": "2026-12-25 19",
+        "sumH": 24977,
+        "info": [
+          {
+            "eventId": "676677a9cc12533d10180644",
+            "img": "1794275654403.png",
+            "pointPro": 100,
+            "firstType": "娱乐",
+            "name": "综艺《后会友期》",
+            "startTime": 1792598400000,
+            "oldPoint": 0,
+            "pro": 31.98,
+            "hE": 7988,
+            "tags": [
+              "芒果TV",
+              "综艺节目"
+            ]
+          },
+          {
+            "eventId": "895e839d2cb23d7010181172",
+            "pointPro": 99.97,
+            "firstType": "企业",
+            "name": "香港中文大学校友许艺馨离世",
+            "startTime": 1797782400000,
+            "oldPoint": 1,
+            "pro": 16.06,
+            "hE": 4010,
+            "tags": [
+              "华为"
+            ]
+          },
+          {
+            "eventId": "c19d23d894ba03eb10181171",
+            "img": "ScreenShot_2026-12-25_172253_917.png",
+            "pointPro": 99.94,
+            "firstType": "企业",
+            "name": "金晨直播评价午餐肉像假的引发舆论争议",
+            "startTime": 1798041600000,
+            "oldPoint": 2,
+            "pro": 11.67,
+            "hE": 2915,
+            "tags": [
+              "金晨",
+              "海底捞",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "2dc172610c18751a10181174",
+            "pointPro": 99.91,
+            "firstType": "企业",
+            "name": "海底捞回应午餐肉网络争议",
+            "startTime": 1798041600000,
+            "oldPoint": 3,
+            "pro": 11.01,
+            "hE": 2751,
+            "tags": [
+              "海底捞"
+            ]
+          },
+          {
+            "eventId": "82ec9991db5b1e5b10181169",
+            "img": "ScreenShot_2026-12-25_171917_149.png",
+            "pointPro": 99.88,
+            "firstType": "企业",
+            "name": "好想来母公司万辰集团信披违规拟罚530万",
+            "startTime": 1798128000000,
+            "oldPoint": 8,
+            "pro": 7.32,
+            "hE": 1828,
+            "tags": [
+              "好想来",
+              "万辰集团",
+              "罚款",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "70bd896b0794821310181149",
+            "img": "ScreenShot_2026-12-23_025732_229.png",
+            "pointPro": 99.84,
+            "firstType": "企业",
+            "name": "京东发布声明拟注资追觅科技助其纾困",
+            "startTime": 1797868800000,
+            "oldPoint": 5,
+            "pro": 3.44,
+            "hE": 858,
+            "tags": [
+              "京东",
+              "追觅"
+            ]
+          },
+          {
+            "eventId": "921a6664e486e2a210181130",
+            "img": "33.png",
+            "pointPro": 99.81,
+            "firstType": "社会",
+            "name": "上海官方回应清退几万辆网约车",
+            "startTime": 1797696000000,
+            "oldPoint": 6,
+            "pro": 3.42,
+            "hE": 853,
+            "tags": [
+              "交通",
+              "上海"
+            ]
+          },
+          {
+            "eventId": "76b0ddd01087719c10181168",
+            "img": "ScreenShot_2026-12-25_171418_577.png",
+            "pointPro": 99.78,
+            "firstType": "社会",
+            "name": "广东湛江15岁少年CT检查时摔落身亡",
+            "startTime": 1798128000000,
+            "oldPoint": 4,
+            "pro": 2.65,
+            "hE": 662,
+            "tags": [
+              "医疗事故"
+            ]
+          },
+          {
+            "eventId": "0062d4c27282ae1c10181165",
+            "img": "ScreenShot_2026-12-25_170300_699.png",
+            "pointPro": 99.75,
+            "firstType": "企业",
+            "name": "宏胜被曝多部门降薪，娃哈哈新董事会筹备中",
+            "startTime": 1797955200000,
+            "oldPoint": 30,
+            "pro": 2.47,
+            "hE": 616,
+            "tags": [
+              "娃哈哈",
+              "宏胜",
+              "降薪",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "41a1a7a0508a847910181162",
+            "img": "ScreenShot_2026-12-24_184740_013.png",
+            "pointPro": 99.72,
+            "firstType": "企业",
+            "name": "特斯拉首次向个人客户交付无方向盘、无踏板Cybercab",
+            "startTime": 1797955200000,
+            "oldPoint": 19,
+            "pro": 1.76,
+            "hE": 439,
+            "tags": [
+              "特斯拉"
+            ]
+          },
+          {
+            "eventId": "otherEventId",
+            "name": "其他",
+            "hE": 2057
+          }
+        ]
+      },
+      {
+        "time": "2026-12-25 20",
+        "sumH": 19812,
+        "info": [
+          {
+            "eventId": "676677a9cc12533d10180644",
+            "img": "1794275654403.png",
+            "pointPro": 100,
+            "firstType": "娱乐",
+            "name": "综艺《后会友期》",
+            "startTime": 1792598400000,
+            "oldPoint": 0,
+            "pro": 42.99,
+            "hE": 8517,
+            "tags": [
+              "芒果TV",
+              "综艺节目"
+            ]
+          },
+          {
+            "eventId": "895e839d2cb23d7010181172",
+            "pointPro": 99.97,
+            "firstType": "企业",
+            "name": "香港中文大学校友许艺馨离世",
+            "startTime": 1797782400000,
+            "oldPoint": 1,
+            "pro": 12.02,
+            "hE": 2382,
+            "tags": [
+              "华为"
+            ]
+          },
+          {
+            "eventId": "2dc172610c18751a10181174",
+            "pointPro": 99.95,
+            "firstType": "企业",
+            "name": "海底捞回应午餐肉网络争议",
+            "startTime": 1798041600000,
+            "oldPoint": 3,
+            "pro": 9.25,
+            "hE": 1833,
+            "tags": [
+              "海底捞"
+            ]
+          },
+          {
+            "eventId": "c19d23d894ba03eb10181171",
+            "img": "ScreenShot_2026-12-25_172253_917.png",
+            "pointPro": 99.92,
+            "firstType": "企业",
+            "name": "金晨直播评价午餐肉像假的引发舆论争议",
+            "startTime": 1798041600000,
+            "oldPoint": 2,
+            "pro": 6.99,
+            "hE": 1385,
+            "tags": [
+              "金晨",
+              "海底捞",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "70bd896b0794821310181149",
+            "img": "ScreenShot_2026-12-23_025732_229.png",
+            "pointPro": 99.89,
+            "firstType": "企业",
+            "name": "京东发布声明拟注资追觅科技助其纾困",
+            "startTime": 1797868800000,
+            "oldPoint": 5,
+            "pro": 6.85,
+            "hE": 1357,
+            "tags": [
+              "京东",
+              "追觅"
+            ]
+          },
+          {
+            "eventId": "921a6664e486e2a210181130",
+            "img": "33.png",
+            "pointPro": 99.86,
+            "firstType": "社会",
+            "name": "上海官方回应清退几万辆网约车",
+            "startTime": 1797696000000,
+            "oldPoint": 6,
+            "pro": 3.48,
+            "hE": 690,
+            "tags": [
+              "交通",
+              "上海"
+            ]
+          },
+          {
+            "eventId": "41a1a7a0508a847910181162",
+            "img": "ScreenShot_2026-12-24_184740_013.png",
+            "pointPro": 99.84,
+            "firstType": "企业",
+            "name": "特斯拉首次向个人客户交付无方向盘、无踏板Cybercab",
+            "startTime": 1797955200000,
+            "oldPoint": 9,
+            "pro": 3.02,
+            "hE": 599,
+            "tags": [
+              "特斯拉"
+            ]
+          },
+          {
+            "eventId": "82ec9991db5b1e5b10181169",
+            "img": "ScreenShot_2026-12-25_171917_149.png",
+            "pointPro": 99.81,
+            "firstType": "企业",
+            "name": "好想来母公司万辰集团信披违规拟罚530万",
+            "startTime": 1798128000000,
+            "oldPoint": 4,
+            "pro": 2.31,
+            "hE": 457,
+            "tags": [
+              "好想来",
+              "万辰集团",
+              "罚款",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "76b0ddd01087719c10181168",
+            "img": "ScreenShot_2026-12-25_171418_577.png",
+            "pointPro": 99.78,
+            "firstType": "社会",
+            "name": "广东湛江15岁少年CT检查时摔落身亡",
+            "startTime": 1798128000000,
+            "oldPoint": 7,
+            "pro": 1.94,
+            "hE": 384,
+            "tags": [
+              "医疗事故"
+            ]
+          },
+          {
+            "eventId": "0442e71d87c9974210180387",
+            "img": "22.png",
+            "pointPro": 99.76,
+            "firstType": "国际",
+            "name": "ChinaHaul持续走红",
+            "startTime": 1790784000000,
+            "oldPoint": 36,
+            "pro": 1.22,
+            "hE": 242,
+            "tags": [
+              "China Haul"
+            ]
+          },
+          {
+            "eventId": "otherEventId",
+            "name": "其他",
+            "hE": 1966
+          }
+        ]
+      },
+      {
+        "time": "2026-12-25 21",
+        "sumH": 12508,
+        "info": [
+          {
+            "eventId": "676677a9cc12533d10180644",
+            "img": "1794275654403.png",
+            "pointPro": 100,
+            "firstType": "娱乐",
+            "name": "综艺《后会友期》",
+            "startTime": 1792598400000,
+            "oldPoint": 0,
+            "pro": 41.09,
+            "hE": 5140,
+            "tags": [
+              "芒果TV",
+              "综艺节目"
+            ]
+          },
+          {
+            "eventId": "895e839d2cb23d7010181172",
+            "pointPro": 99.97,
+            "firstType": "企业",
+            "name": "香港中文大学校友许艺馨离世",
+            "startTime": 1797782400000,
+            "oldPoint": 1,
+            "pro": 14.89,
+            "hE": 1862,
+            "tags": [
+              "华为"
+            ]
+          },
+          {
+            "eventId": "2dc172610c18751a10181174",
+            "pointPro": 99.93,
+            "firstType": "企业",
+            "name": "海底捞回应午餐肉网络争议",
+            "startTime": 1798041600000,
+            "oldPoint": 2,
+            "pro": 8.91,
+            "hE": 1114,
+            "tags": [
+              "海底捞"
+            ]
+          },
+          {
+            "eventId": "c19d23d894ba03eb10181171",
+            "img": "ScreenShot_2026-12-25_172253_917.png",
+            "pointPro": 99.9,
+            "firstType": "企业",
+            "name": "金晨直播评价午餐肉像假的引发舆论争议",
+            "startTime": 1798041600000,
+            "oldPoint": 3,
+            "pro": 7.96,
+            "hE": 996,
+            "tags": [
+              "金晨",
+              "海底捞",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "76b0ddd01087719c10181168",
+            "img": "ScreenShot_2026-12-25_171418_577.png",
+            "pointPro": 99.87,
+            "firstType": "社会",
+            "name": "广东湛江15岁少年CT检查时摔落身亡",
+            "startTime": 1798128000000,
+            "oldPoint": 8,
+            "pro": 3.45,
+            "hE": 432,
+            "tags": [
+              "医疗事故"
+            ]
+          },
+          {
+            "eventId": "0442e71d87c9974210180387",
+            "img": "22.png",
+            "pointPro": 99.83,
+            "firstType": "国际",
+            "name": "ChinaHaul持续走红",
+            "startTime": 1790784000000,
+            "oldPoint": 9,
+            "pro": 3.34,
+            "hE": 418,
+            "tags": [
+              "China Haul"
+            ]
+          },
+          {
+            "eventId": "921a6664e486e2a210181130",
+            "img": "33.png",
+            "pointPro": 99.8,
+            "firstType": "社会",
+            "name": "上海官方回应清退几万辆网约车",
+            "startTime": 1797696000000,
+            "oldPoint": 5,
+            "pro": 3.04,
+            "hE": 380,
+            "tags": [
+              "交通",
+              "上海"
+            ]
+          },
+          {
+            "eventId": "7cc158e4be9c317b10181157",
+            "img": "33.png",
+            "pointPro": 99.77,
+            "firstType": "社会",
+            "name": "央视起底“社保挂靠代缴”黑灰链条",
+            "startTime": 1797955200000,
+            "oldPoint": 11,
+            "pro": 2.21,
+            "hE": 277,
+            "tags": [
+              "社保"
+            ]
+          },
+          {
+            "eventId": "70bd896b0794821310181149",
+            "img": "ScreenShot_2026-12-23_025732_229.png",
+            "pointPro": 99.73,
+            "firstType": "企业",
+            "name": "京东发布声明拟注资追觅科技助其纾困",
+            "startTime": 1797868800000,
+            "oldPoint": 4,
+            "pro": 2.1,
+            "hE": 262,
+            "tags": [
+              "京东",
+              "追觅"
+            ]
+          },
+          {
+            "eventId": "d0816ec012b10e5c10181047",
+            "img": "ScreenShot_2026-12-09_175010_181.png",
+            "pointPro": 99.7,
+            "firstType": "企业",
+            "name": "三台新车同位置断踏板，尊界V800陷信任危机",
+            "startTime": 1791388800000,
+            "oldPoint": 18,
+            "pro": 1.7,
+            "hE": 212,
+            "tags": [
+              "江淮汽车",
+              "懂车帝",
+              "尊界",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "otherEventId",
+            "name": "其他",
+            "hE": 1415
+          }
+        ]
+      }
+    ]
+  },
+  "message": "操作成功",
+  "state": true
+}
