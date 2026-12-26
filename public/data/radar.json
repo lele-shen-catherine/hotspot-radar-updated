@@ -1,27 +1,27 @@
 {
-  "generatedAt": "2026-12-25T22:12:43.573Z",
-  "date": "2026-12-25",
+  "generatedAt": "2026-12-26T14:47:07.429Z",
+  "date": "2026-12-26",
   "note": "固定6席: 知微Top4 + 抖音Top1 + 微博Top1; 去重后按热度值降序; 热度值仅用于S/A/B分级",
   "hotspots": [
     {
       "level": "A",
       "seat": "总榜Top1",
-      "title": "鸣潮二创已经卷到做电影了",
-      "topic": "鸣潮二创已经卷到做电影了",
-      "eventName": "鸣潮二创已经卷到做电影了",
+      "title": "NBA首次上演詹姆斯父子对决",
+      "topic": "NBA首次上演詹姆斯父子对决",
+      "eventName": "NBA首次上演詹姆斯父子对决",
       "platform": "抖音",
       "rank": 1,
-      "hot": 12102325,
-      "hotValue": 12102325,
-      "url": "https://www.douyin.com/search/%E9%B8%A3%E6%BD%AE%E4%BA%8C%E5%88%9B%E5%B7%B2%E7%BB%8F%E5%8D%B7%E5%88%B0%E5%81%9A%E7%94%B5%E5%BD%B1%E4%BA%86",
+      "hot": 11365993,
+      "hotValue": 11365993,
+      "url": "https://www.douyin.com/search/NBA%E9%A6%96%E6%AC%A1%E4%B8%8A%E6%BC%94%E8%A9%B9%E5%A7%86%E6%96%AF%E7%88%B6%E5%AD%90%E5%AF%B9%E5%86%B3",
       "platforms": [
         {
           "platform": "抖音",
           "rank": 1,
-          "hot": 12102325
+          "hot": 11365993
         }
       ],
-      "totalScore": 84.3,
+      "totalScore": 84.4,
       "posScore": 98,
       "hotScore": 99,
       "trendScore": 85,
@@ -31,27 +31,60 @@
       "duration": "抖音标记'爆'",
       "rankChange": "抖音标记'爆'",
       "excludeCat": null,
-      "collectedAt": "2026-12-25T22:12:43.573Z",
-      "eventSummary": "围绕「鸣潮二创已经卷到做电影了」所涉事项，相关主体/进展已引发关注，各方对其经过与影响持续讨论。",
-      "propagation": "围绕「鸣潮二创已经卷到做电影了」，公众对该事件本身的关注与讨论形成热度主体；其话题贴近日常关切、具备传播触发点，讨论与转发带动话题持续被关注。",
+      "collectedAt": "2026-12-26T14:47:07.429Z",
+      "eventSummary": "围绕「NBA首次上演詹姆斯父子对决」所涉事项，相关主体/进展已引发关注，各方对其经过与影响持续讨论。",
+      "propagation": "围绕「NBA首次上演詹姆斯父子对决」，公众对该事件本身的关注与讨论形成热度主体；其话题贴近日常关切、具备传播触发点，讨论与转发带动话题持续被关注。",
       "riskNote": "风险等级：低。可自然关联本地生活消费场景，注意不夸大功效、不做虚假承诺。"
     },
     {
       "level": "A",
       "seat": "总榜Top2",
+      "title": "北京地铁22号线开通试运营",
+      "topic": "北京地铁22号线开通试运营",
+      "eventName": "北京地铁22号线开通试运营",
+      "platform": "知微",
+      "rank": 2,
+      "hot": 2672,
+      "hotValue": 2672,
+      "url": "https://ef.zhiweidata.com/eventRk/1d3e4c24a8718be810181175/profil",
+      "platforms": [
+        {
+          "platform": "知微",
+          "rank": 2,
+          "hot": 2672
+        }
+      ],
+      "totalScore": 81.1,
+      "posScore": 77.8,
+      "hotScore": 83.3,
+      "trendScore": 85,
+      "trendEvidence": "持续高位(第2名, 在榜10小时)",
+      "resonanceScore": 80,
+      "resonanceEvidence": "两源共振(其他: 北京地铁22号线通车运营、北京地铁22号线发车)",
+      "duration": "持续高位(第2名, 在榜10小时)",
+      "rankChange": "持续高位(第2名, 在榜10小时)",
+      "excludeCat": null,
+      "collectedAt": "2026-12-26T14:47:07.429Z",
+      "eventSummary": "围绕「北京地铁22号线开通试运营」所涉事项，相关主体/进展已引发关注，各方对其经过与影响持续讨论。",
+      "propagation": "围绕「北京地铁22号线开通试运营」，公众对该事件本身的关注与讨论形成热度主体；其话题贴近日常关切、具备传播触发点，讨论与转发带动话题持续被关注。",
+      "riskNote": "风险等级：低。可自然关联本地生活消费场景，注意不夸大功效、不做虚假承诺。"
+    },
+    {
+      "level": "A",
+      "seat": "总榜Top3",
       "title": "综艺《后会友期》",
       "topic": "综艺《后会友期》",
       "eventName": "综艺《后会友期》",
       "platform": "知微",
-      "rank": 2,
-      "hot": 5140,
-      "hotValue": 5140,
+      "rank": 3,
+      "hot": 6233,
+      "hotValue": 6233,
       "url": "https://ef.zhiweidata.com/eventRk/676677a9cc12533d10180644/profil",
       "platforms": [
         {
           "platform": "知微",
           "rank": 1,
-          "hot": 5140
+          "hot": 6233
         }
       ],
       "totalScore": 80.3,
@@ -64,31 +97,31 @@
       "duration": "持续高位(第1名, 在榜11小时)",
       "rankChange": "持续高位(第1名, 在榜11小时)",
       "excludeCat": null,
-      "collectedAt": "2026-12-25T22:12:43.573Z",
+      "collectedAt": "2026-12-26T14:47:07.429Z",
       "eventSummary": "围绕「综艺《后会友期》」所涉事项，相关主体/进展已引发关注，各方对其经过与影响持续讨论。",
       "propagation": "围绕「综艺《后会友期》」，公众对该事件本身的关注与讨论形成热度主体；其话题贴近日常关切、具备传播触发点，讨论与转发带动话题持续被关注。",
       "riskNote": "风险等级：低。可自然关联本地生活消费场景，注意不夸大功效、不做虚假承诺。"
     },
     {
       "level": "A",
-      "seat": "总榜Top3",
-      "title": "全国最能生娃省份排名来了",
-      "topic": "全国最能生娃省份排名来了",
-      "eventName": "全国最能生娃省份排名来了",
+      "seat": "总榜Top4",
+      "title": "海底捞称午餐肉经三方送检",
+      "topic": "海底捞称午餐肉经三方送检",
+      "eventName": "海底捞称午餐肉经三方送检",
       "platform": "微博",
-      "rank": 3,
-      "hot": 1689168,
-      "hotValue": 1689168,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%85%A8%E5%9B%BD%E6%9C%80%E8%83%BD%E7%94%9F%E5%A8%83%E7%9C%81%E4%BB%BD%E6%8E%92%E5%90%8D%E6%9D%A5%E4%BA%86%23",
+      "rank": 4,
+      "hot": 1120840,
+      "hotValue": 1120840,
+      "url": "https://s.weibo.com/weibo?q=%23%E6%B5%B7%E5%BA%95%E6%8D%9E%E7%A7%B0%E5%8D%88%E9%A4%90%E8%82%89%E7%BB%8F%E4%B8%89%E6%96%B9%E9%80%81%E6%A3%80%23",
       "platforms": [
         {
           "platform": "微博",
           "rank": 1,
-          "hot": 1689168
+          "hot": 1120840
         }
       ],
       "totalScore": 78.1,
-      "posScore": 98.1,
+      "posScore": 98,
       "hotScore": 99,
       "trendScore": 60,
       "trendEvidence": "微博单次快照无在榜时长(按60)",
@@ -97,73 +130,40 @@
       "duration": "微博单次快照无在榜时长(按60)",
       "rankChange": "微博单次快照无在榜时长(按60)",
       "excludeCat": null,
-      "collectedAt": "2026-12-25T22:12:43.573Z",
-      "eventSummary": "围绕「全国最能生娃省份排名来了」所涉事项，相关主体/进展已引发关注，各方对其经过与影响持续讨论。",
-      "propagation": "围绕「全国最能生娃省份排名来了」，公众对该事件本身的关注与讨论形成热度主体；其话题贴近日常关切、具备传播触发点，讨论与转发带动话题持续被关注。",
+      "collectedAt": "2026-12-26T14:47:07.429Z",
+      "eventSummary": "围绕「海底捞称午餐肉经三方送检」所涉事项，相关主体/进展已引发关注，各方对其经过与影响持续讨论。",
+      "propagation": "围绕「海底捞称午餐肉经三方送检」，公众对该事件本身的关注与讨论形成热度主体；其话题贴近日常关切、具备传播触发点，讨论与转发带动话题持续被关注。",
       "riskNote": "风险等级：低。可自然关联本地生活消费场景，注意不夸大功效、不做虚假承诺。"
     },
     {
       "level": "A",
-      "seat": "总榜Top4",
-      "title": "海底捞回应午餐肉网络争议",
-      "topic": "海底捞回应午餐肉网络争议",
-      "eventName": "海底捞回应午餐肉网络争议",
-      "platform": "知微",
-      "rank": 4,
-      "hot": 1114,
-      "hotValue": 1114,
-      "url": "https://ef.zhiweidata.com/eventRk/2dc172610c18751a10181174/profil",
-      "platforms": [
-        {
-          "platform": "知微",
-          "rank": 3,
-          "hot": 1114
-        }
-      ],
-      "totalScore": 74.1,
-      "posScore": 77.8,
-      "hotScore": 83.3,
-      "trendScore": 85,
-      "trendEvidence": "持续高位(第3名, 在榜11小时)",
-      "resonanceScore": 45,
-      "resonanceEvidence": "仅单平台, 未确认外部讨论证据",
-      "duration": "持续高位(第3名, 在榜11小时)",
-      "rankChange": "持续高位(第3名, 在榜11小时)",
-      "excludeCat": null,
-      "collectedAt": "2026-12-25T22:12:43.573Z",
-      "eventSummary": "围绕「海底捞回应午餐肉网络争议」所涉事项，相关主体/进展已引发关注，各方对其经过与影响持续讨论。",
-      "propagation": "品牌公关事件触发信任议题；公众关注品牌态度与整改诚意，道歉-回应-后续处理构成完整叙事，评论区两极分化推动持续上榜。",
-      "riskNote": "风险等级：中。涉及公众人物/监管议题，情绪易极化，仅客观陈述，不娱乐化、不替当事人下结论。"
-    },
-    {
-      "level": "B",
       "seat": "总榜Top5",
       "title": "金晨直播评价午餐肉像假的引发舆论争议",
       "topic": "金晨直播评价午餐肉像假的引发舆论争议",
       "eventName": "金晨直播评价午餐肉像假的引发舆论争议",
       "platform": "知微",
       "rank": 5,
-      "hot": 996,
-      "hotValue": 996,
+      "hot": 1638,
+      "hotValue": 1638,
       "url": "https://ef.zhiweidata.com/eventRk/c19d23d894ba03eb10181171/profil",
       "platforms": [
         {
           "platform": "知微",
-          "rank": 4,
-          "hot": 996
+          "rank": 3,
+          "hot": 1638
         }
       ],
-      "totalScore": 68,
+      "totalScore": 71.8,
       "posScore": 66.7,
       "hotScore": 72.2,
-      "trendScore": 85,
-      "trendEvidence": "持续高位(第4名, 在榜11小时)",
+      "trendScore": 100,
+      "trendEvidence": "排名上升 6→3, 在榜11小时",
       "resonanceScore": 45,
       "resonanceEvidence": "仅单平台, 未确认外部讨论证据",
-      "duration": "持续高位(第4名, 在榜11小时)",
-      "rankChange": "持续高位(第4名, 在榜11小时)",
+      "duration": "排名上升 6→3, 在榜11小时",
+      "rankChange": "排名上升 6→3, 在榜11小时",
       "excludeCat": null,
-      "collectedAt": "2026-12-25T22:12:43.573Z",
+      "collectedAt": "2026-12-26T14:47:07.429Z",
       "eventSummary": "围绕「金晨直播评价午餐肉像假的引发舆论争议」所涉事项，相关主体/进展已引发关注，各方对其经过与影响持续讨论。",
       "propagation": "身份反差与价值观张力极强，共情与质疑两极，公共资源公平性议题易引发争论，属高热度但需谨慎跟进。",
       "riskNote": "风险等级：中。涉及公众人物/监管议题，情绪易极化，仅客观陈述，不娱乐化、不替当事人下结论。"
@@ -171,35 +171,35 @@
     {
       "level": "B",
       "seat": "总榜Top6",
-      "title": "广东湛江15岁少年CT检查时摔落身亡",
-      "topic": "广东湛江15岁少年CT检查时摔落身亡",
-      "eventName": "广东湛江15岁少年CT检查时摔落身亡",
+      "title": "海底捞回应午餐肉网络争议",
+      "topic": "海底捞回应午餐肉网络争议",
+      "eventName": "海底捞回应午餐肉网络争议",
       "platform": "知微",
       "rank": 6,
-      "hot": 432,
-      "hotValue": 432,
-      "url": "https://ef.zhiweidata.com/eventRk/76b0ddd01087719c10181168/profil",
+      "hot": 1402,
+      "hotValue": 1402,
+      "url": "https://ef.zhiweidata.com/eventRk/2dc172610c18751a10181174/profil",
       "platforms": [
         {
           "platform": "知微",
-          "rank": 5,
-          "hot": 432
+          "rank": 4,
+          "hot": 1402
         }
       ],
       "totalScore": 65.7,
       "posScore": 55.6,
       "hotScore": 61.1,
       "trendScore": 100,
-      "trendEvidence": "排名上升 9→5, 在榜11小时",
+      "trendEvidence": "排名上升 5→4, 在榜11小时",
       "resonanceScore": 45,
       "resonanceEvidence": "仅单平台, 未确认外部讨论证据",
-      "duration": "排名上升 9→5, 在榜11小时",
-      "rankChange": "排名上升 9→5, 在榜11小时",
+      "duration": "排名上升 5→4, 在榜11小时",
+      "rankChange": "排名上升 5→4, 在榜11小时",
       "excludeCat": null,
-      "collectedAt": "2026-12-25T22:12:43.573Z",
-      "eventSummary": "事件造成人员伤亡，警方/相关部门已介入调查，事件起因与后续处理受到公众关注。",
-      "propagation": "突发悲剧引发公共关切与对事件真相的追问；警方/官方介入调查后，公众对\"起因与责任\"的讨论、对当事人的关切构成热度主体，情绪黏性高。",
-      "riskNote": "风险等级：高。涉及个体隐私/高敏感，仅做公共信息服务与理性引导，不披露隐私、不站队审判、不煽动对立。"
+      "collectedAt": "2026-12-26T14:47:07.429Z",
+      "eventSummary": "围绕「海底捞回应午餐肉网络争议」所涉事项，相关主体/进展已引发关注，各方对其经过与影响持续讨论。",
+      "propagation": "品牌公关事件触发信任议题；公众关注品牌态度与整改诚意，道歉-回应-后续处理构成完整叙事，评论区两极分化推动持续上榜。",
+      "riskNote": "风险等级：中。涉及公众人物/监管议题，情绪易极化，仅客观陈述，不娱乐化、不替当事人下结论。"
     }
   ]
 }

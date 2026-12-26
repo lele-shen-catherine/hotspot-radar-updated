@@ -1,14 +1,39 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-25T14:12:48.634Z",
-  "sourceGeneratedAt": "2026-12-25T22:12:43.573Z",
-  "date": "2026-12-25",
+  "generatedAt": "2026-12-26T06:47:16.087Z",
+  "sourceGeneratedAt": "2026-12-26T14:47:07.429Z",
+  "date": "2026-12-26",
   "rulesSummary": {
     "maxRankPerPlatform": 30,
     "candidateCount": 88,
-    "pendingReviewCount": 2
+    "pendingReviewCount": 1
   },
   "candidates": [
+    {
+      "id": "weibo-5-tes官宣369离队",
+      "title": "TES官宣369离队",
+      "crossPlatform": true,
+      "platforms": [
+        {
+          "platform": "weibo",
+          "rank": 5,
+          "hot": 368289,
+          "url": "https://s.weibo.com/weibo?q=%23TES%E5%AE%98%E5%AE%A3369%E7%A6%BB%E9%98%9F%23",
+          "sourceName": "weibo",
+          "sourceUpdatedAt": null,
+          "collectedAt": null
+        },
+        {
+          "platform": "douyin",
+          "rank": 2,
+          "hot": 11152349,
+          "url": "https://www.douyin.com/search/TES%E5%AE%98%E5%AE%A3369%E7%A6%BB%E9%98%9F",
+          "sourceName": "douyin",
+          "sourceUpdatedAt": null,
+          "collectedAt": null
+        }
+      ]
+    },
     {
       "id": "webwide-1-综艺后会友期",
       "title": "综艺《后会友期》",
@@ -17,7 +42,7 @@
         {
           "platform": "webwide",
           "rank": 1,
-          "hot": 5140,
+          "hot": 6233,
           "url": "https://ef.zhiweidata.com/eventRk/676677a9cc12533d10180644/profil",
           "sourceName": "webwide",
           "sourceUpdatedAt": null,
@@ -26,15 +51,15 @@
       ]
     },
     {
-      "id": "weibo-1-全国最能生娃省份排名来了",
-      "title": "全国最能生娃省份排名来了",
+      "id": "weibo-1-海底捞称午餐肉经三方送检",
+      "title": "海底捞称午餐肉经三方送检",
       "crossPlatform": false,
       "platforms": [
         {
           "platform": "weibo",
           "rank": 1,
-          "hot": 1689168,
-          "url": "https://s.weibo.com/weibo?q=%23%E5%85%A8%E5%9B%BD%E6%9C%80%E8%83%BD%E7%94%9F%E5%A8%83%E7%9C%81%E4%BB%BD%E6%8E%92%E5%90%8D%E6%9D%A5%E4%BA%86%23",
+          "hot": 1120840,
+          "url": "https://s.weibo.com/weibo?q=%23%E6%B5%B7%E5%BA%95%E6%8D%9E%E7%A7%B0%E5%8D%88%E9%A4%90%E8%82%89%E7%BB%8F%E4%B8%89%E6%96%B9%E9%80%81%E6%A3%80%23",
           "sourceName": "weibo",
           "sourceUpdatedAt": null,
           "collectedAt": null
@@ -42,15 +67,15 @@
       ]
     },
     {
-      "id": "douyin-1-鸣潮二创已经卷到做电影了",
-      "title": "鸣潮二创已经卷到做电影了",
+      "id": "douyin-1-nba首次上演詹姆斯父子对决",
+      "title": "NBA首次上演詹姆斯父子对决",
       "crossPlatform": false,
       "platforms": [
         {
           "platform": "douyin",
           "rank": 1,
-          "hot": 12102325,
-          "url": "https://www.douyin.com/search/%E9%B8%A3%E6%BD%AE%E4%BA%8C%E5%88%9B%E5%B7%B2%E7%BB%8F%E5%8D%B7%E5%88%B0%E5%81%9A%E7%94%B5%E5%BD%B1%E4%BA%86",
+          "hot": 11365993,
+          "url": "https://www.douyin.com/search/NBA%E9%A6%96%E6%AC%A1%E4%B8%8A%E6%BC%94%E8%A9%B9%E5%A7%86%E6%96%AF%E7%88%B6%E5%AD%90%E5%AF%B9%E5%86%B3",
           "sourceName": "douyin",
           "sourceUpdatedAt": null,
           "collectedAt": null
@@ -74,32 +99,32 @@
       ]
     },
     {
-      "id": "weibo-2-人民日报评上海打车新规",
-      "title": "人民日报评上海打车新规",
+      "id": "webwide-2-北京地铁22号线开通试运营",
+      "title": "北京地铁22号线开通试运营",
       "crossPlatform": false,
       "platforms": [
         {
-          "platform": "weibo",
+          "platform": "webwide",
           "rank": 2,
-          "hot": 946633,
-          "url": "https://s.weibo.com/weibo?q=%23%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%E8%AF%84%E4%B8%8A%E6%B5%B7%E6%89%93%E8%BD%A6%E6%96%B0%E8%A7%84%23",
-          "sourceName": "weibo",
+          "hot": 2672,
+          "url": "https://ef.zhiweidata.com/eventRk/1d3e4c24a8718be810181175/profil",
+          "sourceName": "webwide",
           "sourceUpdatedAt": null,
           "collectedAt": null
         }
       ]
     },
     {
-      "id": "douyin-2-用一篇长文回顾我的2026",
-      "title": "用一篇长文回顾我的2026",
+      "id": "weibo-2-中国人均每年吃巧克力不到100克",
+      "title": "中国人均每年吃巧克力不到100克",
       "crossPlatform": false,
       "platforms": [
         {
-          "platform": "douyin",
+          "platform": "weibo",
           "rank": 2,
-          "hot": 11788469,
-          "url": "https://www.douyin.com/search/%E7%94%A8%E4%B8%80%E7%AF%87%E9%95%BF%E6%96%87%E5%9B%9E%E9%A1%BE%E6%88%91%E7%9A%842026",
-          "sourceName": "douyin",
+          "hot": 804385,
+          "url": "https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%9B%BD%E4%BA%BA%E5%9D%87%E6%AF%8F%E5%B9%B4%E5%90%83%E5%B7%A7%E5%85%8B%E5%8A%9B%E4%B8%8D%E5%88%B0100%E5%85%8B%23",
+          "sourceName": "weibo",
           "sourceUpdatedAt": null,
           "collectedAt": null
         }
@@ -122,15 +147,15 @@
       ]
     },
     {
-      "id": "webwide-3-海底捞回应午餐肉网络争议",
-      "title": "海底捞回应午餐肉网络争议",
+      "id": "webwide-3-金晨直播评价午餐肉像假的引发舆论争议",
+      "title": "金晨直播评价午餐肉像假的引发舆论争议",
       "crossPlatform": false,
       "platforms": [
         {
           "platform": "webwide",
           "rank": 3,
-          "hot": 1114,
-          "url": "https://ef.zhiweidata.com/eventRk/2dc172610c18751a10181174/profil",
+          "hot": 1638,
+          "url": "https://ef.zhiweidata.com/eventRk/c19d23d894ba03eb10181171/profil",
           "sourceName": "webwide",
           "sourceUpdatedAt": null,
           "collectedAt": null
@@ -138,16 +163,32 @@
       ]
     },
     {
-      "id": "weibo-3-英国首相称希望学习中国",
-      "title": "英国首相称希望学习中国",
+      "id": "weibo-3-2026这些突破振奋人心",
+      "title": "2026这些突破振奋人心",
       "crossPlatform": false,
       "platforms": [
         {
           "platform": "weibo",
           "rank": 3,
-          "hot": 851125,
-          "url": "https://s.weibo.com/weibo?q=%23%E8%8B%B1%E5%9B%BD%E9%A6%96%E7%9B%B8%E7%A7%B0%E5%B8%8C%E6%9C%9B%E5%AD%A6%E4%B9%A0%E4%B8%AD%E5%9B%BD%23",
+          "hot": 647097,
+          "url": "https://s.weibo.com/weibo?q=%232026%E8%BF%99%E4%BA%9B%E7%AA%81%E7%A0%B4%E6%8C%AF%E5%A5%8B%E4%BA%BA%E5%BF%83%23",
           "sourceName": "weibo",
+          "sourceUpdatedAt": null,
+          "collectedAt": null
+        }
+      ]
+    },
+    {
+      "id": "douyin-3-推动消费扩容提质",
+      "title": "推动消费扩容提质",
+      "crossPlatform": false,
+      "platforms": [
+        {
+          "platform": "douyin",
+          "rank": 3,
+          "hot": 11107125,
+          "url": "https://www.douyin.com/search/%E6%8E%A8%E5%8A%A8%E6%B6%88%E8%B4%B9%E6%89%A9%E5%AE%B9%E6%8F%90%E8%B4%A8",
+          "sourceName": "douyin",
           "sourceUpdatedAt": null,
           "collectedAt": null
         }
@@ -170,15 +211,15 @@
       ]
     },
     {
-      "id": "webwide-4-金晨直播评价午餐肉像假的引发舆论争议",
-      "title": "金晨直播评价午餐肉像假的引发舆论争议",
+      "id": "webwide-4-海底捞回应午餐肉网络争议",
+      "title": "海底捞回应午餐肉网络争议",
       "crossPlatform": false,
       "platforms": [
         {
           "platform": "webwide",
           "rank": 4,
-          "hot": 996,
-          "url": "https://ef.zhiweidata.com/eventRk/c19d23d894ba03eb10181171/profil",
+          "hot": 1402,
+          "url": "https://ef.zhiweidata.com/eventRk/2dc172610c18751a10181174/profil",
           "sourceName": "webwide",
           "sourceUpdatedAt": null,
           "collectedAt": null
@@ -186,15 +227,15 @@
       ]
     },
     {
-      "id": "weibo-4-2026百大品牌创新case100",
-      "title": "2026百大品牌创新CASE100",
+      "id": "weibo-4-黄晓明曾因闹太套差点轻生",
+      "title": "黄晓明曾因闹太套差点轻生",
       "crossPlatform": false,
       "platforms": [
         {
           "platform": "weibo",
           "rank": 4,
-          "hot": 769878,
-          "url": "",
+          "hot": 520518,
+          "url": "https://s.weibo.com/weibo?q=%23%E9%BB%84%E6%99%93%E6%98%8E%E6%9B%BE%E5%9B%A0%E9%97%B9%E5%A4%AA%E5%A5%97%E5%B7%AE%E7%82%B9%E8%BD%BB%E7%94%9F%23",
           "sourceName": "weibo",
           "sourceUpdatedAt": null,
           "collectedAt": null
@@ -202,15 +243,15 @@
       ]
     },
     {
-      "id": "douyin-4-查看你的抖音2026年度回忆",
-      "title": "查看你的抖音2026年度回忆",
+      "id": "douyin-4-76人大胜湖人",
+      "title": "76人大胜湖人",
       "crossPlatform": false,
       "platforms": [
         {
           "platform": "douyin",
           "rank": 4,
-          "hot": 11087033,
-          "url": "https://www.douyin.com/search/%E6%9F%A5%E7%9C%8B%E4%BD%A0%E7%9A%84%E6%8A%96%E9%9F%B32026%E5%B9%B4%E5%BA%A6%E5%9B%9E%E5%BF%86",
+          "hot": 11100306,
+          "url": "https://www.douyin.com/search/76%E4%BA%BA%E5%A4%A7%E8%83%9C%E6%B9%96%E4%BA%BA",
           "sourceName": "douyin",
           "sourceUpdatedAt": null,
           "collectedAt": null
@@ -234,47 +275,15 @@
       ]
     },
     {
-      "id": "webwide-5-广东湛江15岁少年ct检查时摔落身亡",
-      "title": "广东湛江15岁少年CT检查时摔落身亡",
-      "crossPlatform": false,
-      "platforms": [
-        {
-          "platform": "webwide",
-          "rank": 5,
-          "hot": 432,
-          "url": "https://ef.zhiweidata.com/eventRk/76b0ddd01087719c10181168/profil",
-          "sourceName": "webwide",
-          "sourceUpdatedAt": null,
-          "collectedAt": null
-        }
-      ]
-    },
-    {
-      "id": "weibo-5-白小纯发文",
-      "title": "白小纯发文",
-      "crossPlatform": false,
-      "platforms": [
-        {
-          "platform": "weibo",
-          "rank": 5,
-          "hot": 764691,
-          "url": "https://s.weibo.com/weibo?q=%23%E7%99%BD%E5%B0%8F%E7%BA%AF%E5%8F%91%E6%96%87%23",
-          "sourceName": "weibo",
-          "sourceUpdatedAt": null,
-          "collectedAt": null
-        }
-      ]
-    },
-    {
-      "id": "douyin-5-王者荣耀s46新赛季优化汇总",
-      "title": "王者荣耀S46新赛季优化汇总",
+      "id": "douyin-5-coke杯四强出炉复活投票开启",
+      "title": "Coke杯四强出炉复活投票开启",
       "crossPlatform": false,
       "platforms": [
         {
           "platform": "douyin",
           "rank": 5,
-          "hot": 10515876,
-          "url": "https://www.douyin.com/search/%E7%8E%8B%E8%80%85%E8%8D%A3%E8%80%80S46%E6%96%B0%E8%B5%9B%E5%AD%A3%E4%BC%98%E5%8C%96%E6%B1%87%E6%80%BB",
+          "hot": 10506252,
+          "url": "https://www.douyin.com/search/Coke%E6%9D%AF%E5%9B%9B%E5%BC%BA%E5%87%BA%E7%82%89%E5%A4%8D%E6%B4%BB%E6%8A%95%E7%A5%A8%E5%BC%80%E5%90%AF",
           "sourceName": "douyin",
           "sourceUpdatedAt": null,
           "collectedAt": null
@@ -298,15 +307,15 @@
       ]
     },
     {
-      "id": "webwide-6-chinahaul持续走红",
-      "title": "ChinaHaul持续走红",
+      "id": "webwide-6-上海官方回应清退几万辆网约车",
+      "title": "上海官方回应清退几万辆网约车",
       "crossPlatform": false,
       "platforms": [
         {
           "platform": "webwide",
           "rank": 6,
-          "hot": 418,
-          "url": "https://ef.zhiweidata.com/eventRk/0442e71d87c9974210180387/profil",
+          "hot": 540,
+          "url": "https://ef.zhiweidata.com/eventRk/921a6664e486e2a210181130/profil",
           "sourceName": "webwide",
           "sourceUpdatedAt": null,
           "collectedAt": null
@@ -314,15 +323,15 @@
       ]
     },
     {
-      "id": "weibo-6-第一批严重依赖ai者已经出现了",
-      "title": "第一批严重依赖AI者已经出现了",
+      "id": "weibo-6-厉娜还在跨晚许飞已经在春晚了",
+      "title": "厉娜还在跨晚许飞已经在春晚了",
       "crossPlatform": false,
       "platforms": [
         {
           "platform": "weibo",
           "rank": 6,
-          "hot": 419323,
-          "url": "https://s.weibo.com/weibo?q=%23%E7%AC%AC%E4%B8%80%E6%89%B9%E4%B8%A5%E9%87%8D%E4%BE%9D%E8%B5%96AI%E8%80%85%E5%B7%B2%E7%BB%8F%E5%87%BA%E7%8E%B0%E4%BA%86%23",
+          "hot": 363628,
+          "url": "https://s.weibo.com/weibo?q=%23%E5%8E%89%E5%A8%9C%E8%BF%98%E5%9C%A8%E8%B7%A8%E6%99%9A%E8%AE%B8%E9%A3%9E%E5%B7%B2%E7%BB%8F%E5%9C%A8%E6%98%A5%E6%99%9A%E4%BA%86%23",
           "sourceName": "weibo",
           "sourceUpdatedAt": null,
           "collectedAt": null
@@ -330,15 +339,15 @@
       ]
     },
     {
-      "id": "douyin-6-新年我给搭子加个冕",
-      "title": "新年我给搭子加个冕",
+      "id": "douyin-6-你失约的威海我替你去了",
+      "title": "你失约的威海我替你去了",
       "crossPlatform": false,
       "platforms": [
         {
           "platform": "douyin",
           "rank": 6,
-          "hot": 10453065,
-          "url": "https://www.douyin.com/search/%E6%96%B0%E5%B9%B4%E6%88%91%E7%BB%99%E6%90%AD%E5%AD%90%E5%8A%A0%E4%B8%AA%E5%86%95",
+          "hot": 10502850,
+          "url": "https://www.douyin.com/search/%E4%BD%A0%E5%A4%B1%E7%BA%A6%E7%9A%84%E5%A8%81%E6%B5%B7%E6%88%91%E6%9B%BF%E4%BD%A0%E5%8E%BB%E4%BA%86",
           "sourceName": "douyin",
           "sourceUpdatedAt": null,
           "collectedAt": null
@@ -362,15 +371,15 @@
       ]
     },
     {
-      "id": "webwide-7-上海官方回应清退几万辆网约车",
-      "title": "上海官方回应清退几万辆网约车",
+      "id": "webwide-7-京东发布声明拟注资追觅科技助其纾困",
+      "title": "京东发布声明拟注资追觅科技助其纾困",
       "crossPlatform": false,
       "platforms": [
         {
           "platform": "webwide",
           "rank": 7,
-          "hot": 380,
-          "url": "https://ef.zhiweidata.com/eventRk/921a6664e486e2a210181130/profil",
+          "hot": 449,
+          "url": "https://ef.zhiweidata.com/eventRk/70bd896b0794821310181149/profil",
           "sourceName": "webwide",
           "sourceUpdatedAt": null,
           "collectedAt": null
@@ -378,15 +387,15 @@
       ]
     },
     {
-      "id": "weibo-7-警方通报22岁女子许某某高坠死亡",
-      "title": "警方通报22岁女子许某某高坠死亡",
+      "id": "weibo-7-喝认养一头牛祝新年万事牛",
+      "title": "喝认养一头牛 祝新年万事牛",
       "crossPlatform": false,
       "platforms": [
         {
           "platform": "weibo",
           "rank": 7,
-          "hot": 407244,
-          "url": "https://s.weibo.com/weibo?q=%23%E8%AD%A6%E6%96%B9%E9%80%9A%E6%8A%A522%E5%B2%81%E5%A5%B3%E5%AD%90%E8%AE%B8%E6%9F%90%E6%9F%90%E9%AB%98%E5%9D%A0%E6%AD%BB%E4%BA%A1%23",
+          "hot": 358366,
+          "url": "",
           "sourceName": "weibo",
           "sourceUpdatedAt": null,
           "collectedAt": null
@@ -394,15 +403,15 @@
       ]
     },
     {
-      "id": "douyin-7-外交部回应美芯片出口管制法案",
-      "title": "外交部回应美芯片出口管制法案",
+      "id": "douyin-7-王者荣耀s46新赛季优化汇总",
+      "title": "王者荣耀S46新赛季优化汇总",
       "crossPlatform": false,
       "platforms": [
         {
           "platform": "douyin",
           "rank": 7,
-          "hot": 9253003,
-          "url": "https://www.douyin.com/search/%E5%A4%96%E4%BA%A4%E9%83%A8%E5%9B%9E%E5%BA%94%E7%BE%8E%E8%8A%AF%E7%89%87%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88",
+          "hot": 9361803,
+          "url": "https://www.douyin.com/search/%E7%8E%8B%E8%80%85%E8%8D%A3%E8%80%80S46%E6%96%B0%E8%B5%9B%E5%AD%A3%E4%BC%98%E5%8C%96%E6%B1%87%E6%80%BB",
           "sourceName": "douyin",
           "sourceUpdatedAt": null,
           "collectedAt": null
@@ -433,7 +442,7 @@
         {
           "platform": "webwide",
           "rank": 8,
-          "hot": 277,
+          "hot": 350,
           "url": "https://ef.zhiweidata.com/eventRk/7cc158e4be9c317b10181157/profil",
           "sourceName": "webwide",
           "sourceUpdatedAt": null,
@@ -442,15 +451,15 @@
       ]
     },
     {
-      "id": "weibo-8-今日辟谣",
-      "title": "今日辟谣",
+      "id": "weibo-8-美国一ai公司囤了850吨实体书",
+      "title": "美国一AI公司囤了850吨实体书",
       "crossPlatform": false,
       "platforms": [
         {
           "platform": "weibo",
           "rank": 8,
-          "hot": 397355,
-          "url": "",
+          "hot": 349406,
+          "url": "https://s.weibo.com/weibo?q=%23%E7%BE%8E%E5%9B%BD%E4%B8%80AI%E5%85%AC%E5%8F%B8%E5%9B%A4%E4%BA%86850%E5%90%A8%E5%AE%9E%E4%BD%93%E4%B9%A6%23",
           "sourceName": "weibo",
           "sourceUpdatedAt": null,
           "collectedAt": null
@@ -458,15 +467,15 @@
       ]
     },
     {
-      "id": "douyin-8-哈德森球衣退役仪式举行",
-      "title": "哈德森球衣退役仪式举行",
+      "id": "douyin-8-普京签署总统令征兵286万人",
+      "title": "普京签署总统令征兵28.6万人",
       "crossPlatform": false,
       "platforms": [
         {
           "platform": "douyin",
           "rank": 8,
-          "hot": 9221687,
-          "url": "https://www.douyin.com/search/%E5%93%88%E5%BE%B7%E6%A3%AE%E7%90%83%E8%A1%A3%E9%80%80%E5%BD%B9%E4%BB%AA%E5%BC%8F%E4%B8%BE%E8%A1%8C",
+          "hot": 9289905,
+          "url": "https://www.douyin.com/search/%E6%99%AE%E4%BA%AC%E7%AD%BE%E7%BD%B2%E6%80%BB%E7%BB%9F%E4%BB%A4%E5%BE%81%E5%85%B528.6%E4%B8%87%E4%BA%BA",
           "sourceName": "douyin",
           "sourceUpdatedAt": null,
           "collectedAt": null
@@ -490,15 +499,15 @@
       ]
     },
     {
-      "id": "webwide-9-京东发布声明拟注资追觅科技助其纾困",
-      "title": "京东发布声明拟注资追觅科技助其纾困",
+      "id": "webwide-9-2026苏超开赛",
+      "title": "2026“苏超”开赛",
       "crossPlatform": false,
       "platforms": [
         {
           "platform": "webwide",
           "rank": 9,
-          "hot": 262,
-          "url": "https://ef.zhiweidata.com/eventRk/70bd896b0794821310181149/profil",
+          "hot": 219,
+          "url": "https://ef.zhiweidata.com/eventRk/4dcd3c3251d8ab6c10178799/profil",
           "sourceName": "webwide",
           "sourceUpdatedAt": null,
           "collectedAt": null
@@ -506,15 +515,15 @@
       ]
     },
     {
-      "id": "weibo-9-李雪琴跟刘浩存一样瘦",
-      "title": "李雪琴跟刘浩存一样瘦",
+      "id": "weibo-9-pel",
+      "title": "PEL",
       "crossPlatform": false,
       "platforms": [
         {
           "platform": "weibo",
           "rank": 9,
-          "hot": 395745,
-          "url": "https://s.weibo.com/weibo?q=%23%E6%9D%8E%E9%9B%AA%E7%90%B4%E8%B7%9F%E5%88%98%E6%B5%A9%E5%AD%98%E4%B8%80%E6%A0%B7%E7%98%A6%23",
+          "hot": 260507,
+          "url": "https://s.weibo.com/weibo?q=%23PEL%23",
           "sourceName": "weibo",
           "sourceUpdatedAt": null,
           "collectedAt": null
@@ -522,15 +531,15 @@
       ]
     },
     {
-      "id": "douyin-9-北民大学生讲述高速救火经过",
-      "title": "北民大学生讲述高速救火经过",
+      "id": "douyin-9-北京地铁22号线通车运营",
+      "title": "北京地铁22号线通车运营",
       "crossPlatform": false,
       "platforms": [
         {
           "platform": "douyin",
           "rank": 9,
-          "hot": 9192274,
-          "url": "https://www.douyin.com/search/%E5%8C%97%E6%B0%91%E5%A4%A7%E5%AD%A6%E7%94%9F%E8%AE%B2%E8%BF%B0%E9%AB%98%E9%80%9F%E6%95%91%E7%81%AB%E7%BB%8F%E8%BF%87",
+          "hot": 9278817,
+          "url": "https://www.douyin.com/search/%E5%8C%97%E4%BA%AC%E5%9C%B0%E9%93%8122%E5%8F%B7%E7%BA%BF%E9%80%9A%E8%BD%A6%E8%BF%90%E8%90%A5",
           "sourceName": "douyin",
           "sourceUpdatedAt": null,
           "collectedAt": null
@@ -554,15 +563,15 @@
       ]
     },
     {
-      "id": "webwide-10-三台新车同位置断踏板尊界v800陷信",
-      "title": "三台新车同位置断踏板，尊界V800陷信任危机",
+      "id": "webwide-10-山西运城新绛一化工厂发生爆炸",
+      "title": "山西运城新绛一化工厂发生爆炸",
       "crossPlatform": false,
       "platforms": [
         {
           "platform": "webwide",
           "rank": 10,
-          "hot": 212,
-          "url": "https://ef.zhiweidata.com/eventRk/d0816ec012b10e5c10181047/profil",
+          "hot": 202,
+          "url": "https://ef.zhiweidata.com/eventRk/03910ab615da63b610181160/profil",
           "sourceName": "webwide",
           "sourceUpdatedAt": null,
           "collectedAt": null
@@ -570,15 +579,15 @@
       ]
     },
     {
-      "id": "weibo-10-韩国人为何爱生娃了",
-      "title": "韩国人为何爱生娃了",
+      "id": "weibo-10-存储芯片价格或将反转",
+      "title": "存储芯片价格或将反转",
       "crossPlatform": false,
       "platforms": [
         {
           "platform": "weibo",
           "rank": 10,
-          "hot": 351406,
-          "url": "https://s.weibo.com/weibo?q=%23%E9%9F%A9%E5%9B%BD%E4%BA%BA%E4%B8%BA%E4%BD%95%E7%88%B1%E7%94%9F%E5%A8%83%E4%BA%86%23",
+          "hot": 257606,
+          "url": "https://s.weibo.com/weibo?q=%23%E5%AD%98%E5%82%A8%E8%8A%AF%E7%89%87%E4%BB%B7%E6%A0%BC%E6%88%96%E5%B0%86%E5%8F%8D%E8%BD%AC%23",
           "sourceName": "weibo",
           "sourceUpdatedAt": null,
           "collectedAt": null
@@ -586,15 +595,15 @@
       ]
     },
     {
-      "id": "douyin-10-村驴白菜酥锅交作业了",
-      "title": "村驴白菜酥锅交作业了",
+      "id": "douyin-10-你不必衣锦也可以还乡",
+      "title": "你不必衣锦也可以还乡",
       "crossPlatform": false,
       "platforms": [
         {
           "platform": "douyin",
           "rank": 10,
-          "hot": 9186249,
-          "url": "https://www.douyin.com/search/%E6%9D%91%E9%A9%B4%E7%99%BD%E8%8F%9C%E9%85%A5%E9%94%85%E4%BA%A4%E4%BD%9C%E4%B8%9A%E4%BA%86",
+          "hot": 9272315,
+          "url": "https://www.douyin.com/search/%E4%BD%A0%E4%B8%8D%E5%BF%85%E8%A1%A3%E9%94%A6%E4%B9%9F%E5%8F%AF%E4%BB%A5%E8%BF%98%E4%B9%A1",
           "sourceName": "douyin",
           "sourceUpdatedAt": null,
           "collectedAt": null
@@ -618,15 +627,15 @@
       ]
     },
     {
-      "id": "weibo-11-郭士强在哈德森球衣退役仪式上致辞",
-      "title": "郭士强在哈德森球衣退役仪式上致辞",
+      "id": "weibo-11-金价暴跌核心原因",
+      "title": "金价暴跌核心原因",
       "crossPlatform": false,
       "platforms": [
         {
           "platform": "weibo",
           "rank": 11,
-          "hot": 347923,
-          "url": "https://s.weibo.com/weibo?q=%23%E9%83%AD%E5%A3%AB%E5%BC%BA%E5%9C%A8%E5%93%88%E5%BE%B7%E6%A3%AE%E7%90%83%E8%A1%A3%E9%80%80%E5%BD%B9%E4%BB%AA%E5%BC%8F%E4%B8%8A%E8%87%B4%E8%BE%9E%23",
+          "hot": 255409,
+          "url": "https://s.weibo.com/weibo?q=%23%E9%87%91%E4%BB%B7%E6%9A%B4%E8%B7%8C%E6%A0%B8%E5%BF%83%E5%8E%9F%E5%9B%A0%23",
           "sourceName": "weibo",
           "sourceUpdatedAt": null,
           "collectedAt": null
@@ -634,15 +643,15 @@
       ]
     },
     {
-      "id": "douyin-11-冬天咕嘟一口热乎的",
-      "title": "冬天咕嘟一口热乎的",
+      "id": "douyin-11-2027年公历与2021年完全重合",
+      "title": "2027年公历与2021年完全重合",
       "crossPlatform": false,
       "platforms": [
         {
           "platform": "douyin",
           "rank": 11,
-          "hot": 9170240,
-          "url": "https://www.douyin.com/search/%E5%86%AC%E5%A4%A9%E5%92%95%E5%98%9F%E4%B8%80%E5%8F%A3%E7%83%AD%E4%B9%8E%E7%9A%84",
+          "hot": 9223973,
+          "url": "https://www.douyin.com/search/2027%E5%B9%B4%E5%85%AC%E5%8E%86%E4%B8%8E2021%E5%B9%B4%E5%AE%8C%E5%85%A8%E9%87%8D%E5%90%88",
           "sourceName": "douyin",
           "sourceUpdatedAt": null,
           "collectedAt": null
@@ -666,15 +675,15 @@
       ]
     },
     {
-      "id": "weibo-12-马斯克称日本正走向消亡",
-      "title": "马斯克称日本正走向消亡",
+      "id": "weibo-12-拆迁款487万不买房住酒店",
+      "title": "拆迁款487万不买房住酒店",
       "crossPlatform": false,
       "platforms": [
         {
           "platform": "weibo",
           "rank": 12,
-          "hot": 345913,
-          "url": "https://s.weibo.com/weibo?q=%23%E9%A9%AC%E6%96%AF%E5%85%8B%E7%A7%B0%E6%97%A5%E6%9C%AC%E6%AD%A3%E8%B5%B0%E5%90%91%E6%B6%88%E4%BA%A1%23",
+          "hot": 252494,
+          "url": "https://s.weibo.com/weibo?q=%23%E6%8B%86%E8%BF%81%E6%AC%BE487%E4%B8%87%E4%B8%8D%E4%B9%B0%E6%88%BF%E4%BD%8F%E9%85%92%E5%BA%97%23",
           "sourceName": "weibo",
           "sourceUpdatedAt": null,
           "collectedAt": null
@@ -682,15 +691,15 @@
       ]
     },
     {
-      "id": "douyin-12-俄乌互指对方违反停火规定",
-      "title": "俄乌互指对方违反停火规定",
+      "id": "douyin-12-查看你的抖音2026年度回忆",
+      "title": "查看你的抖音2026年度回忆",
       "crossPlatform": false,
       "platforms": [
         {
           "platform": "douyin",
           "rank": 12,
-          "hot": 9125158,
-          "url": "https://www.douyin.com/search/%E4%BF%84%E4%B9%8C%E4%BA%92%E6%8C%87%E5%AF%B9%E6%96%B9%E8%BF%9D%E5%8F%8D%E5%81%9C%E7%81%AB%E8%A7%84%E5%AE%9A",
+          "hot": 9177923,
+          "url": "https://www.douyin.com/search/%E6%9F%A5%E7%9C%8B%E4%BD%A0%E7%9A%84%E6%8A%96%E9%9F%B32026%E5%B9%B4%E5%BA%A6%E5%9B%9E%E5%BF%86",
           "sourceName": "douyin",
           "sourceUpdatedAt": null,
           "collectedAt": null
@@ -714,15 +723,15 @@
       ]
     },
     {
-      "id": "weibo-13-金晨工作人员",
-      "title": "金晨 工作人员",
+      "id": "weibo-13-海底捞金晨",
+      "title": "海底捞 金晨",
       "crossPlatform": false,
       "platforms": [
         {
           "platform": "weibo",
           "rank": 13,
-          "hot": 343774,
-          "url": "https://s.weibo.com/weibo?q=%23%E9%87%91%E6%99%A8%20%E5%B7%A5%E4%BD%9C%E4%BA%BA%E5%91%98%23",
+          "hot": 250173,
+          "url": "https://s.weibo.com/weibo?q=%23%E6%B5%B7%E5%BA%95%E6%8D%9E%20%E9%87%91%E6%99%A8%23",
           "sourceName": "weibo",
           "sourceUpdatedAt": null,
           "collectedAt": null
@@ -730,15 +739,15 @@
       ]
     },
     {
-      "id": "douyin-13-下载app可领高额养老金系谣言",
-      "title": "下载APP可领高额养老金系谣言",
+      "id": "douyin-13-网传山西大同出现野生豹子系谣言",
+      "title": "网传“山西大同出现野生豹子”系谣言",
       "crossPlatform": false,
       "platforms": [
         {
           "platform": "douyin",
           "rank": 13,
-          "hot": 9085866,
-          "url": "https://www.douyin.com/search/%E4%B8%8B%E8%BD%BDAPP%E5%8F%AF%E9%A2%86%E9%AB%98%E9%A2%9D%E5%85%BB%E8%80%81%E9%87%91%E7%B3%BB%E8%B0%A3%E8%A8%80",
+          "hot": 9153674,
+          "url": "https://www.douyin.com/search/%E7%BD%91%E4%BC%A0%E2%80%9C%E5%B1%B1%E8%A5%BF%E5%A4%A7%E5%90%8C%E5%87%BA%E7%8E%B0%E9%87%8E%E7%94%9F%E8%B1%B9%E5%AD%90%E2%80%9D%E7%B3%BB%E8%B0%A3%E8%A8%80",
           "sourceName": "douyin",
           "sourceUpdatedAt": null,
           "collectedAt": null
@@ -762,15 +771,15 @@
       ]
     },
     {
-      "id": "weibo-14-认不出张佳宁了",
-      "title": "认不出张佳宁了",
+      "id": "weibo-14-22岁乡镇女教师厕所烧炭身亡",
+      "title": "22岁乡镇女教师厕所烧炭身亡",
       "crossPlatform": false,
       "platforms": [
         {
           "platform": "weibo",
           "rank": 14,
-          "hot": 339469,
-          "url": "https://s.weibo.com/weibo?q=%23%E8%AE%A4%E4%B8%8D%E5%87%BA%E5%BC%A0%E4%BD%B3%E5%AE%81%E4%BA%86%23",
+          "hot": 248311,
+          "url": "https://s.weibo.com/weibo?q=%2322%E5%B2%81%E4%B9%A1%E9%95%87%E5%A5%B3%E6%95%99%E5%B8%88%E5%8E%95%E6%89%80%E7%83%A7%E7%82%AD%E8%BA%AB%E4%BA%A1%23",
           "sourceName": "weibo",
           "sourceUpdatedAt": null,
           "collectedAt": null
@@ -778,15 +787,15 @@
       ]
     },
     {
-      "id": "douyin-14-银色虞姬coke杯无缘八强",
-      "title": "银色虞姬Coke杯无缘八强",
+      "id": "douyin-14-年度零食红黑榜测评",
+      "title": "年度零食红黑榜测评",
       "crossPlatform": false,
       "platforms": [
         {
           "platform": "douyin",
           "rank": 14,
-          "hot": 8789181,
-          "url": "https://www.douyin.com/search/%E9%93%B6%E8%89%B2%E8%99%9E%E5%A7%ACCoke%E6%9D%AF%E6%97%A0%E7%BC%98%E5%85%AB%E5%BC%BA",
+          "hot": 9136178,
+          "url": "https://www.douyin.com/search/%E5%B9%B4%E5%BA%A6%E9%9B%B6%E9%A3%9F%E7%BA%A2%E9%BB%91%E6%A6%9C%E6%B5%8B%E8%AF%84",
           "sourceName": "douyin",
           "sourceUpdatedAt": null,
           "collectedAt": null
@@ -810,15 +819,15 @@
       ]
     },
     {
-      "id": "weibo-15-黄多多小孩装大人",
-      "title": "黄多多 小孩装大人",
+      "id": "weibo-15-李奕臻午餐肉好最爱午餐肉",
+      "title": "李奕臻 午餐肉好最爱午餐肉",
       "crossPlatform": false,
       "platforms": [
         {
           "platform": "weibo",
           "rank": 15,
-          "hot": 334197,
-          "url": "https://s.weibo.com/weibo?q=%23%E9%BB%84%E5%A4%9A%E5%A4%9A%20%E5%B0%8F%E5%AD%A9%E8%A3%85%E5%A4%A7%E4%BA%BA%23",
+          "hot": 242960,
+          "url": "https://s.weibo.com/weibo?q=%23%E6%9D%8E%E5%A5%95%E8%87%BB%20%E5%8D%88%E9%A4%90%E8%82%89%E5%A5%BD%E6%9C%80%E7%88%B1%E5%8D%88%E9%A4%90%E8%82%89%23",
           "sourceName": "weibo",
           "sourceUpdatedAt": null,
           "collectedAt": null
@@ -826,15 +835,15 @@
       ]
     },
     {
-      "id": "douyin-15-蒙古国11省遭遇白灾极端天气",
-      "title": "蒙古国11省遭遇白灾极端天气",
+      "id": "douyin-15-央行完善资本市场稳市机制",
+      "title": "央行：完善资本市场稳市机制",
       "crossPlatform": false,
       "platforms": [
         {
           "platform": "douyin",
           "rank": 15,
-          "hot": 8758328,
-          "url": "https://www.douyin.com/search/%E8%92%99%E5%8F%A4%E5%9B%BD11%E7%9C%81%E9%81%AD%E9%81%87%E7%99%BD%E7%81%BE%E6%9E%81%E7%AB%AF%E5%A4%A9%E6%B0%94",
+          "hot": 8986162,
+          "url": "https://www.douyin.com/search/%E5%A4%AE%E8%A1%8C%EF%BC%9A%E5%AE%8C%E5%96%84%E8%B5%84%E6%9C%AC%E5%B8%82%E5%9C%BA%E7%A8%B3%E5%B8%82%E6%9C%BA%E5%88%B6",
           "sourceName": "douyin",
           "sourceUpdatedAt": null,
           "collectedAt": null
@@ -858,15 +867,15 @@
       ]
     },
     {
-      "id": "weibo-16-马天宇六人合照谁被p没了",
-      "title": "马天宇六人合照谁被p没了",
+      "id": "weibo-16-金晨王楚然",
+      "title": "金晨 王楚然",
       "crossPlatform": false,
       "platforms": [
         {
           "platform": "weibo",
           "rank": 16,
-          "hot": 331867,
-          "url": "https://s.weibo.com/weibo?q=%23%E9%A9%AC%E5%A4%A9%E5%AE%87%E5%85%AD%E4%BA%BA%E5%90%88%E7%85%A7%E8%B0%81%E8%A2%ABp%E6%B2%A1%E4%BA%86%23",
+          "hot": 240107,
+          "url": "https://s.weibo.com/weibo?q=%23%E9%87%91%E6%99%A8%20%E7%8E%8B%E6%A5%9A%E7%84%B6%23",
           "sourceName": "weibo",
           "sourceUpdatedAt": null,
           "collectedAt": null
@@ -874,15 +883,15 @@
       ]
     },
     {
-      "id": "douyin-16-深圳警方通报华为女员工坠亡",
-      "title": "深圳警方通报“华为女员工坠亡”",
+      "id": "douyin-16-你的跨年npc人脉来了",
+      "title": "你的跨年NPC人脉来了",
       "crossPlatform": false,
       "platforms": [
         {
           "platform": "douyin",
           "rank": 16,
-          "hot": 8600022,
-          "url": "https://www.douyin.com/search/%E6%B7%B1%E5%9C%B3%E8%AD%A6%E6%96%B9%E9%80%9A%E6%8A%A5%E2%80%9C%E5%8D%8E%E4%B8%BA%E5%A5%B3%E5%91%98%E5%B7%A5%E5%9D%A0%E4%BA%A1%E2%80%9D",
+          "hot": 8911252,
+          "url": "https://www.douyin.com/search/%E4%BD%A0%E7%9A%84%E8%B7%A8%E5%B9%B4NPC%E4%BA%BA%E8%84%89%E6%9D%A5%E4%BA%86",
           "sourceName": "douyin",
           "sourceUpdatedAt": null,
           "collectedAt": null
@@ -906,15 +915,15 @@
       ]
     },
     {
-      "id": "weibo-17-北京移动将关闭境外来电短信",
-      "title": "北京移动将关闭境外来电短信",
+      "id": "weibo-17-只有辛芷蕾没有李宇春的微信",
+      "title": "只有辛芷蕾没有李宇春的微信",
       "crossPlatform": false,
       "platforms": [
         {
           "platform": "weibo",
           "rank": 17,
-          "hot": 329093,
-          "url": "https://s.weibo.com/weibo?q=%23%E5%8C%97%E4%BA%AC%E7%A7%BB%E5%8A%A8%E5%B0%86%E5%85%B3%E9%97%AD%E5%A2%83%E5%A4%96%E6%9D%A5%E7%94%B5%E7%9F%AD%E4%BF%A1%23",
+          "hot": 238791,
+          "url": "https://s.weibo.com/weibo?q=%23%E5%8F%AA%E6%9C%89%E8%BE%9B%E8%8A%B7%E8%95%BE%E6%B2%A1%E6%9C%89%E6%9D%8E%E5%AE%87%E6%98%A5%E7%9A%84%E5%BE%AE%E4%BF%A1%23",
           "sourceName": "weibo",
           "sourceUpdatedAt": null,
           "collectedAt": null
@@ -922,15 +931,15 @@
       ]
     },
     {
-      "id": "douyin-17-特朗普将签署芯片管制法案",
-      "title": "特朗普将签署芯片管制法案",
+      "id": "douyin-17-秋冬女生的年度风格穿搭",
+      "title": "秋冬女生的年度风格穿搭",
       "crossPlatform": false,
       "platforms": [
         {
           "platform": "douyin",
           "rank": 17,
-          "hot": 7830395,
-          "url": "https://www.douyin.com/search/%E7%89%B9%E6%9C%97%E6%99%AE%E5%B0%86%E7%AD%BE%E7%BD%B2%E8%8A%AF%E7%89%87%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88",
+          "hot": 8899460,
+          "url": "https://www.douyin.com/search/%E7%A7%8B%E5%86%AC%E5%A5%B3%E7%94%9F%E7%9A%84%E5%B9%B4%E5%BA%A6%E9%A3%8E%E6%A0%BC%E7%A9%BF%E6%90%AD",
           "sourceName": "douyin",
           "sourceUpdatedAt": null,
           "collectedAt": null
@@ -954,15 +963,15 @@
       ]
     },
     {
-      "id": "weibo-18-剧版哈利波特好看",
-      "title": "剧版哈利波特 好看",
+      "id": "weibo-18-后会友期节目组太傲慢了",
+      "title": "后会友期节目组太傲慢了",
       "crossPlatform": false,
       "platforms": [
         {
           "platform": "weibo",
           "rank": 18,
-          "hot": 322066,
-          "url": "https://s.weibo.com/weibo?q=%23%E5%89%A7%E7%89%88%E5%93%88%E5%88%A9%E6%B3%A2%E7%89%B9%20%E5%A5%BD%E7%9C%8B%23",
+          "hot": 234264,
+          "url": "https://s.weibo.com/weibo?q=%23%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E8%8A%82%E7%9B%AE%E7%BB%84%E5%A4%AA%E5%82%B2%E6%85%A2%E4%BA%86%23",
           "sourceName": "weibo",
           "sourceUpdatedAt": null,
           "collectedAt": null
@@ -970,15 +979,15 @@
       ]
     },
     {
-      "id": "douyin-18-这日子没法过了",
-      "title": "这日子没法过了",
+      "id": "douyin-18-北京地铁22号线发车",
+      "title": "北京地铁22号线发车",
       "crossPlatform": false,
       "platforms": [
         {
           "platform": "douyin",
           "rank": 18,
-          "hot": 7771809,
-          "url": "https://www.douyin.com/search/%E8%BF%99%E6%97%A5%E5%AD%90%E6%B2%A1%E6%B3%95%E8%BF%87%E4%BA%86",
+          "hot": 8821702,
+          "url": "https://www.douyin.com/search/%E5%8C%97%E4%BA%AC%E5%9C%B0%E9%93%8122%E5%8F%B7%E7%BA%BF%E5%8F%91%E8%BD%A6",
           "sourceName": "douyin",
           "sourceUpdatedAt": null,
           "collectedAt": null
@@ -1002,15 +1011,15 @@
       ]
     },
     {
-      "id": "weibo-19-金晨直播弹幕",
-      "title": "金晨直播弹幕",
+      "id": "weibo-19-央视揭网络伪史论乱象",
+      "title": "央视揭网络伪史论乱象",
       "crossPlatform": false,
       "platforms": [
         {
           "platform": "weibo",
           "rank": 19,
-          "hot": 321899,
-          "url": "https://s.weibo.com/weibo?q=%23%E9%87%91%E6%99%A8%E7%9B%B4%E6%92%AD%E5%BC%B9%E5%B9%95%23",
+          "hot": 231182,
+          "url": "https://s.weibo.com/weibo?q=%23%E5%A4%AE%E8%A7%86%E6%8F%AD%E7%BD%91%E7%BB%9C%E4%BC%AA%E5%8F%B2%E8%AE%BA%E4%B9%B1%E8%B1%A1%23",
           "sourceName": "weibo",
           "sourceUpdatedAt": null,
           "collectedAt": null
@@ -1018,15 +1027,15 @@
       ]
     },
     {
-      "id": "douyin-19-吴克群陪刘德文护送老兵回家",
-      "title": "吴克群陪刘德文护送老兵回家",
+      "id": "douyin-19-这日子没法过了",
+      "title": "这日子没法过了",
       "crossPlatform": false,
       "platforms": [
         {
           "platform": "douyin",
           "rank": 19,
-          "hot": 7763075,
-          "url": "https://www.douyin.com/search/%E5%90%B4%E5%85%8B%E7%BE%A4%E9%99%AA%E5%88%98%E5%BE%B7%E6%96%87%E6%8A%A4%E9%80%81%E8%80%81%E5%85%B5%E5%9B%9E%E5%AE%B6",
+          "hot": 8670101,
+          "url": "https://www.douyin.com/search/%E8%BF%99%E6%97%A5%E5%AD%90%E6%B2%A1%E6%B3%95%E8%BF%87%E4%BA%86",
           "sourceName": "douyin",
           "sourceUpdatedAt": null,
           "collectedAt": null
@@ -1050,15 +1059,15 @@
       ]
     },
     {
-      "id": "weibo-20-赵晓卉又辞职了",
-      "title": "赵晓卉又辞职了",
+      "id": "weibo-20-律师回应一在编教师脱岗直播卖玉",
+      "title": "律师回应一在编教师脱岗直播卖玉",
       "crossPlatform": false,
       "platforms": [
         {
           "platform": "weibo",
           "rank": 20,
-          "hot": 319095,
-          "url": "https://s.weibo.com/weibo?q=%23%E8%B5%B5%E6%99%93%E5%8D%89%E5%8F%88%E8%BE%9E%E8%81%8C%E4%BA%86%23",
+          "hot": 229898,
+          "url": "https://s.weibo.com/weibo?q=%23%E5%BE%8B%E5%B8%88%E5%9B%9E%E5%BA%94%E4%B8%80%E5%9C%A8%E7%BC%96%E6%95%99%E5%B8%88%E8%84%B1%E5%B2%97%E7%9B%B4%E6%92%AD%E5%8D%96%E7%8E%89%23",
           "sourceName": "weibo",
           "sourceUpdatedAt": null,
           "collectedAt": null
@@ -1066,15 +1075,15 @@
       ]
     },
     {
-      "id": "douyin-20-蛋仔疯象莫比新时装曝光",
-      "title": "蛋仔疯象莫比新时装曝光",
+      "id": "douyin-20-冬天咕嘟一口热乎的",
+      "title": "冬天咕嘟一口热乎的",
       "crossPlatform": false,
       "platforms": [
         {
           "platform": "douyin",
           "rank": 20,
-          "hot": 7762750,
-          "url": "https://www.douyin.com/search/%E8%9B%8B%E4%BB%94%E7%96%AF%E8%B1%A1%E8%8E%AB%E6%AF%94%E6%96%B0%E6%97%B6%E8%A3%85%E6%9B%9D%E5%85%89",
+          "hot": 8549084,
+          "url": "https://www.douyin.com/search/%E5%86%AC%E5%A4%A9%E5%92%95%E5%98%9F%E4%B8%80%E5%8F%A3%E7%83%AD%E4%B9%8E%E7%9A%84",
           "sourceName": "douyin",
           "sourceUpdatedAt": null,
           "collectedAt": null
@@ -1098,15 +1107,15 @@
       ]
     },
     {
-      "id": "weibo-21-冯巩卸任民革中央副主席",
-      "title": "冯巩卸任民革中央副主席",
+      "id": "weibo-21-特朗普三连问为俄辩护",
+      "title": "特朗普三连问为俄辩护",
       "crossPlatform": false,
       "platforms": [
         {
           "platform": "weibo",
           "rank": 21,
-          "hot": 313910,
-          "url": "https://s.weibo.com/weibo?q=%23%E5%86%AF%E5%B7%A9%E5%8D%B8%E4%BB%BB%E6%B0%91%E9%9D%A9%E4%B8%AD%E5%A4%AE%E5%89%AF%E4%B8%BB%E5%B8%AD%23",
+          "hot": 226278,
+          "url": "https://s.weibo.com/weibo?q=%23%E7%89%B9%E6%9C%97%E6%99%AE%E4%B8%89%E8%BF%9E%E9%97%AE%E4%B8%BA%E4%BF%84%E8%BE%A9%E6%8A%A4%23",
           "sourceName": "weibo",
           "sourceUpdatedAt": null,
           "collectedAt": null
@@ -1114,15 +1123,15 @@
       ]
     },
     {
-      "id": "douyin-21-娄艺潇豹纹千禧风太有感觉了",
-      "title": "娄艺潇豹纹千禧风太有感觉了",
+      "id": "douyin-21-保洁大叔上海街头拍硬帅大片",
+      "title": "保洁大叔上海街头拍硬帅大片",
       "crossPlatform": false,
       "platforms": [
         {
           "platform": "douyin",
           "rank": 21,
-          "hot": 7736755,
-          "url": "https://www.douyin.com/search/%E5%A8%84%E8%89%BA%E6%BD%87%E8%B1%B9%E7%BA%B9%E5%8D%83%E7%A6%A7%E9%A3%8E%E5%A4%AA%E6%9C%89%E6%84%9F%E8%A7%89%E4%BA%86",
+          "hot": 8476774,
+          "url": "https://www.douyin.com/search/%E4%BF%9D%E6%B4%81%E5%A4%A7%E5%8F%94%E4%B8%8A%E6%B5%B7%E8%A1%97%E5%A4%B4%E6%8B%8D%E7%A1%AC%E5%B8%85%E5%A4%A7%E7%89%87",
           "sourceName": "douyin",
           "sourceUpdatedAt": null,
           "collectedAt": null
@@ -1130,15 +1139,15 @@
       ]
     },
     {
-      "id": "weibo-22-王子璇自费三万参加后会友期旅行团",
-      "title": "王子璇自费三万参加后会友期旅行团",
+      "id": "weibo-22-妈妈带的孩子袜子都是分季节的",
+      "title": "妈妈带的孩子袜子都是分季节的",
       "crossPlatform": false,
       "platforms": [
         {
           "platform": "weibo",
           "rank": 22,
-          "hot": 308840,
-          "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E5%AD%90%E7%92%87%E8%87%AA%E8%B4%B9%E4%B8%89%E4%B8%87%E5%8F%82%E5%8A%A0%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E6%97%85%E8%A1%8C%E5%9B%A2%23",
+          "hot": 222640,
+          "url": "https://s.weibo.com/weibo?q=%23%E5%A6%88%E5%A6%88%E5%B8%A6%E7%9A%84%E5%AD%A9%E5%AD%90%E8%A2%9C%E5%AD%90%E9%83%BD%E6%98%AF%E5%88%86%E5%AD%A3%E8%8A%82%E7%9A%84%23",
           "sourceName": "weibo",
           "sourceUpdatedAt": null,
           "collectedAt": null
@@ -1153,7 +1162,7 @@
         {
           "platform": "douyin",
           "rank": 22,
-          "hot": 7734796,
+          "hot": 8356508,
           "url": "https://www.douyin.com/search/%E8%AE%B8%E9%A3%9E%E5%8E%89%E5%A8%9C%E6%B2%A1%E5%92%8C%E5%A5%BD",
           "sourceName": "douyin",
           "sourceUpdatedAt": null,
@@ -1162,15 +1171,15 @@
       ]
     },
     {
-      "id": "weibo-23-时代少年团为敖子逸送生日祝福",
-      "title": "时代少年团为敖子逸送生日祝福",
+      "id": "weibo-23-22岁女教师烧炭轻生民警提供遗书",
+      "title": "22岁女教师烧炭轻生民警提供遗书",
       "crossPlatform": false,
       "platforms": [
         {
           "platform": "weibo",
           "rank": 23,
-          "hot": 308244,
-          "url": "https://s.weibo.com/weibo?q=%23%E6%97%B6%E4%BB%A3%E5%B0%91%E5%B9%B4%E5%9B%A2%E4%B8%BA%E6%95%96%E5%AD%90%E9%80%B8%E9%80%81%E7%94%9F%E6%97%A5%E7%A5%9D%E7%A6%8F%23",
+          "hot": 221343,
+          "url": "https://s.weibo.com/weibo?q=%2322%E5%B2%81%E5%A5%B3%E6%95%99%E5%B8%88%E7%83%A7%E7%82%AD%E8%BD%BB%E7%94%9F%E6%B0%91%E8%AD%A6%E6%8F%90%E4%BE%9B%E9%81%97%E4%B9%A6%23",
           "sourceName": "weibo",
           "sourceUpdatedAt": null,
           "collectedAt": null
@@ -1178,14 +1187,46 @@
       ]
     },
     {
-      "id": "douyin-23-大主宰年番3开播",
-      "title": "大主宰年番3开播",
+      "id": "douyin-23-娄艺潇古早感妆造梦回胡一菲",
+      "title": "娄艺潇古早感妆造梦回胡一菲",
       "crossPlatform": false,
       "platforms": [
         {
           "platform": "douyin",
           "rank": 23,
-          "hot": 7733299,
+          "hot": 8354504,
+          "url": "https://www.douyin.com/search/%E5%A8%84%E8%89%BA%E6%BD%87%E5%8F%A4%E6%97%A9%E6%84%9F%E5%A6%86%E9%80%A0%E6%A2%A6%E5%9B%9E%E8%83%A1%E4%B8%80%E8%8F%B2",
+          "sourceName": "douyin",
+          "sourceUpdatedAt": null,
+          "collectedAt": null
+        }
+      ]
+    },
+    {
+      "id": "weibo-24-在编教师吃空饷直播卖玉",
+      "title": "在编教师吃空饷直播卖玉",
+      "crossPlatform": false,
+      "platforms": [
+        {
+          "platform": "weibo",
+          "rank": 24,
+          "hot": 215744,
+          "url": "https://s.weibo.com/weibo?q=%23%E5%9C%A8%E7%BC%96%E6%95%99%E5%B8%88%E5%90%83%E7%A9%BA%E9%A5%B7%E7%9B%B4%E6%92%AD%E5%8D%96%E7%8E%89%23",
+          "sourceName": "weibo",
+          "sourceUpdatedAt": null,
+          "collectedAt": null
+        }
+      ]
+    },
+    {
+      "id": "douyin-24-大主宰年番3开播",
+      "title": "大主宰年番3开播",
+      "crossPlatform": false,
+      "platforms": [
+        {
+          "platform": "douyin",
+          "rank": 24,
+          "hot": 8300669,
           "url": "https://www.douyin.com/search/%E5%A4%A7%E4%B8%BB%E5%AE%B0%E5%B9%B4%E7%95%AA3%E5%BC%80%E6%92%AD",
           "sourceName": "douyin",
           "sourceUpdatedAt": null,
@@ -1194,47 +1235,15 @@
       ]
     },
     {
-      "id": "weibo-24-文吉儿到底咋了",
-      "title": "文吉儿到底咋了",
-      "crossPlatform": false,
-      "platforms": [
-        {
-          "platform": "weibo",
-          "rank": 24,
-          "hot": 307453,
-          "url": "https://s.weibo.com/weibo?q=%23%E6%96%87%E5%90%89%E5%84%BF%E5%88%B0%E5%BA%95%E5%92%8B%E4%BA%86%23",
-          "sourceName": "weibo",
-          "sourceUpdatedAt": null,
-          "collectedAt": null
-        }
-      ]
-    },
-    {
-      "id": "douyin-24-紫色大丽花小分队花式安利",
-      "title": "紫色大丽花小分队花式安利",
-      "crossPlatform": false,
-      "platforms": [
-        {
-          "platform": "douyin",
-          "rank": 24,
-          "hot": 7733180,
-          "url": "https://www.douyin.com/search/%E7%B4%AB%E8%89%B2%E5%A4%A7%E4%B8%BD%E8%8A%B1%E5%B0%8F%E5%88%86%E9%98%9F%E8%8A%B1%E5%BC%8F%E5%AE%89%E5%88%A9",
-          "sourceName": "douyin",
-          "sourceUpdatedAt": null,
-          "collectedAt": null
-        }
-      ]
-    },
-    {
-      "id": "weibo-25-上班后理解微信名用真名了",
-      "title": "上班后理解微信名用真名了",
+      "id": "weibo-25-曾辉韩雨彤想结婚了",
+      "title": "曾辉韩雨彤想结婚了",
       "crossPlatform": false,
       "platforms": [
         {
           "platform": "weibo",
           "rank": 25,
-          "hot": 306428,
-          "url": "https://s.weibo.com/weibo?q=%23%E4%B8%8A%E7%8F%AD%E5%90%8E%E7%90%86%E8%A7%A3%E5%BE%AE%E4%BF%A1%E5%90%8D%E7%94%A8%E7%9C%9F%E5%90%8D%E4%BA%86%23",
+          "hot": 212508,
+          "url": "https://s.weibo.com/weibo?q=%23%E6%9B%BE%E8%BE%89%E9%9F%A9%E9%9B%A8%E5%BD%A4%E6%83%B3%E7%BB%93%E5%A9%9A%E4%BA%86%23",
           "sourceName": "weibo",
           "sourceUpdatedAt": null,
           "collectedAt": null
@@ -1242,15 +1251,15 @@
       ]
     },
     {
-      "id": "douyin-25-燕云十六声二周年开启",
-      "title": "燕云十六声二周年开启",
+      "id": "douyin-25-短剧界迎来最权威的年终总结",
+      "title": "短剧界迎来最权威的年终总结",
       "crossPlatform": false,
       "platforms": [
         {
           "platform": "douyin",
           "rank": 25,
-          "hot": 7729313,
-          "url": "https://www.douyin.com/search/%E7%87%95%E4%BA%91%E5%8D%81%E5%85%AD%E5%A3%B0%E4%BA%8C%E5%91%A8%E5%B9%B4%E5%BC%80%E5%90%AF",
+          "hot": 8155830,
+          "url": "https://www.douyin.com/search/%E7%9F%AD%E5%89%A7%E7%95%8C%E8%BF%8E%E6%9D%A5%E6%9C%80%E6%9D%83%E5%A8%81%E7%9A%84%E5%B9%B4%E7%BB%88%E6%80%BB%E7%BB%93",
           "sourceName": "douyin",
           "sourceUpdatedAt": null,
           "collectedAt": null
@@ -1258,15 +1267,15 @@
       ]
     },
     {
-      "id": "weibo-26-前大厂ceo谈员工用ai写年终总结",
-      "title": "前大厂CEO谈员工用AI写年终总结",
+      "id": "weibo-26-网传保姆霸占雇主房子现实版寄生虫",
+      "title": "网传保姆霸占雇主房子现实版寄生虫",
       "crossPlatform": false,
       "platforms": [
         {
           "platform": "weibo",
           "rank": 26,
-          "hot": 243807,
-          "url": "https://s.weibo.com/weibo?q=%23%E5%89%8D%E5%A4%A7%E5%8E%82CEO%E8%B0%88%E5%91%98%E5%B7%A5%E7%94%A8AI%E5%86%99%E5%B9%B4%E7%BB%88%E6%80%BB%E7%BB%93%23",
+          "hot": 207873,
+          "url": "https://s.weibo.com/weibo?q=%23%E7%BD%91%E4%BC%A0%E4%BF%9D%E5%A7%86%E9%9C%B8%E5%8D%A0%E9%9B%87%E4%B8%BB%E6%88%BF%E5%AD%90%E7%8E%B0%E5%AE%9E%E7%89%88%E5%AF%84%E7%94%9F%E8%99%AB%23",
           "sourceName": "weibo",
           "sourceUpdatedAt": null,
           "collectedAt": null
@@ -1274,15 +1283,15 @@
       ]
     },
     {
-      "id": "douyin-26-虞书欣用天赋告别云初",
-      "title": "虞书欣用天赋告别云初",
+      "id": "douyin-26-半夏白杨网友跨时空通信",
+      "title": "半夏白杨网友跨时空通信",
       "crossPlatform": false,
       "platforms": [
         {
           "platform": "douyin",
           "rank": 26,
-          "hot": 7729206,
-          "url": "https://www.douyin.com/search/%E8%99%9E%E4%B9%A6%E6%AC%A3%E7%94%A8%E5%A4%A9%E8%B5%8B%E5%91%8A%E5%88%AB%E4%BA%91%E5%88%9D",
+          "hot": 8155319,
+          "url": "https://www.douyin.com/search/%E5%8D%8A%E5%A4%8F%E7%99%BD%E6%9D%A8%E7%BD%91%E5%8F%8B%E8%B7%A8%E6%97%B6%E7%A9%BA%E9%80%9A%E4%BF%A1",
           "sourceName": "douyin",
           "sourceUpdatedAt": null,
           "collectedAt": null
@@ -1290,15 +1299,15 @@
       ]
     },
     {
-      "id": "weibo-27-马天宇回应不和好",
-      "title": "马天宇回应不和好",
+      "id": "weibo-27-王俊凯劲仔直播原地过年",
+      "title": "王俊凯劲仔直播原地过年",
       "crossPlatform": false,
       "platforms": [
         {
           "platform": "weibo",
           "rank": 27,
-          "hot": 243599,
-          "url": "https://s.weibo.com/weibo?q=%23%E9%A9%AC%E5%A4%A9%E5%AE%87%E5%9B%9E%E5%BA%94%E4%B8%8D%E5%92%8C%E5%A5%BD%23",
+          "hot": 183390,
+          "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E4%BF%8A%E5%87%AF%E5%8A%B2%E4%BB%94%E7%9B%B4%E6%92%AD%E5%8E%9F%E5%9C%B0%E8%BF%87%E5%B9%B4%23",
           "sourceName": "weibo",
           "sourceUpdatedAt": null,
           "collectedAt": null
@@ -1306,15 +1315,15 @@
       ]
     },
     {
-      "id": "douyin-27-燕云周年庆免费258时装攻略",
-      "title": "燕云周年庆免费258时装攻略",
+      "id": "douyin-27-一诺戈雅fmvp皮肤即将上线",
+      "title": "一诺戈雅FMVP皮肤即将上线",
       "crossPlatform": false,
       "platforms": [
         {
           "platform": "douyin",
           "rank": 27,
-          "hot": 7728724,
-          "url": "https://www.douyin.com/search/%E7%87%95%E4%BA%91%E5%91%A8%E5%B9%B4%E5%BA%86%E5%85%8D%E8%B4%B9258%E6%97%B6%E8%A3%85%E6%94%BB%E7%95%A5",
+          "hot": 8141289,
+          "url": "https://www.douyin.com/search/%E4%B8%80%E8%AF%BA%E6%88%88%E9%9B%85FMVP%E7%9A%AE%E8%82%A4%E5%8D%B3%E5%B0%86%E4%B8%8A%E7%BA%BF",
           "sourceName": "douyin",
           "sourceUpdatedAt": null,
           "collectedAt": null
@@ -1322,15 +1331,15 @@
       ]
     },
     {
-      "id": "weibo-28-央行就股市发声",
-      "title": "央行就股市发声",
+      "id": "weibo-28-黄多多在妈妈的镜头下更漂亮了",
+      "title": "黄多多在妈妈的镜头下更漂亮了",
       "crossPlatform": false,
       "platforms": [
         {
           "platform": "weibo",
           "rank": 28,
-          "hot": 238185,
-          "url": "https://s.weibo.com/weibo?q=%23%E5%A4%AE%E8%A1%8C%E5%B0%B1%E8%82%A1%E5%B8%82%E5%8F%91%E5%A3%B0%23",
+          "hot": 171738,
+          "url": "https://s.weibo.com/weibo?q=%23%E9%BB%84%E5%A4%9A%E5%A4%9A%E5%9C%A8%E5%A6%88%E5%A6%88%E7%9A%84%E9%95%9C%E5%A4%B4%E4%B8%8B%E6%9B%B4%E6%BC%82%E4%BA%AE%E4%BA%86%23",
           "sourceName": "weibo",
           "sourceUpdatedAt": null,
           "collectedAt": null
@@ -1338,15 +1347,15 @@
       ]
     },
     {
-      "id": "douyin-28-林俊杰为王昭君重唱江南",
-      "title": "林俊杰为王昭君重唱江南",
+      "id": "douyin-28-薛之谦周深台上互抢麦克风",
+      "title": "薛之谦周深台上互抢麦克风",
       "crossPlatform": false,
       "platforms": [
         {
           "platform": "douyin",
           "rank": 28,
-          "hot": 7727996,
-          "url": "https://www.douyin.com/search/%E6%9E%97%E4%BF%8A%E6%9D%B0%E4%B8%BA%E7%8E%8B%E6%98%AD%E5%90%9B%E9%87%8D%E5%94%B1%E6%B1%9F%E5%8D%97",
+          "hot": 7922618,
+          "url": "https://www.douyin.com/search/%E8%96%9B%E4%B9%8B%E8%B0%A6%E5%91%A8%E6%B7%B1%E5%8F%B0%E4%B8%8A%E4%BA%92%E6%8A%A2%E9%BA%A6%E5%85%8B%E9%A3%8E",
           "sourceName": "douyin",
           "sourceUpdatedAt": null,
           "collectedAt": null
@@ -1354,15 +1363,15 @@
       ]
     },
     {
-      "id": "weibo-29-厉娜想和好",
-      "title": "厉娜 想和好",
+      "id": "weibo-29-吃不吃锅包肉的都沉默了",
+      "title": "吃不吃锅包肉的都沉默了",
       "crossPlatform": false,
       "platforms": [
         {
           "platform": "weibo",
           "rank": 29,
-          "hot": 234537,
-          "url": "https://s.weibo.com/weibo?q=%23%E5%8E%89%E5%A8%9C%20%E6%83%B3%E5%92%8C%E5%A5%BD%23",
+          "hot": 170038,
+          "url": "https://s.weibo.com/weibo?q=%23%E5%90%83%E4%B8%8D%E5%90%83%E9%94%85%E5%8C%85%E8%82%89%E7%9A%84%E9%83%BD%E6%B2%89%E9%BB%98%E4%BA%86%23",
           "sourceName": "weibo",
           "sourceUpdatedAt": null,
           "collectedAt": null
@@ -1370,15 +1379,15 @@
       ]
     },
     {
-      "id": "douyin-29-项睿娴女刃美有千万种可能",
-      "title": "项睿娴女刃美有千万种可能",
+      "id": "douyin-29-蛋仔疯象莫比新时装曝光",
+      "title": "蛋仔疯象莫比新时装曝光",
       "crossPlatform": false,
       "platforms": [
         {
           "platform": "douyin",
           "rank": 29,
-          "hot": 7727902,
-          "url": "https://www.douyin.com/search/%E9%A1%B9%E7%9D%BF%E5%A8%B4%E5%A5%B3%E5%88%83%E7%BE%8E%E6%9C%89%E5%8D%83%E4%B8%87%E7%A7%8D%E5%8F%AF%E8%83%BD",
+          "hot": 7762778,
+          "url": "https://www.douyin.com/search/%E8%9B%8B%E4%BB%94%E7%96%AF%E8%B1%A1%E8%8E%AB%E6%AF%94%E6%96%B0%E6%97%B6%E8%A3%85%E6%9B%9D%E5%85%89",
           "sourceName": "douyin",
           "sourceUpdatedAt": null,
           "collectedAt": null
@@ -1386,15 +1395,15 @@
       ]
     },
     {
-      "id": "weibo-30-魏无羡买了四千块的白小纯杂志",
-      "title": "魏无羡买了四千块的白小纯杂志",
+      "id": "weibo-30-老伯去世后同居阿婆起诉分遗产被驳",
+      "title": "老伯去世后同居阿婆起诉分遗产被驳",
       "crossPlatform": false,
       "platforms": [
         {
           "platform": "weibo",
           "rank": 30,
-          "hot": 223008,
-          "url": "https://s.weibo.com/weibo?q=%23%E9%AD%8F%E6%97%A0%E7%BE%A1%E4%B9%B0%E4%BA%86%E5%9B%9B%E5%8D%83%E5%9D%97%E7%9A%84%E7%99%BD%E5%B0%8F%E7%BA%AF%E6%9D%82%E5%BF%97%23",
+          "hot": 167032,
+          "url": "https://s.weibo.com/weibo?q=%23%E8%80%81%E4%BC%AF%E5%8E%BB%E4%B8%96%E5%90%8E%E5%90%8C%E5%B1%85%E9%98%BF%E5%A9%86%E8%B5%B7%E8%AF%89%E5%88%86%E9%81%97%E4%BA%A7%E8%A2%AB%E9%A9%B3%23",
           "sourceName": "weibo",
           "sourceUpdatedAt": null,
           "collectedAt": null
@@ -1402,15 +1411,15 @@
       ]
     },
     {
-      "id": "douyin-30-御电行魔尊下凡再就业",
-      "title": "御电行魔尊下凡再就业",
+      "id": "douyin-30-黄景瑜古早味自拍把我迷倒了",
+      "title": "黄景瑜古早味自拍把我迷倒了",
       "crossPlatform": false,
       "platforms": [
         {
           "platform": "douyin",
           "rank": 30,
-          "hot": 7726761,
-          "url": "https://www.douyin.com/search/%E5%BE%A1%E7%94%B5%E8%A1%8C%E9%AD%94%E5%B0%8A%E4%B8%8B%E5%87%A1%E5%86%8D%E5%B0%B1%E4%B8%9A",
+          "hot": 7755980,
+          "url": "https://www.douyin.com/search/%E9%BB%84%E6%99%AF%E7%91%9C%E5%8F%A4%E6%97%A9%E5%91%B3%E8%87%AA%E6%8B%8D%E6%8A%8A%E6%88%91%E8%BF%B7%E5%80%92%E4%BA%86",
           "sourceName": "douyin",
           "sourceUpdatedAt": null,
           "collectedAt": null
@@ -1420,16 +1429,8 @@
   ],
   "pendingReview": [
     {
-      "id": "webwide-2-香港中文大学校友许艺馨离世",
+      "id": "webwide-5-香港中文大学校友许艺馨离世",
       "title": "香港中文大学校友许艺馨离世",
-      "categories": [
-        "政治及高度敏感"
-      ],
-      "reason": "命中「政治及高度敏感」关键词"
-    },
-    {
-      "id": "douyin-3-热雪新疆e起来",
-      "title": "热雪新疆e起来",
       "categories": [
         "政治及高度敏感"
       ],
