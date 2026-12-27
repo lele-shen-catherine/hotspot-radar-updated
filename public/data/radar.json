@@ -1,39 +1,39 @@
 {
-  "generatedAt": "2026-12-27T14:39:50.934Z",
+  "generatedAt": "2026-12-27T21:51:30.612Z",
   "date": "2026-12-27",
   "note": "固定6席: 知微Top4 + 抖音Top1 + 微博Top1; 去重后按热度值降序; 热度值仅用于S/A/B分级",
   "hotspots": [
     {
-      "level": "S",
+      "level": "A",
       "seat": "总榜Top1",
-      "title": "TES官宣JackeyLove离队",
-      "topic": "TES官宣JackeyLove离队",
-      "eventName": "TES官宣JackeyLove离队",
+      "title": "俄乌停火结束恢复互袭",
+      "topic": "俄乌停火结束恢复互袭",
+      "eventName": "俄乌停火结束恢复互袭",
       "platform": "抖音",
       "rank": 1,
-      "hot": 11449564,
-      "hotValue": 11449564,
-      "url": "https://www.douyin.com/search/TES%E5%AE%98%E5%AE%A3JackeyLove%E7%A6%BB%E9%98%9F",
+      "hot": 11263681,
+      "hotValue": 11263681,
+      "url": "https://www.douyin.com/search/%E4%BF%84%E4%B9%8C%E5%81%9C%E7%81%AB%E7%BB%93%E6%9D%9F%E6%81%A2%E5%A4%8D%E4%BA%92%E8%A2%AD",
       "platforms": [
         {
           "platform": "抖音",
           "rank": 1,
-          "hot": 11449564
+          "hot": 11263681
         }
       ],
-      "totalScore": 85.1,
+      "totalScore": 84.4,
       "posScore": 98,
       "hotScore": 99,
-      "trendScore": 60,
-      "trendEvidence": "抖音标记'新'(刚上榜)",
-      "resonanceScore": 80,
-      "resonanceEvidence": "两源共振(其他: JackeyLove效力TES七年、JackeyLove回应离队)",
-      "duration": "抖音标记'新'(刚上榜)",
-      "rankChange": "抖音标记'新'(刚上榜)",
+      "trendScore": 85,
+      "trendEvidence": "抖音标记'爆'",
+      "resonanceScore": 45,
+      "resonanceEvidence": "仅单平台, 未确认外部讨论证据",
+      "duration": "抖音标记'爆'",
+      "rankChange": "抖音标记'爆'",
       "excludeCat": null,
-      "collectedAt": "2026-12-27T14:39:50.934Z",
-      "eventSummary": "歌手许嵩与演员冯禧公开了恋情/结婚关系：两人用公开方式官宣，粉丝与路人共同见证，\"许嵩冯禧\"相关话题迅速上榜；公众在祝福与\"考古两人过往\"之间集体参与，甜蜜氛围成为情绪主线。",
-      "propagation": "公众人物婚恋官宣自带\"CP/情感\"的高浓度围观；明星/公众人物公开关系，公众在\"祝福-八卦-考古\"间集体参与，粉丝记忆与路人好感叠加，甜蜜感与代入感驱动跨平台转发与祝福。",
+      "collectedAt": "2026-12-27T21:51:30.612Z",
+      "eventSummary": "围绕「俄乌停火结束恢复互袭」所涉事项，相关主体/进展已引发关注，各方对其经过与影响持续讨论。",
+      "propagation": "围绕「俄乌停火结束恢复互袭」，公众对该事件本身的关注与讨论形成热度主体；其话题贴近日常关切、具备传播触发点，讨论与转发带动话题持续被关注。",
       "riskNote": "风险等级：低。可自然关联本地生活消费场景，注意不夸大功效、不做虚假承诺。"
     },
     {
@@ -44,14 +44,14 @@
       "eventName": "综艺《后会友期》",
       "platform": "知微",
       "rank": 2,
-      "hot": 1702,
-      "hotValue": 1702,
+      "hot": 4183,
+      "hotValue": 4183,
       "url": "https://ef.zhiweidata.com/eventRk/676677a9cc12533d10180644/profil",
       "platforms": [
         {
           "platform": "知微",
           "rank": 1,
-          "hot": 1702
+          "hot": 4183
         }
       ],
       "totalScore": 80.3,
@@ -64,7 +64,7 @@
       "duration": "持续高位(第1名, 在榜11小时)",
       "rankChange": "持续高位(第1名, 在榜11小时)",
       "excludeCat": null,
-      "collectedAt": "2026-12-27T14:39:50.934Z",
+      "collectedAt": "2026-12-27T21:51:30.612Z",
       "eventSummary": "围绕「综艺《后会友期》」所涉事项，相关主体/进展已引发关注，各方对其经过与影响持续讨论。",
       "propagation": "围绕「综艺《后会友期》」，公众对该事件本身的关注与讨论形成热度主体；其话题贴近日常关切、具备传播触发点，讨论与转发带动话题持续被关注。",
       "riskNote": "风险等级：低。可自然关联本地生活消费场景，注意不夸大功效、不做虚假承诺。"
@@ -72,23 +72,23 @@
     {
       "level": "A",
       "seat": "总榜Top3",
-      "title": "买短途高铁蹭商务座饭将成历史",
-      "topic": "买短途高铁蹭商务座饭将成历史",
-      "eventName": "买短途高铁蹭商务座饭将成历史",
+      "title": "天霸刺激杯夺冠",
+      "topic": "天霸刺激杯夺冠",
+      "eventName": "天霸刺激杯夺冠",
       "platform": "微博",
       "rank": 3,
-      "hot": 1055431,
-      "hotValue": 1055431,
-      "url": "https://s.weibo.com/weibo?q=%23%E4%B9%B0%E7%9F%AD%E9%80%94%E9%AB%98%E9%93%81%E8%B9%AD%E5%95%86%E5%8A%A1%E5%BA%A7%E9%A5%AD%E5%B0%86%E6%88%90%E5%8E%86%E5%8F%B2%23",
+      "hot": 5885147,
+      "hotValue": 5885147,
+      "url": "https://s.weibo.com/weibo?q=%23%E5%A4%A9%E9%9C%B8%E5%88%BA%E6%BF%80%E6%9D%AF%E5%A4%BA%E5%86%A0%23",
       "platforms": [
         {
           "platform": "微博",
           "rank": 1,
-          "hot": 1055431
+          "hot": 5885147
         }
       ],
       "totalScore": 78.1,
-      "posScore": 98.1,
+      "posScore": 98,
       "hotScore": 99,
       "trendScore": 60,
       "trendEvidence": "微博单次快照无在榜时长(按60)",
@@ -97,109 +97,109 @@
       "duration": "微博单次快照无在榜时长(按60)",
       "rankChange": "微博单次快照无在榜时长(按60)",
       "excludeCat": null,
-      "collectedAt": "2026-12-27T14:39:50.934Z",
-      "eventSummary": "围绕「买短途高铁蹭商务座饭将成历史」所涉事项，相关主体/进展已引发关注，各方对其经过与影响持续讨论。",
-      "propagation": "围绕「买短途高铁蹭商务座饭将成历史」，公众对该事件本身的关注与讨论形成热度主体；其话题贴近日常关切、具备传播触发点，讨论与转发带动话题持续被关注。",
+      "collectedAt": "2026-12-27T21:51:30.612Z",
+      "eventSummary": "越野跑选手赵家驹在“巨人之旅”赛事中破纪录夺冠，其成绩与表现成为关注焦点。",
+      "propagation": "竞技对抗自带悬念与强代入感；赛果反转 + 关键人物表现制造强戏剧性，观赛情绪与胜负讨论在多个平台同步发酵，传播窗口短而集中。",
       "riskNote": "风险等级：低。可自然关联本地生活消费场景，注意不夸大功效、不做虚假承诺。"
     },
     {
       "level": "A",
       "seat": "总榜Top4",
-      "title": "北京地铁22号线开通试运营",
-      "topic": "北京地铁22号线开通试运营",
-      "eventName": "北京地铁22号线开通试运营",
+      "title": "金晨直播评价午餐肉像假的引发舆论争议",
+      "topic": "金晨直播评价午餐肉像假的引发舆论争议",
+      "eventName": "金晨直播评价午餐肉像假的引发舆论争议",
       "platform": "知微",
       "rank": 4,
-      "hot": 725,
-      "hotValue": 725,
-      "url": "https://ef.zhiweidata.com/eventRk/1d3e4c24a8718be810181175/profil",
-      "platforms": [
-        {
-          "platform": "知微",
-          "rank": 2,
-          "hot": 725
-        }
-      ],
-      "totalScore": 74.1,
-      "posScore": 77.8,
-      "hotScore": 83.3,
-      "trendScore": 85,
-      "trendEvidence": "持续高位(第2名, 在榜8小时)",
-      "resonanceScore": 45,
-      "resonanceEvidence": "仅单平台, 未确认外部讨论证据",
-      "duration": "持续高位(第2名, 在榜8小时)",
-      "rankChange": "持续高位(第2名, 在榜8小时)",
-      "excludeCat": null,
-      "collectedAt": "2026-12-27T14:39:50.934Z",
-      "eventSummary": "围绕「北京地铁22号线开通试运营」所涉事项，相关主体/进展已引发关注，各方对其经过与影响持续讨论。",
-      "propagation": "围绕「北京地铁22号线开通试运营」，公众对该事件本身的关注与讨论形成热度主体；其话题贴近日常关切、具备传播触发点，讨论与转发带动话题持续被关注。",
-      "riskNote": "风险等级：低。可自然关联本地生活消费场景，注意不夸大功效、不做虚假承诺。"
-    },
-    {
-      "level": "A",
-      "seat": "总榜Top5",
-      "title": "宏胜被曝多部门降薪，娃哈哈新董事会筹备中",
-      "topic": "宏胜被曝多部门降薪，娃哈哈新董事会筹备中",
-      "eventName": "宏胜被曝多部门降薪，娃哈哈新董事会筹备中",
-      "platform": "知微",
-      "rank": 5,
-      "hot": 520,
-      "hotValue": 520,
-      "url": "https://ef.zhiweidata.com/eventRk/0062d4c27282ae1c10181165/profil",
+      "hot": 451,
+      "hotValue": 451,
+      "url": "https://ef.zhiweidata.com/eventRk/c19d23d894ba03eb10181171/profil",
       "platforms": [
         {
           "platform": "知微",
           "rank": 3,
-          "hot": 520
+          "hot": 451
+        }
+      ],
+      "totalScore": 77.9,
+      "posScore": 77.8,
+      "hotScore": 83.3,
+      "trendScore": 100,
+      "trendEvidence": "排名上升 10→3, 在榜11小时",
+      "resonanceScore": 45,
+      "resonanceEvidence": "仅单平台, 未确认外部讨论证据",
+      "duration": "排名上升 10→3, 在榜11小时",
+      "rankChange": "排名上升 10→3, 在榜11小时",
+      "excludeCat": null,
+      "collectedAt": "2026-12-27T21:51:30.612Z",
+      "eventSummary": "围绕「金晨直播评价午餐肉像假的引发舆论争议」所涉事项，相关主体/进展已引发关注，各方对其经过与影响持续讨论。",
+      "propagation": "身份反差与价值观张力极强，共情与质疑两极，公共资源公平性议题易引发争论，属高热度但需谨慎跟进。",
+      "riskNote": "风险等级：中。涉及公众人物/监管议题，情绪易极化，仅客观陈述，不娱乐化、不替当事人下结论。"
+    },
+    {
+      "level": "A",
+      "seat": "总榜Top5",
+      "title": "海底捞回应午餐肉网络争议",
+      "topic": "海底捞回应午餐肉网络争议",
+      "eventName": "海底捞回应午餐肉网络争议",
+      "platform": "知微",
+      "rank": 5,
+      "hot": 388,
+      "hotValue": 388,
+      "url": "https://ef.zhiweidata.com/eventRk/2dc172610c18751a10181174/profil",
+      "platforms": [
+        {
+          "platform": "知微",
+          "rank": 4,
+          "hot": 388
         }
       ],
       "totalScore": 71.8,
       "posScore": 66.7,
       "hotScore": 72.2,
       "trendScore": 100,
-      "trendEvidence": "排名上升 10→3, 在榜3小时",
+      "trendEvidence": "排名上升 9→4, 在榜11小时",
       "resonanceScore": 45,
       "resonanceEvidence": "仅单平台, 未确认外部讨论证据",
-      "duration": "排名上升 10→3, 在榜3小时",
-      "rankChange": "排名上升 10→3, 在榜3小时",
+      "duration": "排名上升 9→4, 在榜11小时",
+      "rankChange": "排名上升 9→4, 在榜11小时",
       "excludeCat": null,
-      "collectedAt": "2026-12-27T14:39:50.934Z",
-      "eventSummary": "围绕「宏胜被曝多部门降薪，娃哈哈新董事会筹备中」所涉事项，相关主体/进展已引发关注，各方对其经过与影响持续讨论。",
-      "propagation": "围绕「宏胜被曝多部门降薪，娃哈哈新董事会筹备中」，公众对该事件本身的关注与讨论形成热度主体；其话题贴近日常关切、具备传播触发点，讨论与转发带动话题持续被关注。",
-      "riskNote": "风险等级：低。可自然关联本地生活消费场景，注意不夸大功效、不做虚假承诺。"
+      "collectedAt": "2026-12-27T21:51:30.612Z",
+      "eventSummary": "围绕「海底捞回应午餐肉网络争议」所涉事项，相关主体/进展已引发关注，各方对其经过与影响持续讨论。",
+      "propagation": "品牌公关事件触发信任议题；公众关注品牌态度与整改诚意，道歉-回应-后续处理构成完整叙事，评论区两极分化推动持续上榜。",
+      "riskNote": "风险等级：中。涉及公众人物/监管议题，情绪易极化，仅客观陈述，不娱乐化、不替当事人下结论。"
     },
     {
       "level": "B",
       "seat": "总榜Top6",
-      "title": "上海官方回应清退几万辆网约车",
-      "topic": "上海官方回应清退几万辆网约车",
-      "eventName": "上海官方回应清退几万辆网约车",
+      "title": "北京地铁22号线开通试运营",
+      "topic": "北京地铁22号线开通试运营",
+      "eventName": "北京地铁22号线开通试运营",
       "platform": "知微",
       "rank": 6,
-      "hot": 512,
-      "hotValue": 512,
-      "url": "https://ef.zhiweidata.com/eventRk/921a6664e486e2a210181130/profil",
+      "hot": 307,
+      "hotValue": 307,
+      "url": "https://ef.zhiweidata.com/eventRk/1d3e4c24a8718be810181175/profil",
       "platforms": [
         {
           "platform": "知微",
-          "rank": 4,
-          "hot": 512
+          "rank": 5,
+          "hot": 307
         }
       ],
-      "totalScore": 61.9,
+      "totalScore": 58.2,
       "posScore": 55.6,
       "hotScore": 61.1,
-      "trendScore": 85,
-      "trendEvidence": "持续高位(第4名, 在榜11小时)",
+      "trendScore": 70,
+      "trendEvidence": "平稳(第5名, 在榜11小时)",
       "resonanceScore": 45,
       "resonanceEvidence": "仅单平台, 未确认外部讨论证据",
-      "duration": "持续高位(第4名, 在榜11小时)",
-      "rankChange": "持续高位(第4名, 在榜11小时)",
+      "duration": "平稳(第5名, 在榜11小时)",
+      "rankChange": "平稳(第5名, 在榜11小时)",
       "excludeCat": null,
-      "collectedAt": "2026-12-27T14:39:50.934Z",
-      "eventSummary": "华为与赛力斯调整双方在智能汽车业务上的合作模式，涉及技术、渠道与分成安排，行业关注合作走向。",
-      "propagation": "品牌公关事件触发信任议题；公众关注品牌态度与整改诚意，道歉-回应-后续处理构成完整叙事，评论区两极分化推动持续上榜。",
-      "riskNote": "风险等级：中。涉及公众人物/监管议题，情绪易极化，仅客观陈述，不娱乐化、不替当事人下结论。"
+      "collectedAt": "2026-12-27T21:51:30.612Z",
+      "eventSummary": "围绕「北京地铁22号线开通试运营」所涉事项，相关主体/进展已引发关注，各方对其经过与影响持续讨论。",
+      "propagation": "围绕「北京地铁22号线开通试运营」，公众对该事件本身的关注与讨论形成热度主体；其话题贴近日常关切、具备传播触发点，讨论与转发带动话题持续被关注。",
+      "riskNote": "风险等级：低。可自然关联本地生活消费场景，注意不夸大功效、不做虚假承诺。"
     }
   ]
 }
