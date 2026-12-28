@@ -1,39 +1,39 @@
 {
-  "generatedAt": "2026-12-27T21:51:30.612Z",
-  "date": "2026-12-27",
+  "generatedAt": "2026-12-28T15:29:30.347Z",
+  "date": "2026-12-28",
   "note": "固定6席: 知微Top4 + 抖音Top1 + 微博Top1; 去重后按热度值降序; 热度值仅用于S/A/B分级",
   "hotspots": [
     {
-      "level": "A",
+      "level": "S",
       "seat": "总榜Top1",
-      "title": "俄乌停火结束恢复互袭",
-      "topic": "俄乌停火结束恢复互袭",
-      "eventName": "俄乌停火结束恢复互袭",
+      "title": "特朗普称已对古巴发动精确打击",
+      "topic": "特朗普称已对古巴发动精确打击",
+      "eventName": "特朗普称已对古巴发动精确打击",
       "platform": "抖音",
       "rank": 1,
-      "hot": 11263681,
-      "hotValue": 11263681,
-      "url": "https://www.douyin.com/search/%E4%BF%84%E4%B9%8C%E5%81%9C%E7%81%AB%E7%BB%93%E6%9D%9F%E6%81%A2%E5%A4%8D%E4%BA%92%E8%A2%AD",
+      "hot": 12101504,
+      "hotValue": 12101504,
+      "url": "https://www.douyin.com/search/%E7%89%B9%E6%9C%97%E6%99%AE%E7%A7%B0%E5%B7%B2%E5%AF%B9%E5%8F%A4%E5%B7%B4%E5%8F%91%E5%8A%A8%E7%B2%BE%E7%A1%AE%E6%89%93%E5%87%BB",
       "platforms": [
         {
           "platform": "抖音",
           "rank": 1,
-          "hot": 11263681
+          "hot": 12101504
         }
       ],
-      "totalScore": 84.4,
+      "totalScore": 85.1,
       "posScore": 98,
       "hotScore": 99,
-      "trendScore": 85,
-      "trendEvidence": "抖音标记'爆'",
-      "resonanceScore": 45,
-      "resonanceEvidence": "仅单平台, 未确认外部讨论证据",
-      "duration": "抖音标记'爆'",
-      "rankChange": "抖音标记'爆'",
+      "trendScore": 60,
+      "trendEvidence": "抖音标记'新'(刚上榜)",
+      "resonanceScore": 80,
+      "resonanceEvidence": "两源共振(其他: 古巴)",
+      "duration": "抖音标记'新'(刚上榜)",
+      "rankChange": "抖音标记'新'(刚上榜)",
       "excludeCat": null,
-      "collectedAt": "2026-12-27T21:51:30.612Z",
-      "eventSummary": "围绕「俄乌停火结束恢复互袭」所涉事项，相关主体/进展已引发关注，各方对其经过与影响持续讨论。",
-      "propagation": "围绕「俄乌停火结束恢复互袭」，公众对该事件本身的关注与讨论形成热度主体；其话题贴近日常关切、具备传播触发点，讨论与转发带动话题持续被关注。",
+      "collectedAt": "2026-12-28T15:29:30.347Z",
+      "eventSummary": "围绕「特朗普称已对古巴发动精确打击」所涉事项，相关主体/进展已引发关注，各方对其经过与影响持续讨论。",
+      "propagation": "围绕「特朗普称已对古巴发动精确打击」，公众对该事件本身的关注与讨论形成热度主体；其话题贴近日常关切、具备传播触发点，讨论与转发带动话题持续被关注。",
       "riskNote": "风险等级：低。可自然关联本地生活消费场景，注意不夸大功效、不做虚假承诺。"
     },
     {
@@ -44,14 +44,14 @@
       "eventName": "综艺《后会友期》",
       "platform": "知微",
       "rank": 2,
-      "hot": 4183,
-      "hotValue": 4183,
+      "hot": 3957,
+      "hotValue": 3957,
       "url": "https://ef.zhiweidata.com/eventRk/676677a9cc12533d10180644/profil",
       "platforms": [
         {
           "platform": "知微",
           "rank": 1,
-          "hot": 4183
+          "hot": 3957
         }
       ],
       "totalScore": 80.3,
@@ -64,7 +64,7 @@
       "duration": "持续高位(第1名, 在榜11小时)",
       "rankChange": "持续高位(第1名, 在榜11小时)",
       "excludeCat": null,
-      "collectedAt": "2026-12-27T21:51:30.612Z",
+      "collectedAt": "2026-12-28T15:29:30.347Z",
       "eventSummary": "围绕「综艺《后会友期》」所涉事项，相关主体/进展已引发关注，各方对其经过与影响持续讨论。",
       "propagation": "围绕「综艺《后会友期》」，公众对该事件本身的关注与讨论形成热度主体；其话题贴近日常关切、具备传播触发点，讨论与转发带动话题持续被关注。",
       "riskNote": "风险等级：低。可自然关联本地生活消费场景，注意不夸大功效、不做虚假承诺。"
@@ -72,24 +72,57 @@
     {
       "level": "A",
       "seat": "总榜Top3",
-      "title": "天霸刺激杯夺冠",
-      "topic": "天霸刺激杯夺冠",
-      "eventName": "天霸刺激杯夺冠",
-      "platform": "微博",
+      "title": "2026 APEC深圳峰会",
+      "topic": "2026 APEC深圳峰会",
+      "eventName": "2026 APEC深圳峰会",
+      "platform": "知微",
       "rank": 3,
-      "hot": 5885147,
-      "hotValue": 5885147,
-      "url": "https://s.weibo.com/weibo?q=%23%E5%A4%A9%E9%9C%B8%E5%88%BA%E6%BF%80%E6%9D%AF%E5%A4%BA%E5%86%A0%23",
+      "hot": 1099,
+      "hotValue": 1099,
+      "url": "https://ef.zhiweidata.com/eventRk/ca27e66d33bcda7b10180758/profil",
+      "platforms": [
+        {
+          "platform": "知微",
+          "rank": 2,
+          "hot": 1099
+        }
+      ],
+      "totalScore": 77.9,
+      "posScore": 77.8,
+      "hotScore": 83.3,
+      "trendScore": 100,
+      "trendEvidence": "排名上升 7→2, 在榜10小时",
+      "resonanceScore": 45,
+      "resonanceEvidence": "仅单平台, 未确认外部讨论证据",
+      "duration": "排名上升 7→2, 在榜10小时",
+      "rankChange": "排名上升 7→2, 在榜10小时",
+      "excludeCat": null,
+      "collectedAt": "2026-12-28T15:29:30.347Z",
+      "eventSummary": "围绕「2026 APEC深圳峰会」所涉事项，相关主体/进展已引发关注，各方对其经过与影响持续讨论。",
+      "propagation": "围绕「2026 APEC深圳峰会」，公众对该事件本身的关注与讨论形成热度主体；其话题贴近日常关切、具备传播触发点，讨论与转发带动话题持续被关注。",
+      "riskNote": "风险等级：低。可自然关联本地生活消费场景，注意不夸大功效、不做虚假承诺。"
+    },
+    {
+      "level": "A",
+      "seat": "总榜Top4",
+      "title": "美国打击古巴",
+      "topic": "美国打击古巴",
+      "eventName": "美国打击古巴",
+      "platform": "微博",
+      "rank": 4,
+      "hot": 3380224,
+      "hotValue": 3380224,
+      "url": "https://s.weibo.com/weibo?q=%23%E7%BE%8E%E5%9B%BD%E6%89%93%E5%87%BB%E5%8F%A4%E5%B7%B4%23",
       "platforms": [
         {
           "platform": "微博",
           "rank": 1,
-          "hot": 5885147
+          "hot": 3380224
         }
       ],
-      "totalScore": 78.1,
+      "totalScore": 77.7,
       "posScore": 98,
-      "hotScore": 99,
+      "hotScore": 97.1,
       "trendScore": 60,
       "trendEvidence": "微博单次快照无在榜时长(按60)",
       "resonanceScore": 45,
@@ -97,93 +130,60 @@
       "duration": "微博单次快照无在榜时长(按60)",
       "rankChange": "微博单次快照无在榜时长(按60)",
       "excludeCat": null,
-      "collectedAt": "2026-12-27T21:51:30.612Z",
-      "eventSummary": "越野跑选手赵家驹在“巨人之旅”赛事中破纪录夺冠，其成绩与表现成为关注焦点。",
-      "propagation": "竞技对抗自带悬念与强代入感；赛果反转 + 关键人物表现制造强戏剧性，观赛情绪与胜负讨论在多个平台同步发酵，传播窗口短而集中。",
+      "collectedAt": "2026-12-28T15:29:30.347Z",
+      "eventSummary": "围绕「美国打击古巴」所涉事项，相关主体/进展已引发关注，各方对其经过与影响持续讨论。",
+      "propagation": "围绕「美国打击古巴」，公众对该事件本身的关注与讨论形成热度主体；其话题贴近日常关切、具备传播触发点，讨论与转发带动话题持续被关注。",
       "riskNote": "风险等级：低。可自然关联本地生活消费场景，注意不夸大功效、不做虚假承诺。"
     },
     {
-      "level": "A",
-      "seat": "总榜Top4",
-      "title": "金晨直播评价午餐肉像假的引发舆论争议",
-      "topic": "金晨直播评价午餐肉像假的引发舆论争议",
-      "eventName": "金晨直播评价午餐肉像假的引发舆论争议",
+      "level": "B",
+      "seat": "总榜Top5",
+      "title": "上海CP33展现场发生持刀伤人事件",
+      "topic": "上海CP33展现场发生持刀伤人事件",
+      "eventName": "上海CP33展现场发生持刀伤人事件",
       "platform": "知微",
-      "rank": 4,
-      "hot": 451,
-      "hotValue": 451,
-      "url": "https://ef.zhiweidata.com/eventRk/c19d23d894ba03eb10181171/profil",
+      "rank": 5,
+      "hot": 598,
+      "hotValue": 598,
+      "url": "https://ef.zhiweidata.com/eventRk/7c92ac5b79d57bbc10181177/profil",
       "platforms": [
         {
           "platform": "知微",
           "rank": 3,
-          "hot": 451
+          "hot": 598
         }
       ],
-      "totalScore": 77.9,
-      "posScore": 77.8,
-      "hotScore": 83.3,
-      "trendScore": 100,
-      "trendEvidence": "排名上升 10→3, 在榜11小时",
-      "resonanceScore": 45,
-      "resonanceEvidence": "仅单平台, 未确认外部讨论证据",
-      "duration": "排名上升 10→3, 在榜11小时",
-      "rankChange": "排名上升 10→3, 在榜11小时",
-      "excludeCat": null,
-      "collectedAt": "2026-12-27T21:51:30.612Z",
-      "eventSummary": "围绕「金晨直播评价午餐肉像假的引发舆论争议」所涉事项，相关主体/进展已引发关注，各方对其经过与影响持续讨论。",
-      "propagation": "身份反差与价值观张力极强，共情与质疑两极，公共资源公平性议题易引发争论，属高热度但需谨慎跟进。",
-      "riskNote": "风险等级：中。涉及公众人物/监管议题，情绪易极化，仅客观陈述，不娱乐化、不替当事人下结论。"
-    },
-    {
-      "level": "A",
-      "seat": "总榜Top5",
-      "title": "海底捞回应午餐肉网络争议",
-      "topic": "海底捞回应午餐肉网络争议",
-      "eventName": "海底捞回应午餐肉网络争议",
-      "platform": "知微",
-      "rank": 5,
-      "hot": 388,
-      "hotValue": 388,
-      "url": "https://ef.zhiweidata.com/eventRk/2dc172610c18751a10181174/profil",
-      "platforms": [
-        {
-          "platform": "知微",
-          "rank": 4,
-          "hot": 388
-        }
-      ],
-      "totalScore": 71.8,
+      "totalScore": 68,
       "posScore": 66.7,
       "hotScore": 72.2,
-      "trendScore": 100,
-      "trendEvidence": "排名上升 9→4, 在榜11小时",
+      "trendScore": 85,
+      "trendEvidence": "持续高位(第3名, 在榜10小时)",
       "resonanceScore": 45,
       "resonanceEvidence": "仅单平台, 未确认外部讨论证据",
-      "duration": "排名上升 9→4, 在榜11小时",
-      "rankChange": "排名上升 9→4, 在榜11小时",
+      "duration": "持续高位(第3名, 在榜10小时)",
+      "rankChange": "持续高位(第3名, 在榜10小时)",
       "excludeCat": null,
-      "collectedAt": "2026-12-27T21:51:30.612Z",
-      "eventSummary": "围绕「海底捞回应午餐肉网络争议」所涉事项，相关主体/进展已引发关注，各方对其经过与影响持续讨论。",
-      "propagation": "品牌公关事件触发信任议题；公众关注品牌态度与整改诚意，道歉-回应-后续处理构成完整叙事，评论区两极分化推动持续上榜。",
-      "riskNote": "风险等级：中。涉及公众人物/监管议题，情绪易极化，仅客观陈述，不娱乐化、不替当事人下结论。"
+      "collectedAt": "2026-12-28T15:29:30.347Z",
+      "eventSummary": "围绕「上海CP33展现场发生持刀伤人事件」所涉事项，相关主体/进展已引发关注，各方对其经过与影响持续讨论。",
+      "propagation": "个体隐私与公共讨论的冲突事件；涉及未成年人/隐私细节，公众情绪强但需高审慎，共情与质疑并存，借势时必须规避个体隐私披露与站队审判，仅宜从\"公共场所安全/家长监护\"的公共服务视角中性切入。",
+      "riskNote": "风险等级：低。可自然关联本地生活消费场景，注意不夸大功效、不做虚假承诺。"
     },
     {
       "level": "B",
       "seat": "总榜Top6",
-      "title": "北京地铁22号线开通试运营",
-      "topic": "北京地铁22号线开通试运营",
-      "eventName": "北京地铁22号线开通试运营",
+      "title": "上海近7000人赶考网约车证",
+      "topic": "上海近7000人赶考网约车证",
+      "eventName": "上海近7000人赶考网约车证",
       "platform": "知微",
       "rank": 6,
-      "hot": 307,
-      "hotValue": 307,
-      "url": "https://ef.zhiweidata.com/eventRk/1d3e4c24a8718be810181175/profil",
+      "hot": 367,
+      "hotValue": 367,
+      "url": "https://ef.zhiweidata.com/eventRk/37ac9c868ec24ad110181179/profil",
       "platforms": [
         {
           "platform": "知微",
           "rank": 5,
-          "hot": 307
+          "hot": 367
         }
       ],
       "totalScore": 58.2,
@@ -196,9 +196,9 @@
       "duration": "平稳(第5名, 在榜11小时)",
       "rankChange": "平稳(第5名, 在榜11小时)",
       "excludeCat": null,
-      "collectedAt": "2026-12-27T21:51:30.612Z",
-      "eventSummary": "围绕「北京地铁22号线开通试运营」所涉事项，相关主体/进展已引发关注，各方对其经过与影响持续讨论。",
-      "propagation": "围绕「北京地铁22号线开通试运营」，公众对该事件本身的关注与讨论形成热度主体；其话题贴近日常关切、具备传播触发点，讨论与转发带动话题持续被关注。",
+      "collectedAt": "2026-12-28T15:29:30.347Z",
+      "eventSummary": "华为与赛力斯调整双方在智能汽车业务上的合作模式，涉及技术、渠道与分成安排，行业关注合作走向。",
+      "propagation": "围绕「上海近7000人赶考网约车证」，公众对该事件本身的关注与讨论形成热度主体；其话题贴近日常关切、具备传播触发点，讨论与转发带动话题持续被关注。",
       "riskNote": "风险等级：低。可自然关联本地生活消费场景，注意不夸大功效、不做虚假承诺。"
     }
   ]
