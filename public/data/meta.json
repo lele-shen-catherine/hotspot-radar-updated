@@ -1,17 +1,17 @@
 {
-  "lastUpdate": "2026-12-30T22:38:53.096Z",
-  "date": "2026-12-30",
-  "time": "2238",
+  "lastUpdate": "2026-12-31T15:28:19.351Z",
+  "date": "2026-12-31",
+  "time": "1528",
   "platforms": {
     "webwide": 10,
-    "weibo": 50,
+    "weibo": 52,
     "douyin": 50,
-    "xhs": 20
+    "xhs": 0
   },
   "sources": {
     "webwide": "zhiwei-event-rank",
     "weibo": "weibo-official",
     "douyin": "douyin-official",
-    "xhs": "uapi-xiaohongshu"
+    "xhs": null
   }
 }
