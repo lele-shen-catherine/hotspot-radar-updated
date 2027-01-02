@@ -1,0 +1,3070 @@
+{
+  "code": "200",
+  "data": {
+    "dayHotSum": 107096,
+    "dayHotLevel": "低",
+    "rankDay": [
+      {
+        "time": "2026-12-26",
+        "sumH": 336388,
+        "info": [
+          {
+            "eventId": "676677a9cc12533d10180644",
+            "img": "1794275654403.png",
+            "pointPro": 100,
+            "firstType": "娱乐",
+            "name": "综艺《后会友期》",
+            "startTime": 1792598400000,
+            "oldPoint": 0,
+            "pro": 33.85,
+            "hE": 113865,
+            "tags": [
+              "芒果TV",
+              "综艺节目"
+            ]
+          },
+          {
+            "eventId": "1d3e4c24a8718be810181175",
+            "img": "11.png",
+            "pointPro": 99.98,
+            "firstType": "社会",
+            "name": "北京地铁22号线开通试运营",
+            "startTime": 1798214400000,
+            "oldPoint": 0,
+            "pro": 20.54,
+            "hE": 69078,
+            "tags": [
+              "地铁",
+              "北京"
+            ]
+          },
+          {
+            "eventId": "2dc172610c18751a10181174",
+            "pointPro": 99.97,
+            "firstType": "企业",
+            "name": "海底捞回应午餐肉网络争议",
+            "startTime": 1798041600000,
+            "oldPoint": 0,
+            "pro": 8.14,
+            "hE": 27398,
+            "tags": [
+              "海底捞"
+            ]
+          },
+          {
+            "eventId": "70195c38e45932d910181178",
+            "img": "22.png",
+            "pointPro": 99.95,
+            "firstType": "社会",
+            "name": "个人所得税APP更名",
+            "startTime": 1798214400000,
+            "oldPoint": 0,
+            "pro": 7.85,
+            "hE": 26419,
+            "tags": [
+              "个人所得税"
+            ]
+          },
+          {
+            "eventId": "c19d23d894ba03eb10181171",
+            "img": "ScreenShot_2026-12-25_172253_917.png",
+            "pointPro": 99.93,
+            "firstType": "企业",
+            "name": "金晨直播评价午餐肉像假的引发舆论争议",
+            "startTime": 1798041600000,
+            "oldPoint": 0,
+            "pro": 6.88,
+            "hE": 23154,
+            "tags": [
+              "金晨",
+              "海底捞",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "895e839d2cb23d7010181172",
+            "pointPro": 99.92,
+            "firstType": "企业",
+            "name": "香港中文大学校友许艺馨离世",
+            "startTime": 1797782400000,
+            "oldPoint": 0,
+            "pro": 6.01,
+            "hE": 20200,
+            "tags": [
+              "华为"
+            ]
+          },
+          {
+            "eventId": "921a6664e486e2a210181130",
+            "img": "33.png",
+            "pointPro": 99.9,
+            "firstType": "社会",
+            "name": "上海官方回应清退几万辆网约车",
+            "startTime": 1797696000000,
+            "oldPoint": 0,
+            "pro": 3.46,
+            "hE": 11623,
+            "tags": [
+              "交通",
+              "上海"
+            ]
+          },
+          {
+            "eventId": "7cc158e4be9c317b10181157",
+            "img": "33.png",
+            "pointPro": 99.88,
+            "firstType": "社会",
+            "name": "央视起底“社保挂靠代缴”黑灰链条",
+            "startTime": 1797955200000,
+            "oldPoint": 0,
+            "pro": 1.44,
+            "hE": 4848,
+            "tags": [
+              "社保"
+            ]
+          },
+          {
+            "eventId": "ca27e66d33bcda7b10180758",
+            "img": "1794887894738.png",
+            "pointPro": 99.86,
+            "firstType": "政务",
+            "name": "2026 APEC深圳峰会",
+            "startTime": 1794758400000,
+            "oldPoint": 0,
+            "pro": 1.17,
+            "hE": 3920,
+            "tags": [
+              "APEC会议"
+            ]
+          },
+          {
+            "eventId": "03910ab615da63b610181160",
+            "img": "ScreenShot_2026-12-24_182815_491.png",
+            "pointPro": 99.85,
+            "firstType": "社会",
+            "name": "山西运城新绛一化工厂发生爆炸",
+            "startTime": 1797955200000,
+            "oldPoint": 0,
+            "pro": 0.96,
+            "hE": 3244,
+            "tags": [
+              "化工厂",
+              "运城",
+              "爆炸"
+            ]
+          },
+          {
+            "eventId": "otherEventId",
+            "name": "其他",
+            "hE": 32639
+          }
+        ]
+      },
+      {
+        "time": "2026-12-27",
+        "sumH": 174147,
+        "info": [
+          {
+            "eventId": "676677a9cc12533d10180644",
+            "img": "1794275654403.png",
+            "pointPro": 100,
+            "firstType": "娱乐",
+            "name": "综艺《后会友期》",
+            "startTime": 1792598400000,
+            "oldPoint": 0,
+            "pro": 27.5,
+            "hE": 47897,
+            "tags": [
+              "芒果TV",
+              "综艺节目"
+            ]
+          },
+          {
+            "eventId": "9148e751ab9211d010181195",
+            "img": "33.png",
+            "pointPro": 99.98,
+            "firstType": "社会",
+            "name": "50多家支付机构遭AI黑客入侵",
+            "startTime": 1798041600000,
+            "oldPoint": 19,
+            "pro": 13.23,
+            "hE": 23035,
+            "tags": [
+              "黑客",
+              "AI",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "70195c38e45932d910181178",
+            "img": "22.png",
+            "pointPro": 99.97,
+            "firstType": "社会",
+            "name": "个人所得税APP更名",
+            "startTime": 1798214400000,
+            "oldPoint": 3,
+            "pro": 11.29,
+            "hE": 19668,
+            "tags": [
+              "个人所得税"
+            ]
+          },
+          {
+            "eventId": "1d3e4c24a8718be810181175",
+            "img": "11.png",
+            "pointPro": 99.95,
+            "firstType": "社会",
+            "name": "北京地铁22号线开通试运营",
+            "startTime": 1798214400000,
+            "oldPoint": 1,
+            "pro": 7.07,
+            "hE": 12304,
+            "tags": [
+              "地铁",
+              "北京"
+            ]
+          },
+          {
+            "eventId": "895e839d2cb23d7010181172",
+            "pointPro": 99.93,
+            "firstType": "企业",
+            "name": "香港中文大学校友许艺馨离世",
+            "startTime": 1797782400000,
+            "oldPoint": 5,
+            "pro": 6.37,
+            "hE": 11101,
+            "tags": [
+              "华为"
+            ]
+          },
+          {
+            "eventId": "37ac9c868ec24ad110181179",
+            "img": "33.png",
+            "pointPro": 99.91,
+            "firstType": "社会",
+            "name": "上海近7000人赶考网约车证",
+            "startTime": 1798300800000,
+            "oldPoint": 21,
+            "pro": 4.1,
+            "hE": 7146,
+            "tags": [
+              "网约车",
+              "上海"
+            ]
+          },
+          {
+            "eventId": "921a6664e486e2a210181130",
+            "img": "33.png",
+            "pointPro": 99.9,
+            "firstType": "社会",
+            "name": "上海官方回应清退几万辆网约车",
+            "startTime": 1797696000000,
+            "oldPoint": 6,
+            "pro": 4.1,
+            "hE": 7138,
+            "tags": [
+              "交通",
+              "上海"
+            ]
+          },
+          {
+            "eventId": "7c92ac5b79d57bbc10181177",
+            "img": "11.png",
+            "pointPro": 99.88,
+            "firstType": "社会",
+            "name": "上海CP33展现场发生持刀伤人事件",
+            "startTime": 1798300800000,
+            "oldPoint": 75,
+            "pro": 3.93,
+            "hE": 6846,
+            "tags": [
+              "上海",
+              "持刀伤人"
+            ]
+          },
+          {
+            "eventId": "2dc172610c18751a10181174",
+            "pointPro": 99.86,
+            "firstType": "企业",
+            "name": "海底捞回应午餐肉网络争议",
+            "startTime": 1798041600000,
+            "oldPoint": 2,
+            "pro": 3.47,
+            "hE": 6041,
+            "tags": [
+              "海底捞"
+            ]
+          },
+          {
+            "eventId": "c19d23d894ba03eb10181171",
+            "img": "ScreenShot_2026-12-25_172253_917.png",
+            "pointPro": 99.84,
+            "firstType": "企业",
+            "name": "金晨直播评价午餐肉像假的引发舆论争议",
+            "startTime": 1798041600000,
+            "oldPoint": 4,
+            "pro": 3.45,
+            "hE": 6014,
+            "tags": [
+              "金晨",
+              "海底捞",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "otherEventId",
+            "name": "其他",
+            "hE": 26957
+          }
+        ]
+      },
+      {
+        "time": "2026-12-28",
+        "sumH": 378186,
+        "info": [
+          {
+            "eventId": "676677a9cc12533d10180644",
+            "img": "1794275654403.png",
+            "pointPro": 100,
+            "firstType": "娱乐",
+            "name": "综艺《后会友期》",
+            "startTime": 1792598400000,
+            "oldPoint": 0,
+            "pro": 22.61,
+            "hE": 85524,
+            "tags": [
+              "芒果TV",
+              "综艺节目"
+            ]
+          },
+          {
+            "eventId": "623ad6994850646710181183",
+            "img": "22.png",
+            "pointPro": 99.99,
+            "firstType": "国际",
+            "name": "古巴宣布与美国断交",
+            "startTime": 1798387200000,
+            "oldPoint": 44,
+            "pro": 10.02,
+            "hE": 37890,
+            "tags": [
+              "美国",
+              "古巴"
+            ]
+          },
+          {
+            "eventId": "97ac0d3982282a9810181196",
+            "img": "44.png",
+            "pointPro": 99.97,
+            "firstType": "社会",
+            "name": "“羊了个羊”成被执行人",
+            "startTime": 1798387200000,
+            "oldPoint": 68,
+            "pro": 9.28,
+            "hE": 35080,
+            "tags": [
+              "羊了个羊",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "1c49a3e5758037c410181182",
+            "img": "11.png",
+            "pointPro": 99.96,
+            "firstType": "社会",
+            "name": "杭州警方通报“延安路一辆汽车斑马线撞人”",
+            "startTime": 1798387200000,
+            "oldPoint": 54,
+            "pro": 8.98,
+            "hE": 33969,
+            "tags": [
+              "交通事故"
+            ]
+          },
+          {
+            "eventId": "7c92ac5b79d57bbc10181177",
+            "img": "11.png",
+            "pointPro": 99.94,
+            "firstType": "社会",
+            "name": "上海CP33展现场发生持刀伤人事件",
+            "startTime": 1798300800000,
+            "oldPoint": 7,
+            "pro": 6.48,
+            "hE": 24514,
+            "tags": [
+              "上海",
+              "持刀伤人"
+            ]
+          },
+          {
+            "eventId": "9148e751ab9211d010181195",
+            "img": "33.png",
+            "pointPro": 99.93,
+            "firstType": "社会",
+            "name": "50多家支付机构遭AI黑客入侵",
+            "startTime": 1798041600000,
+            "oldPoint": 1,
+            "pro": 6.04,
+            "hE": 22836,
+            "tags": [
+              "黑客",
+              "AI",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "70195c38e45932d910181178",
+            "img": "22.png",
+            "pointPro": 99.91,
+            "firstType": "社会",
+            "name": "个人所得税APP更名",
+            "startTime": 1798214400000,
+            "oldPoint": 2,
+            "pro": 5.07,
+            "hE": 19162,
+            "tags": [
+              "个人所得税"
+            ]
+          },
+          {
+            "eventId": "d34544c157d90d6910181184",
+            "img": "33.png",
+            "pointPro": 99.9,
+            "firstType": "企业",
+            "name": "AI科技公司创始人黄斌香港坠楼身亡",
+            "startTime": 1798214400000,
+            "oldPoint": 51,
+            "pro": 4.95,
+            "hE": 18729,
+            "tags": [
+              "坠楼"
+            ]
+          },
+          {
+            "eventId": "5c842bc5ae9b047110181190",
+            "img": "ScreenShot_2026-12-29_183834_339.png",
+            "pointPro": 99.88,
+            "firstType": "社会",
+            "name": "米村拌饭门店员工室外独处视频引争议",
+            "startTime": 1798300800000,
+            "oldPoint": 37,
+            "pro": 4.89,
+            "hE": 18476,
+            "tags": [
+              "米村拌饭",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "1d3e4c24a8718be810181175",
+            "img": "11.png",
+            "pointPro": 99.87,
+            "firstType": "社会",
+            "name": "北京地铁22号线开通试运营",
+            "startTime": 1798214400000,
+            "oldPoint": 3,
+            "pro": 3.38,
+            "hE": 12795,
+            "tags": [
+              "地铁",
+              "北京"
+            ]
+          },
+          {
+            "eventId": "otherEventId",
+            "name": "其他",
+            "hE": 69211
+          }
+        ]
+      },
+      {
+        "time": "2026-12-29",
+        "sumH": 712422,
+        "info": [
+          {
+            "eventId": "e6a92c581d8a112710181189",
+            "img": "ScreenShot_2026-12-29_183033_369.png",
+            "pointPro": 100,
+            "firstType": "企业",
+            "name": "鸿茅药酒多个线上店铺商品链接下架",
+            "startTime": 1798473600000,
+            "oldPoint": 68,
+            "pro": 24.09,
+            "hE": 171646,
+            "tags": [
+              "鸿茅药酒",
+              "下架",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "0c083612ed07230010181198",
+            "img": "ScreenShot_2026-12-30_170529_847.png",
+            "pointPro": 99.99,
+            "firstType": "社会",
+            "name": "2027央视春晚四地分会场官宣",
+            "startTime": 1798473600000,
+            "oldPoint": 70,
+            "pro": 15.61,
+            "hE": 111174,
+            "tags": [
+              "春晚"
+            ]
+          },
+          {
+            "eventId": "676677a9cc12533d10180644",
+            "img": "1794275654403.png",
+            "pointPro": 99.97,
+            "firstType": "娱乐",
+            "name": "综艺《后会友期》",
+            "startTime": 1792598400000,
+            "oldPoint": 0,
+            "pro": 15.31,
+            "hE": 109049,
+            "tags": [
+              "芒果TV",
+              "综艺节目"
+            ]
+          },
+          {
+            "eventId": "14c6d63488cb8dcd10181186",
+            "img": "ScreenShot_2026-12-29_180921_173.png",
+            "pointPro": 99.96,
+            "firstType": "社会",
+            "name": "网传南大碎尸案告破",
+            "startTime": 1798473600000,
+            "oldPoint": 71,
+            "pro": 11.67,
+            "hE": 83148,
+            "tags": [
+              "南大碎尸案"
+            ]
+          },
+          {
+            "eventId": "5d217337359b65ae10181194",
+            "img": "22.png",
+            "pointPro": 99.95,
+            "firstType": "企业",
+            "name": "山姆499元羊毛大衣被抢断货",
+            "startTime": 1798387200000,
+            "oldPoint": 33,
+            "pro": 5.08,
+            "hE": 36223,
+            "tags": [
+              "山姆"
+            ]
+          },
+          {
+            "eventId": "9148e751ab9211d010181195",
+            "img": "33.png",
+            "pointPro": 99.93,
+            "firstType": "社会",
+            "name": "50多家支付机构遭AI黑客入侵",
+            "startTime": 1798041600000,
+            "oldPoint": 5,
+            "pro": 4.75,
+            "hE": 33818,
+            "tags": [
+              "黑客",
+              "AI",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "623ad6994850646710181183",
+            "img": "22.png",
+            "pointPro": 99.92,
+            "firstType": "国际",
+            "name": "古巴宣布与美国断交",
+            "startTime": 1798387200000,
+            "oldPoint": 1,
+            "pro": 3.84,
+            "hE": 27325,
+            "tags": [
+              "美国",
+              "古巴"
+            ]
+          },
+          {
+            "eventId": "5c842bc5ae9b047110181190",
+            "img": "ScreenShot_2026-12-29_183834_339.png",
+            "pointPro": 99.9,
+            "firstType": "社会",
+            "name": "米村拌饭门店员工室外独处视频引争议",
+            "startTime": 1798300800000,
+            "oldPoint": 8,
+            "pro": 3.68,
+            "hE": 26195,
+            "tags": [
+              "米村拌饭",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "9c7a75ba642b213910181191",
+            "img": "ScreenShot_2026-12-29_184306_343.png",
+            "pointPro": 99.89,
+            "firstType": "企业",
+            "name": "DeepSeek一天两度故障登上热搜",
+            "startTime": 1798473600000,
+            "oldPoint": 49,
+            "pro": 3.25,
+            "hE": 23149,
+            "tags": [
+              "DeepSeek",
+              "崩溃",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "75a46ea3cb1a435610181193",
+            "img": "11.png",
+            "pointPro": 99.88,
+            "firstType": "企业",
+            "name": "北面3398元“露脐羽绒服”遭吐槽，部分门店售罄",
+            "startTime": 1798473600000,
+            "oldPoint": 42,
+            "pro": 2.42,
+            "hE": 17264,
+            "tags": [
+              "北面",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "otherEventId",
+            "name": "其他",
+            "hE": 73431
+          }
+        ]
+      },
+      {
+        "time": "2026-12-30",
+        "sumH": 493522,
+        "info": [
+          {
+            "eventId": "e6a92c581d8a112710181189",
+            "img": "ScreenShot_2026-12-29_183033_369.png",
+            "pointPro": 100,
+            "firstType": "企业",
+            "name": "鸿茅药酒多个线上店铺商品链接下架",
+            "startTime": 1798473600000,
+            "oldPoint": 0,
+            "pro": 32.91,
+            "hE": 162425,
+            "tags": [
+              "鸿茅药酒",
+              "下架",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "676677a9cc12533d10180644",
+            "img": "1794275654403.png",
+            "pointPro": 99.98,
+            "firstType": "娱乐",
+            "name": "综艺《后会友期》",
+            "startTime": 1792598400000,
+            "oldPoint": 2,
+            "pro": 17.84,
+            "hE": 88031,
+            "tags": [
+              "芒果TV",
+              "综艺节目"
+            ]
+          },
+          {
+            "eventId": "a43cae240b9aec4e10181201",
+            "img": "ScreenShot_2026-12-31_125806_108.png",
+            "pointPro": 99.97,
+            "firstType": "企业",
+            "name": "美团外卖、淘宝闪购各被罚200万元",
+            "startTime": 1798560000000,
+            "oldPoint": 64,
+            "pro": 7.46,
+            "hE": 36832,
+            "tags": [
+              "美团",
+              "淘宝闪购",
+              "罚款",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "9148e751ab9211d010181195",
+            "img": "33.png",
+            "pointPro": 99.95,
+            "firstType": "社会",
+            "name": "50多家支付机构遭AI黑客入侵",
+            "startTime": 1798041600000,
+            "oldPoint": 5,
+            "pro": 7.38,
+            "hE": 36442,
+            "tags": [
+              "黑客",
+              "AI",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "03be0a0d4e57b83210181199",
+            "img": "ScreenShot_2026-12-30_193008_481.png",
+            "pointPro": 99.94,
+            "firstType": "社会",
+            "name": "福建省委原常委、省纪委原书记魏晓奎接受审查调查",
+            "startTime": 1798560000000,
+            "oldPoint": 86,
+            "pro": 5.86,
+            "hE": 28909,
+            "tags": [
+              "被查"
+            ]
+          },
+          {
+            "eventId": "0c083612ed07230010181198",
+            "img": "ScreenShot_2026-12-30_170529_847.png",
+            "pointPro": 99.92,
+            "firstType": "社会",
+            "name": "2027央视春晚四地分会场官宣",
+            "startTime": 1798473600000,
+            "oldPoint": 1,
+            "pro": 4.68,
+            "hE": 23077,
+            "tags": [
+              "春晚"
+            ]
+          },
+          {
+            "eventId": "14c6d63488cb8dcd10181186",
+            "img": "ScreenShot_2026-12-29_180921_173.png",
+            "pointPro": 99.9,
+            "firstType": "社会",
+            "name": "网传南大碎尸案告破",
+            "startTime": 1798473600000,
+            "oldPoint": 3,
+            "pro": 3.26,
+            "hE": 16082,
+            "tags": [
+              "南大碎尸案"
+            ]
+          },
+          {
+            "eventId": "c19d23d894ba03eb10181171",
+            "img": "ScreenShot_2026-12-25_172253_917.png",
+            "pointPro": 99.89,
+            "firstType": "企业",
+            "name": "金晨直播评价午餐肉像假的引发舆论争议",
+            "startTime": 1798041600000,
+            "oldPoint": 23,
+            "pro": 2.86,
+            "hE": 14108,
+            "tags": [
+              "金晨",
+              "海底捞",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "2dc172610c18751a10181174",
+            "pointPro": 99.87,
+            "firstType": "企业",
+            "name": "海底捞回应午餐肉网络争议",
+            "startTime": 1798041600000,
+            "oldPoint": 24,
+            "pro": 2.85,
+            "hE": 14053,
+            "tags": [
+              "海底捞"
+            ]
+          },
+          {
+            "eventId": "b74489ba68d944d710181200",
+            "img": "ScreenShot_2026-12-31_124920_444.png",
+            "pointPro": 99.86,
+            "firstType": "企业",
+            "name": "网传美图秀秀借款3.5万需还4.2",
+            "startTime": 1798560000000,
+            "oldPoint": 46,
+            "pro": 2.81,
+            "hE": 13859,
+            "tags": [
+              "美图",
+              "借款平台",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "otherEventId",
+            "name": "其他",
+            "hE": 59704
+          }
+        ]
+      },
+      {
+        "time": "2026-12-31",
+        "sumH": 383661,
+        "info": [
+          {
+            "eventId": "676677a9cc12533d10180644",
+            "img": "1794275654403.png",
+            "pointPro": 100,
+            "firstType": "娱乐",
+            "name": "综艺《后会友期》",
+            "startTime": 1792598400000,
+            "oldPoint": 1,
+            "pro": 47.22,
+            "hE": 181160,
+            "tags": [
+              "芒果TV",
+              "综艺节目"
+            ]
+          },
+          {
+            "eventId": "e6a92c581d8a112710181189",
+            "img": "ScreenShot_2026-12-29_183033_369.png",
+            "pointPro": 99.98,
+            "firstType": "企业",
+            "name": "鸿茅药酒多个线上店铺商品链接下架",
+            "startTime": 1798473600000,
+            "oldPoint": 0,
+            "pro": 11.73,
+            "hE": 45000,
+            "tags": [
+              "鸿茅药酒",
+              "下架",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "575e83d5a62c3aa910181203",
+            "img": "ScreenShot_2026-12-31_132415_664.png",
+            "pointPro": 99.96,
+            "firstType": "社会",
+            "name": "小米SU7对撞虚假测评案二审维持原判，博主获刑一年八个月",
+            "startTime": 1798560000000,
+            "oldPoint": 23,
+            "pro": 11.16,
+            "hE": 42818,
+            "tags": [
+              "小米汽车",
+              "小米SU7",
+              "博主",
+              "判刑"
+            ]
+          },
+          {
+            "eventId": "14c6d63488cb8dcd10181186",
+            "img": "ScreenShot_2026-12-29_180921_173.png",
+            "pointPro": 99.95,
+            "firstType": "社会",
+            "name": "网传南大碎尸案告破",
+            "startTime": 1798473600000,
+            "oldPoint": 6,
+            "pro": 5.91,
+            "hE": 22687,
+            "tags": [
+              "南大碎尸案"
+            ]
+          },
+          {
+            "eventId": "9148e751ab9211d010181195",
+            "img": "33.png",
+            "pointPro": 99.93,
+            "firstType": "社会",
+            "name": "50多家支付机构遭AI黑客入侵",
+            "startTime": 1798041600000,
+            "oldPoint": 3,
+            "pro": 4.28,
+            "hE": 16424,
+            "tags": [
+              "黑客",
+              "AI",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "a6812590dd2b642410181202",
+            "img": "ScreenShot_2026-12-31_131742_472.png",
+            "pointPro": 99.91,
+            "firstType": "企业",
+            "name": "古驰高管承认曾降质提价，就相关言论致歉",
+            "startTime": 1798560000000,
+            "oldPoint": 26,
+            "pro": 3.13,
+            "hE": 12010,
+            "tags": [
+              "Gucci",
+              "致歉",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "70195c38e45932d910181178",
+            "img": "22.png",
+            "pointPro": 99.89,
+            "firstType": "社会",
+            "name": "个人所得税APP更名",
+            "startTime": 1798214400000,
+            "oldPoint": 28,
+            "pro": 2.46,
+            "hE": 9431,
+            "tags": [
+              "个人所得税"
+            ]
+          },
+          {
+            "eventId": "ca27e66d33bcda7b10180758",
+            "img": "1794887894738.png",
+            "pointPro": 99.88,
+            "firstType": "政务",
+            "name": "2026 APEC深圳峰会",
+            "startTime": 1794758400000,
+            "oldPoint": 10,
+            "pro": 1.77,
+            "hE": 6797,
+            "tags": [
+              "APEC会议"
+            ]
+          },
+          {
+            "eventId": "0c083612ed07230010181198",
+            "img": "ScreenShot_2026-12-30_170529_847.png",
+            "pointPro": 99.86,
+            "firstType": "社会",
+            "name": "2027央视春晚四地分会场官宣",
+            "startTime": 1798473600000,
+            "oldPoint": 5,
+            "pro": 1.69,
+            "hE": 6487,
+            "tags": [
+              "春晚"
+            ]
+          },
+          {
+            "eventId": "4dcd3c3251d8ab6c10178799",
+            "img": "ScreenShot_2026-05-21_100430_708.png",
+            "pointPro": 99.84,
+            "firstType": "体育",
+            "name": " 2026“苏超”开赛",
+            "startTime": 1775836800000,
+            "oldPoint": 16,
+            "pro": 1.54,
+            "hE": 5902,
+            "tags": [
+              "苏超",
+              "足球"
+            ]
+          },
+          {
+            "eventId": "otherEventId",
+            "name": "其他",
+            "hE": 34945
+          }
+        ]
+      },
+      {
+        "time": "2027-01-01",
+        "sumH": 161908,
+        "info": [
+          {
+            "eventId": "676677a9cc12533d10180644",
+            "img": "1794275654403.png",
+            "pointPro": 100,
+            "firstType": "娱乐",
+            "name": "综艺《后会友期》",
+            "startTime": 1792598400000,
+            "oldPoint": 0,
+            "pro": 70.44,
+            "hE": 114053,
+            "tags": [
+              "芒果TV",
+              "综艺节目"
+            ]
+          },
+          {
+            "eventId": "e6a92c581d8a112710181189",
+            "img": "ScreenShot_2026-12-29_183033_369.png",
+            "pointPro": 99.98,
+            "firstType": "企业",
+            "name": "鸿茅药酒多个线上店铺商品链接下架",
+            "startTime": 1798473600000,
+            "oldPoint": 1,
+            "pro": 11.89,
+            "hE": 19258,
+            "tags": [
+              "鸿茅药酒",
+              "下架",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "ca27e66d33bcda7b10180758",
+            "img": "1794887894738.png",
+            "pointPro": 99.96,
+            "firstType": "政务",
+            "name": "2026 APEC深圳峰会",
+            "startTime": 1794758400000,
+            "oldPoint": 7,
+            "pro": 2.19,
+            "hE": 3547,
+            "tags": [
+              "APEC会议"
+            ]
+          },
+          {
+            "eventId": "14c6d63488cb8dcd10181186",
+            "img": "ScreenShot_2026-12-29_180921_173.png",
+            "pointPro": 99.93,
+            "firstType": "社会",
+            "name": "网传南大碎尸案告破",
+            "startTime": 1798473600000,
+            "oldPoint": 3,
+            "pro": 2.07,
+            "hE": 3356,
+            "tags": [
+              "南大碎尸案"
+            ]
+          },
+          {
+            "eventId": "0c083612ed07230010181198",
+            "img": "ScreenShot_2026-12-30_170529_847.png",
+            "pointPro": 99.91,
+            "firstType": "社会",
+            "name": "2027央视春晚四地分会场官宣",
+            "startTime": 1798473600000,
+            "oldPoint": 8,
+            "pro": 1.96,
+            "hE": 3177,
+            "tags": [
+              "春晚"
+            ]
+          },
+          {
+            "eventId": "9148e751ab9211d010181195",
+            "img": "33.png",
+            "pointPro": 99.89,
+            "firstType": "社会",
+            "name": "50多家支付机构遭AI黑客入侵",
+            "startTime": 1798041600000,
+            "oldPoint": 4,
+            "pro": 1.51,
+            "hE": 2437,
+            "tags": [
+              "黑客",
+              "AI",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "1d3e4c24a8718be810181175",
+            "img": "11.png",
+            "pointPro": 99.87,
+            "firstType": "社会",
+            "name": "北京地铁22号线开通试运营",
+            "startTime": 1798214400000,
+            "oldPoint": 11,
+            "pro": 0.98,
+            "hE": 1582,
+            "tags": [
+              "地铁",
+              "北京"
+            ]
+          },
+          {
+            "eventId": "5c842bc5ae9b047110181190",
+            "img": "ScreenShot_2026-12-29_183834_339.png",
+            "pointPro": 99.85,
+            "firstType": "社会",
+            "name": "米村拌饭门店员工室外独处视频引争议",
+            "startTime": 1798300800000,
+            "oldPoint": 28,
+            "pro": 0.9,
+            "hE": 1461,
+            "tags": [
+              "米村拌饭",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "5ed0be1066484aca10180222",
+            "img": "1790575629597.png",
+            "pointPro": 99.83,
+            "firstType": "娱乐",
+            "name": "电影《神探之痕迹》",
+            "startTime": 1789488000000,
+            "oldPoint": 17,
+            "pro": 0.9,
+            "hE": 1451,
+            "tags": [
+              "电影"
+            ]
+          },
+          {
+            "eventId": "575e83d5a62c3aa910181203",
+            "img": "ScreenShot_2026-12-31_132415_664.png",
+            "pointPro": 99.8,
+            "firstType": "社会",
+            "name": "小米SU7对撞虚假测评案二审维持原判，博主获刑一年八个月",
+            "startTime": 1798560000000,
+            "oldPoint": 2,
+            "pro": 0.77,
+            "hE": 1251,
+            "tags": [
+              "小米汽车",
+              "小米SU7",
+              "博主",
+              "判刑"
+            ]
+          },
+          {
+            "eventId": "otherEventId",
+            "name": "其他",
+            "hE": 10335
+          }
+        ]
+      }
+    ],
+    "rankHour": [
+      {
+        "time": "2027-01-02 03",
+        "sumH": 277,
+        "info": [
+          {
+            "eventId": "676677a9cc12533d10180644",
+            "img": "1794275654403.png",
+            "pointPro": 100,
+            "firstType": "娱乐",
+            "name": "综艺《后会友期》",
+            "startTime": 1792598400000,
+            "oldPoint": 0,
+            "pro": 55.56,
+            "hE": 154,
+            "tags": [
+              "芒果TV",
+              "综艺节目"
+            ]
+          },
+          {
+            "eventId": "14c6d63488cb8dcd10181186",
+            "img": "ScreenShot_2026-12-29_180921_173.png",
+            "pointPro": 99.83,
+            "firstType": "社会",
+            "name": "网传南大碎尸案告破",
+            "startTime": 1798473600000,
+            "oldPoint": 0,
+            "pro": 23.49,
+            "hE": 65,
+            "tags": [
+              "南大碎尸案"
+            ]
+          },
+          {
+            "eventId": "e6a92c581d8a112710181189",
+            "img": "ScreenShot_2026-12-29_183033_369.png",
+            "pointPro": 99.67,
+            "firstType": "企业",
+            "name": "鸿茅药酒多个线上店铺商品链接下架",
+            "startTime": 1798473600000,
+            "oldPoint": 0,
+            "pro": 19.51,
+            "hE": 54,
+            "tags": [
+              "鸿茅药酒",
+              "下架",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "5ed0be1066484aca10180222",
+            "img": "1790575629597.png",
+            "pointPro": 99.5,
+            "firstType": "娱乐",
+            "name": "电影《神探之痕迹》",
+            "startTime": 1789488000000,
+            "oldPoint": 0,
+            "pro": 0.72,
+            "hE": 2,
+            "tags": [
+              "电影"
+            ]
+          },
+          {
+            "eventId": "37ac9c868ec24ad110181179",
+            "img": "33.png",
+            "pointPro": 99.33,
+            "firstType": "社会",
+            "name": "上海近7000人赶考网约车证",
+            "startTime": 1798300800000,
+            "oldPoint": 0,
+            "pro": 0.36,
+            "hE": 1,
+            "tags": [
+              "网约车",
+              "上海"
+            ]
+          },
+          {
+            "eventId": "ca27e66d33bcda7b10180758",
+            "img": "1794887894738.png",
+            "pointPro": 99.17,
+            "firstType": "政务",
+            "name": "2026 APEC深圳峰会",
+            "startTime": 1794758400000,
+            "oldPoint": 0,
+            "pro": 0.36,
+            "hE": 1,
+            "tags": [
+              "APEC会议"
+            ]
+          },
+          {
+            "eventId": "4dcd3c3251d8ab6c10178799",
+            "img": "ScreenShot_2026-05-21_100430_708.png",
+            "pointPro": 0,
+            "firstType": "体育",
+            "name": " 2026“苏超”开赛",
+            "startTime": 1775836800000,
+            "oldPoint": 0,
+            "pro": 0,
+            "hE": 0,
+            "tags": [
+              "苏超",
+              "足球"
+            ]
+          },
+          {
+            "eventId": "7d40332ca255966d10180670",
+            "img": "55.png",
+            "pointPro": 0,
+            "firstType": "社会",
+            "name": "第九届中国国际进口博览会",
+            "startTime": 1793548800000,
+            "oldPoint": 0,
+            "pro": 0,
+            "hE": 0,
+            "tags": [
+              "进博会"
+            ]
+          },
+          {
+            "eventId": "d0816ec012b10e5c10181047",
+            "img": "ScreenShot_2026-12-09_175010_181.png",
+            "pointPro": 0,
+            "firstType": "企业",
+            "name": "三台新车同位置断踏板，尊界V800陷信任危机",
+            "startTime": 1791388800000,
+            "oldPoint": 0,
+            "pro": 0,
+            "hE": 0,
+            "tags": [
+              "江淮汽车",
+              "懂车帝",
+              "尊界",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "908a814a625bb3c810180825",
+            "img": "11.png",
+            "pointPro": 0,
+            "firstType": "企业",
+            "name": "黄仁勋重返英伟达",
+            "startTime": 1795363200000,
+            "oldPoint": 0,
+            "pro": 0,
+            "hE": 0,
+            "tags": [
+              "黄仁勋",
+              "英伟达",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "otherEventId",
+            "name": "其他",
+            "hE": 0
+          }
+        ]
+      },
+      {
+        "time": "2027-01-02 04",
+        "sumH": 316,
+        "info": [
+          {
+            "eventId": "676677a9cc12533d10180644",
+            "img": "1794275654403.png",
+            "pointPro": 100,
+            "firstType": "娱乐",
+            "name": "综艺《后会友期》",
+            "startTime": 1792598400000,
+            "oldPoint": 0,
+            "pro": 46.59,
+            "hE": 147,
+            "tags": [
+              "芒果TV",
+              "综艺节目"
+            ]
+          },
+          {
+            "eventId": "14c6d63488cb8dcd10181186",
+            "img": "ScreenShot_2026-12-29_180921_173.png",
+            "pointPro": 99.89,
+            "firstType": "社会",
+            "name": "网传南大碎尸案告破",
+            "startTime": 1798473600000,
+            "oldPoint": 1,
+            "pro": 45.17,
+            "hE": 143,
+            "tags": [
+              "南大碎尸案"
+            ]
+          },
+          {
+            "eventId": "d34544c157d90d6910181184",
+            "img": "33.png",
+            "pointPro": 99.78,
+            "firstType": "企业",
+            "name": "AI科技公司创始人黄斌香港坠楼身亡",
+            "startTime": 1798214400000,
+            "oldPoint": 49,
+            "pro": 6.02,
+            "hE": 19,
+            "tags": [
+              "坠楼"
+            ]
+          },
+          {
+            "eventId": "e6a92c581d8a112710181189",
+            "img": "ScreenShot_2026-12-29_183033_369.png",
+            "pointPro": 99.67,
+            "firstType": "企业",
+            "name": "鸿茅药酒多个线上店铺商品链接下架",
+            "startTime": 1798473600000,
+            "oldPoint": 2,
+            "pro": 0.63,
+            "hE": 2,
+            "tags": [
+              "鸿茅药酒",
+              "下架",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "5ed0be1066484aca10180222",
+            "img": "1790575629597.png",
+            "pointPro": 99.56,
+            "firstType": "娱乐",
+            "name": "电影《神探之痕迹》",
+            "startTime": 1789488000000,
+            "oldPoint": 3,
+            "pro": 0.32,
+            "hE": 1,
+            "tags": [
+              "电影"
+            ]
+          },
+          {
+            "eventId": "d0816ec012b10e5c10181047",
+            "img": "ScreenShot_2026-12-09_175010_181.png",
+            "pointPro": 99.44,
+            "firstType": "企业",
+            "name": "三台新车同位置断踏板，尊界V800陷信任危机",
+            "startTime": 1791388800000,
+            "oldPoint": 8,
+            "pro": 0.32,
+            "hE": 1,
+            "tags": [
+              "江淮汽车",
+              "懂车帝",
+              "尊界",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "c19d23d894ba03eb10181171",
+            "img": "ScreenShot_2026-12-25_172253_917.png",
+            "pointPro": 99.33,
+            "firstType": "企业",
+            "name": "金晨直播评价午餐肉像假的引发舆论争议",
+            "startTime": 1798041600000,
+            "oldPoint": 16,
+            "pro": 0.32,
+            "hE": 1,
+            "tags": [
+              "金晨",
+              "海底捞",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "17a8c582cceb318c10180224",
+            "img": "1790575806787.png",
+            "pointPro": 99.22,
+            "firstType": "娱乐",
+            "name": "电影《活色生香》",
+            "startTime": 1788883200000,
+            "oldPoint": 14,
+            "pro": 0.32,
+            "hE": 1,
+            "tags": [
+              "电影"
+            ]
+          },
+          {
+            "eventId": "43ac480b86a23e7e10180420",
+            "img": "1792389140917.png",
+            "pointPro": 99.11,
+            "firstType": "娱乐",
+            "name": "盛艾敬被曝父母欠薪345万元被法院强制执行",
+            "startTime": 1791734400000,
+            "oldPoint": 10,
+            "pro": 0.32,
+            "hE": 1,
+            "tags": [
+              "盛艾敬"
+            ]
+          },
+          {
+            "eventId": "ca27e66d33bcda7b10180758",
+            "img": "1794887894738.png",
+            "pointPro": 0,
+            "firstType": "政务",
+            "name": "2026 APEC深圳峰会",
+            "startTime": 1794758400000,
+            "oldPoint": 5,
+            "pro": 0,
+            "hE": 0,
+            "tags": [
+              "APEC会议"
+            ]
+          },
+          {
+            "eventId": "otherEventId",
+            "name": "其他",
+            "hE": 0
+          }
+        ]
+      },
+      {
+        "time": "2027-01-02 05",
+        "sumH": 436,
+        "info": [
+          {
+            "eventId": "676677a9cc12533d10180644",
+            "img": "1794275654403.png",
+            "pointPro": 100,
+            "firstType": "娱乐",
+            "name": "综艺《后会友期》",
+            "startTime": 1792598400000,
+            "oldPoint": 0,
+            "pro": 34,
+            "hE": 148,
+            "tags": [
+              "芒果TV",
+              "综艺节目"
+            ]
+          },
+          {
+            "eventId": "e6a92c581d8a112710181189",
+            "img": "ScreenShot_2026-12-29_183033_369.png",
+            "pointPro": 99.89,
+            "firstType": "企业",
+            "name": "鸿茅药酒多个线上店铺商品链接下架",
+            "startTime": 1798473600000,
+            "oldPoint": 3,
+            "pro": 33.3,
+            "hE": 145,
+            "tags": [
+              "鸿茅药酒",
+              "下架",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "932786274db8bdda10181180",
+            "img": "44.png",
+            "pointPro": 99.78,
+            "firstType": "娱乐",
+            "name": "剧版哈利波特开播",
+            "startTime": 1798128000000,
+            "oldPoint": 59,
+            "pro": 14.38,
+            "hE": 63,
+            "tags": [
+              "哈利波特",
+              "HBO"
+            ]
+          },
+          {
+            "eventId": "908a814a625bb3c810180825",
+            "img": "11.png",
+            "pointPro": 99.67,
+            "firstType": "企业",
+            "name": "黄仁勋重返英伟达",
+            "startTime": 1795363200000,
+            "oldPoint": 12,
+            "pro": 11.52,
+            "hE": 50,
+            "tags": [
+              "黄仁勋",
+              "英伟达",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "70195c38e45932d910181178",
+            "img": "22.png",
+            "pointPro": 99.56,
+            "firstType": "社会",
+            "name": "个人所得税APP更名",
+            "startTime": 1798214400000,
+            "oldPoint": 27,
+            "pro": 5.42,
+            "hE": 24,
+            "tags": [
+              "个人所得税"
+            ]
+          },
+          {
+            "eventId": "14c6d63488cb8dcd10181186",
+            "img": "ScreenShot_2026-12-29_180921_173.png",
+            "pointPro": 99.44,
+            "firstType": "社会",
+            "name": "网传南大碎尸案告破",
+            "startTime": 1798473600000,
+            "oldPoint": 1,
+            "pro": 0.69,
+            "hE": 3,
+            "tags": [
+              "南大碎尸案"
+            ]
+          },
+          {
+            "eventId": "4dcd3c3251d8ab6c10178799",
+            "img": "ScreenShot_2026-05-21_100430_708.png",
+            "pointPro": 99.33,
+            "firstType": "体育",
+            "name": " 2026“苏超”开赛",
+            "startTime": 1775836800000,
+            "oldPoint": 10,
+            "pro": 0.23,
+            "hE": 1,
+            "tags": [
+              "苏超",
+              "足球"
+            ]
+          },
+          {
+            "eventId": "9148e751ab9211d010181195",
+            "img": "33.png",
+            "pointPro": 99.22,
+            "firstType": "社会",
+            "name": "50多家支付机构遭AI黑客入侵",
+            "startTime": 1798041600000,
+            "oldPoint": 17,
+            "pro": 0.23,
+            "hE": 1,
+            "tags": [
+              "黑客",
+              "AI",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "17a8c582cceb318c10180224",
+            "img": "1790575806787.png",
+            "pointPro": 99.11,
+            "firstType": "娱乐",
+            "name": "电影《活色生香》",
+            "startTime": 1788883200000,
+            "oldPoint": 7,
+            "pro": 0.23,
+            "hE": 1,
+            "tags": [
+              "电影"
+            ]
+          },
+          {
+            "eventId": "ca27e66d33bcda7b10180758",
+            "img": "1794887894738.png",
+            "pointPro": 0,
+            "firstType": "政务",
+            "name": "2026 APEC深圳峰会",
+            "startTime": 1794758400000,
+            "oldPoint": 9,
+            "pro": 0,
+            "hE": 0,
+            "tags": [
+              "APEC会议"
+            ]
+          },
+          {
+            "eventId": "otherEventId",
+            "name": "其他",
+            "hE": 0
+          }
+        ]
+      },
+      {
+        "time": "2027-01-02 06",
+        "sumH": 806,
+        "info": [
+          {
+            "eventId": "676677a9cc12533d10180644",
+            "img": "1794275654403.png",
+            "pointPro": 100,
+            "firstType": "娱乐",
+            "name": "综艺《后会友期》",
+            "startTime": 1792598400000,
+            "oldPoint": 0,
+            "pro": 67.87,
+            "hE": 547,
+            "tags": [
+              "芒果TV",
+              "综艺节目"
+            ]
+          },
+          {
+            "eventId": "14c6d63488cb8dcd10181186",
+            "img": "ScreenShot_2026-12-29_180921_173.png",
+            "pointPro": 99.93,
+            "firstType": "社会",
+            "name": "网传南大碎尸案告破",
+            "startTime": 1798473600000,
+            "oldPoint": 5,
+            "pro": 12.53,
+            "hE": 101,
+            "tags": [
+              "南大碎尸案"
+            ]
+          },
+          {
+            "eventId": "9148e751ab9211d010181195",
+            "img": "33.png",
+            "pointPro": 99.87,
+            "firstType": "社会",
+            "name": "50多家支付机构遭AI黑客入侵",
+            "startTime": 1798041600000,
+            "oldPoint": 7,
+            "pro": 8.19,
+            "hE": 66,
+            "tags": [
+              "黑客",
+              "AI",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "e6a92c581d8a112710181189",
+            "img": "ScreenShot_2026-12-29_183033_369.png",
+            "pointPro": 99.8,
+            "firstType": "企业",
+            "name": "鸿茅药酒多个线上店铺商品链接下架",
+            "startTime": 1798473600000,
+            "oldPoint": 1,
+            "pro": 5.49,
+            "hE": 44,
+            "tags": [
+              "鸿茅药酒",
+              "下架",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "5c842bc5ae9b047110181190",
+            "img": "ScreenShot_2026-12-29_183834_339.png",
+            "pointPro": 99.73,
+            "firstType": "社会",
+            "name": "米村拌饭门店员工室外独处视频引争议",
+            "startTime": 1798300800000,
+            "oldPoint": 35,
+            "pro": 4.56,
+            "hE": 37,
+            "tags": [
+              "米村拌饭",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "ca27e66d33bcda7b10180758",
+            "img": "1794887894738.png",
+            "pointPro": 99.67,
+            "firstType": "政务",
+            "name": "2026 APEC深圳峰会",
+            "startTime": 1794758400000,
+            "oldPoint": 9,
+            "pro": 0.25,
+            "hE": 2,
+            "tags": [
+              "APEC会议"
+            ]
+          },
+          {
+            "eventId": "a43cae240b9aec4e10181201",
+            "img": "ScreenShot_2026-12-31_125806_108.png",
+            "pointPro": 99.6,
+            "firstType": "企业",
+            "name": "美团外卖、淘宝闪购各被罚200万元",
+            "startTime": 1798560000000,
+            "oldPoint": 37,
+            "pro": 0.12,
+            "hE": 1,
+            "tags": [
+              "美团",
+              "淘宝闪购",
+              "罚款",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "d0816ec012b10e5c10181047",
+            "img": "ScreenShot_2026-12-09_175010_181.png",
+            "pointPro": 99.53,
+            "firstType": "企业",
+            "name": "三台新车同位置断踏板，尊界V800陷信任危机",
+            "startTime": 1791388800000,
+            "oldPoint": 11,
+            "pro": 0.12,
+            "hE": 1,
+            "tags": [
+              "江淮汽车",
+              "懂车帝",
+              "尊界",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "5ed0be1066484aca10180222",
+            "img": "1790575629597.png",
+            "pointPro": 99.47,
+            "firstType": "娱乐",
+            "name": "电影《神探之痕迹》",
+            "startTime": 1789488000000,
+            "oldPoint": 12,
+            "pro": 0.12,
+            "hE": 1,
+            "tags": [
+              "电影"
+            ]
+          },
+          {
+            "eventId": "932786274db8bdda10181180",
+            "img": "44.png",
+            "pointPro": 99.4,
+            "firstType": "娱乐",
+            "name": "剧版哈利波特开播",
+            "startTime": 1798128000000,
+            "oldPoint": 2,
+            "pro": 0.12,
+            "hE": 1,
+            "tags": [
+              "哈利波特",
+              "HBO"
+            ]
+          },
+          {
+            "eventId": "otherEventId",
+            "name": "其他",
+            "hE": 5
+          }
+        ]
+      },
+      {
+        "time": "2027-01-02 07",
+        "sumH": 1672,
+        "info": [
+          {
+            "eventId": "676677a9cc12533d10180644",
+            "img": "1794275654403.png",
+            "pointPro": 100,
+            "firstType": "娱乐",
+            "name": "综艺《后会友期》",
+            "startTime": 1792598400000,
+            "oldPoint": 0,
+            "pro": 60.01,
+            "hE": 1004,
+            "tags": [
+              "芒果TV",
+              "综艺节目"
+            ]
+          },
+          {
+            "eventId": "ca27e66d33bcda7b10180758",
+            "img": "1794887894738.png",
+            "pointPro": 99.93,
+            "firstType": "政务",
+            "name": "2026 APEC深圳峰会",
+            "startTime": 1794758400000,
+            "oldPoint": 5,
+            "pro": 11.77,
+            "hE": 197,
+            "tags": [
+              "APEC会议"
+            ]
+          },
+          {
+            "eventId": "e6a92c581d8a112710181189",
+            "img": "ScreenShot_2026-12-29_183033_369.png",
+            "pointPro": 99.86,
+            "firstType": "企业",
+            "name": "鸿茅药酒多个线上店铺商品链接下架",
+            "startTime": 1798473600000,
+            "oldPoint": 3,
+            "pro": 8.04,
+            "hE": 134,
+            "tags": [
+              "鸿茅药酒",
+              "下架",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "14c6d63488cb8dcd10181186",
+            "img": "ScreenShot_2026-12-29_180921_173.png",
+            "pointPro": 99.79,
+            "firstType": "社会",
+            "name": "网传南大碎尸案告破",
+            "startTime": 1798473600000,
+            "oldPoint": 1,
+            "pro": 5.72,
+            "hE": 96,
+            "tags": [
+              "南大碎尸案"
+            ]
+          },
+          {
+            "eventId": "7d40332ca255966d10180670",
+            "img": "55.png",
+            "pointPro": 99.71,
+            "firstType": "社会",
+            "name": "第九届中国国际进口博览会",
+            "startTime": 1793548800000,
+            "oldPoint": 10,
+            "pro": 3.85,
+            "hE": 64,
+            "tags": [
+              "进博会"
+            ]
+          },
+          {
+            "eventId": "d34544c157d90d6910181184",
+            "img": "33.png",
+            "pointPro": 99.64,
+            "firstType": "企业",
+            "name": "AI科技公司创始人黄斌香港坠楼身亡",
+            "startTime": 1798214400000,
+            "oldPoint": 50,
+            "pro": 3.41,
+            "hE": 57,
+            "tags": [
+              "坠楼"
+            ]
+          },
+          {
+            "eventId": "575e83d5a62c3aa910181203",
+            "img": "ScreenShot_2026-12-31_132415_664.png",
+            "pointPro": 99.57,
+            "firstType": "社会",
+            "name": "小米SU7对撞虚假测评案二审维持原判，博主获刑一年八个月",
+            "startTime": 1798560000000,
+            "oldPoint": 39,
+            "pro": 2.78,
+            "hE": 46,
+            "tags": [
+              "小米汽车",
+              "小米SU7",
+              "博主",
+              "判刑"
+            ]
+          },
+          {
+            "eventId": "9c7a75ba642b213910181191",
+            "img": "ScreenShot_2026-12-29_184306_343.png",
+            "pointPro": 99.5,
+            "firstType": "企业",
+            "name": "DeepSeek一天两度故障登上热搜",
+            "startTime": 1798473600000,
+            "oldPoint": 51,
+            "pro": 2.18,
+            "hE": 36,
+            "tags": [
+              "DeepSeek",
+              "崩溃",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "908a814a625bb3c810180825",
+            "img": "11.png",
+            "pointPro": 99.43,
+            "firstType": "企业",
+            "name": "黄仁勋重返英伟达",
+            "startTime": 1795363200000,
+            "oldPoint": 15,
+            "pro": 1.9,
+            "hE": 32,
+            "tags": [
+              "黄仁勋",
+              "英伟达",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "5ed0be1066484aca10180222",
+            "img": "1790575629597.png",
+            "pointPro": 99.36,
+            "firstType": "娱乐",
+            "name": "电影《神探之痕迹》",
+            "startTime": 1789488000000,
+            "oldPoint": 8,
+            "pro": 0.12,
+            "hE": 2,
+            "tags": [
+              "电影"
+            ]
+          },
+          {
+            "eventId": "otherEventId",
+            "name": "其他",
+            "hE": 4
+          }
+        ]
+      },
+      {
+        "time": "2027-01-02 08",
+        "sumH": 3509,
+        "info": [
+          {
+            "eventId": "14c6d63488cb8dcd10181186",
+            "img": "ScreenShot_2026-12-29_180921_173.png",
+            "pointPro": 100,
+            "firstType": "社会",
+            "name": "网传南大碎尸案告破",
+            "startTime": 1798473600000,
+            "oldPoint": 3,
+            "pro": 43.43,
+            "hE": 1524,
+            "tags": [
+              "南大碎尸案"
+            ]
+          },
+          {
+            "eventId": "676677a9cc12533d10180644",
+            "img": "1794275654403.png",
+            "pointPro": 99.95,
+            "firstType": "娱乐",
+            "name": "综艺《后会友期》",
+            "startTime": 1792598400000,
+            "oldPoint": 0,
+            "pro": 19.16,
+            "hE": 672,
+            "tags": [
+              "芒果TV",
+              "综艺节目"
+            ]
+          },
+          {
+            "eventId": "e6a92c581d8a112710181189",
+            "img": "ScreenShot_2026-12-29_183033_369.png",
+            "pointPro": 99.89,
+            "firstType": "企业",
+            "name": "鸿茅药酒多个线上店铺商品链接下架",
+            "startTime": 1798473600000,
+            "oldPoint": 2,
+            "pro": 17.95,
+            "hE": 630,
+            "tags": [
+              "鸿茅药酒",
+              "下架",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "9148e751ab9211d010181195",
+            "img": "33.png",
+            "pointPro": 99.84,
+            "firstType": "社会",
+            "name": "50多家支付机构遭AI黑客入侵",
+            "startTime": 1798041600000,
+            "oldPoint": 13,
+            "pro": 6.05,
+            "hE": 212,
+            "tags": [
+              "黑客",
+              "AI",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "0c083612ed07230010181198",
+            "img": "ScreenShot_2026-12-30_170529_847.png",
+            "pointPro": 99.79,
+            "firstType": "社会",
+            "name": "2027央视春晚四地分会场官宣",
+            "startTime": 1798473600000,
+            "oldPoint": 20,
+            "pro": 4.15,
+            "hE": 146,
+            "tags": [
+              "春晚"
+            ]
+          },
+          {
+            "eventId": "575e83d5a62c3aa910181203",
+            "img": "ScreenShot_2026-12-31_132415_664.png",
+            "pointPro": 99.74,
+            "firstType": "社会",
+            "name": "小米SU7对撞虚假测评案二审维持原判，博主获刑一年八个月",
+            "startTime": 1798560000000,
+            "oldPoint": 6,
+            "pro": 2.89,
+            "hE": 101,
+            "tags": [
+              "小米汽车",
+              "小米SU7",
+              "博主",
+              "判刑"
+            ]
+          },
+          {
+            "eventId": "908a814a625bb3c810180825",
+            "img": "11.png",
+            "pointPro": 99.68,
+            "firstType": "企业",
+            "name": "黄仁勋重返英伟达",
+            "startTime": 1795363200000,
+            "oldPoint": 8,
+            "pro": 2.27,
+            "hE": 80,
+            "tags": [
+              "黄仁勋",
+              "英伟达",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "70195c38e45932d910181178",
+            "img": "22.png",
+            "pointPro": 99.63,
+            "firstType": "社会",
+            "name": "个人所得税APP更名",
+            "startTime": 1798214400000,
+            "oldPoint": 30,
+            "pro": 1.35,
+            "hE": 47,
+            "tags": [
+              "个人所得税"
+            ]
+          },
+          {
+            "eventId": "d0816ec012b10e5c10181047",
+            "img": "ScreenShot_2026-12-09_175010_181.png",
+            "pointPro": 99.58,
+            "firstType": "企业",
+            "name": "三台新车同位置断踏板，尊界V800陷信任危机",
+            "startTime": 1791388800000,
+            "oldPoint": 11,
+            "pro": 1.16,
+            "hE": 41,
+            "tags": [
+              "江淮汽车",
+              "懂车帝",
+              "尊界",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "623ad6994850646710181183",
+            "img": "22.png",
+            "pointPro": 99.53,
+            "firstType": "国际",
+            "name": "古巴宣布与美国断交",
+            "startTime": 1798387200000,
+            "oldPoint": 33,
+            "pro": 1,
+            "hE": 35,
+            "tags": [
+              "美国",
+              "古巴"
+            ]
+          },
+          {
+            "eventId": "otherEventId",
+            "name": "其他",
+            "hE": 21
+          }
+        ]
+      },
+      {
+        "time": "2027-01-02 09",
+        "sumH": 3494,
+        "info": [
+          {
+            "eventId": "676677a9cc12533d10180644",
+            "img": "1794275654403.png",
+            "pointPro": 100,
+            "firstType": "娱乐",
+            "name": "综艺《后会友期》",
+            "startTime": 1792598400000,
+            "oldPoint": 1,
+            "pro": 39.36,
+            "hE": 1375,
+            "tags": [
+              "芒果TV",
+              "综艺节目"
+            ]
+          },
+          {
+            "eventId": "14c6d63488cb8dcd10181186",
+            "img": "ScreenShot_2026-12-29_180921_173.png",
+            "pointPro": 99.95,
+            "firstType": "社会",
+            "name": "网传南大碎尸案告破",
+            "startTime": 1798473600000,
+            "oldPoint": 0,
+            "pro": 32.46,
+            "hE": 1134,
+            "tags": [
+              "南大碎尸案"
+            ]
+          },
+          {
+            "eventId": "0c083612ed07230010181198",
+            "img": "ScreenShot_2026-12-30_170529_847.png",
+            "pointPro": 99.89,
+            "firstType": "社会",
+            "name": "2027央视春晚四地分会场官宣",
+            "startTime": 1798473600000,
+            "oldPoint": 4,
+            "pro": 5,
+            "hE": 175,
+            "tags": [
+              "春晚"
+            ]
+          },
+          {
+            "eventId": "932786274db8bdda10181180",
+            "img": "44.png",
+            "pointPro": 99.84,
+            "firstType": "娱乐",
+            "name": "剧版哈利波特开播",
+            "startTime": 1798128000000,
+            "oldPoint": 60,
+            "pro": 4.61,
+            "hE": 161,
+            "tags": [
+              "哈利波特",
+              "HBO"
+            ]
+          },
+          {
+            "eventId": "9148e751ab9211d010181195",
+            "img": "33.png",
+            "pointPro": 99.79,
+            "firstType": "社会",
+            "name": "50多家支付机构遭AI黑客入侵",
+            "startTime": 1798041600000,
+            "oldPoint": 3,
+            "pro": 4.39,
+            "hE": 153,
+            "tags": [
+              "黑客",
+              "AI",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "e6a92c581d8a112710181189",
+            "img": "ScreenShot_2026-12-29_183033_369.png",
+            "pointPro": 99.74,
+            "firstType": "企业",
+            "name": "鸿茅药酒多个线上店铺商品链接下架",
+            "startTime": 1798473600000,
+            "oldPoint": 2,
+            "pro": 3.48,
+            "hE": 122,
+            "tags": [
+              "鸿茅药酒",
+              "下架",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "4dcd3c3251d8ab6c10178799",
+            "img": "ScreenShot_2026-05-21_100430_708.png",
+            "pointPro": 99.68,
+            "firstType": "体育",
+            "name": " 2026“苏超”开赛",
+            "startTime": 1775836800000,
+            "oldPoint": 17,
+            "pro": 3.04,
+            "hE": 106,
+            "tags": [
+              "苏超",
+              "足球"
+            ]
+          },
+          {
+            "eventId": "d0816ec012b10e5c10181047",
+            "img": "ScreenShot_2026-12-09_175010_181.png",
+            "pointPro": 99.63,
+            "firstType": "企业",
+            "name": "三台新车同位置断踏板，尊界V800陷信任危机",
+            "startTime": 1791388800000,
+            "oldPoint": 8,
+            "pro": 2.11,
+            "hE": 74,
+            "tags": [
+              "江淮汽车",
+              "懂车帝",
+              "尊界",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "1d3e4c24a8718be810181175",
+            "img": "11.png",
+            "pointPro": 99.58,
+            "firstType": "社会",
+            "name": "北京地铁22号线开通试运营",
+            "startTime": 1798214400000,
+            "oldPoint": 15,
+            "pro": 1.59,
+            "hE": 55,
+            "tags": [
+              "地铁",
+              "北京"
+            ]
+          },
+          {
+            "eventId": "03be0a0d4e57b83210181199",
+            "img": "ScreenShot_2026-12-30_193008_481.png",
+            "pointPro": 99.53,
+            "firstType": "社会",
+            "name": "福建省委原常委、省纪委原书记魏晓奎接受审查调查",
+            "startTime": 1798560000000,
+            "oldPoint": 50,
+            "pro": 1.25,
+            "hE": 44,
+            "tags": [
+              "被查"
+            ]
+          },
+          {
+            "eventId": "otherEventId",
+            "name": "其他",
+            "hE": 95
+          }
+        ]
+      },
+      {
+        "time": "2027-01-02 10",
+        "sumH": 7640,
+        "info": [
+          {
+            "eventId": "676677a9cc12533d10180644",
+            "img": "1794275654403.png",
+            "pointPro": 100,
+            "firstType": "娱乐",
+            "name": "综艺《后会友期》",
+            "startTime": 1792598400000,
+            "oldPoint": 0,
+            "pro": 46.12,
+            "hE": 3523,
+            "tags": [
+              "芒果TV",
+              "综艺节目"
+            ]
+          },
+          {
+            "eventId": "14c6d63488cb8dcd10181186",
+            "img": "ScreenShot_2026-12-29_180921_173.png",
+            "pointPro": 99.95,
+            "firstType": "社会",
+            "name": "网传南大碎尸案告破",
+            "startTime": 1798473600000,
+            "oldPoint": 1,
+            "pro": 16.87,
+            "hE": 1289,
+            "tags": [
+              "南大碎尸案"
+            ]
+          },
+          {
+            "eventId": "e6a92c581d8a112710181189",
+            "img": "ScreenShot_2026-12-29_183033_369.png",
+            "pointPro": 99.91,
+            "firstType": "企业",
+            "name": "鸿茅药酒多个线上店铺商品链接下架",
+            "startTime": 1798473600000,
+            "oldPoint": 5,
+            "pro": 16.86,
+            "hE": 1288,
+            "tags": [
+              "鸿茅药酒",
+              "下架",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "0c083612ed07230010181198",
+            "img": "ScreenShot_2026-12-30_170529_847.png",
+            "pointPro": 99.86,
+            "firstType": "社会",
+            "name": "2027央视春晚四地分会场官宣",
+            "startTime": 1798473600000,
+            "oldPoint": 2,
+            "pro": 4.95,
+            "hE": 378,
+            "tags": [
+              "春晚"
+            ]
+          },
+          {
+            "eventId": "1d3e4c24a8718be810181175",
+            "img": "11.png",
+            "pointPro": 99.82,
+            "firstType": "社会",
+            "name": "北京地铁22号线开通试运营",
+            "startTime": 1798214400000,
+            "oldPoint": 8,
+            "pro": 3.78,
+            "hE": 289,
+            "tags": [
+              "地铁",
+              "北京"
+            ]
+          },
+          {
+            "eventId": "575e83d5a62c3aa910181203",
+            "img": "ScreenShot_2026-12-31_132415_664.png",
+            "pointPro": 99.77,
+            "firstType": "社会",
+            "name": "小米SU7对撞虚假测评案二审维持原判，博主获刑一年八个月",
+            "startTime": 1798560000000,
+            "oldPoint": 12,
+            "pro": 1.93,
+            "hE": 148,
+            "tags": [
+              "小米汽车",
+              "小米SU7",
+              "博主",
+              "判刑"
+            ]
+          },
+          {
+            "eventId": "37ac9c868ec24ad110181179",
+            "img": "33.png",
+            "pointPro": 99.73,
+            "firstType": "社会",
+            "name": "上海近7000人赶考网约车证",
+            "startTime": 1798300800000,
+            "oldPoint": 18,
+            "pro": 1.66,
+            "hE": 127,
+            "tags": [
+              "网约车",
+              "上海"
+            ]
+          },
+          {
+            "eventId": "ca27e66d33bcda7b10180758",
+            "img": "1794887894738.png",
+            "pointPro": 99.68,
+            "firstType": "政务",
+            "name": "2026 APEC深圳峰会",
+            "startTime": 1794758400000,
+            "oldPoint": 13,
+            "pro": 1.53,
+            "hE": 117,
+            "tags": [
+              "APEC会议"
+            ]
+          },
+          {
+            "eventId": "9148e751ab9211d010181195",
+            "img": "33.png",
+            "pointPro": 99.64,
+            "firstType": "社会",
+            "name": "50多家支付机构遭AI黑客入侵",
+            "startTime": 1798041600000,
+            "oldPoint": 4,
+            "pro": 0.98,
+            "hE": 75,
+            "tags": [
+              "黑客",
+              "AI",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "a6812590dd2b642410181202",
+            "img": "ScreenShot_2026-12-31_131742_472.png",
+            "pointPro": 99.59,
+            "firstType": "企业",
+            "name": "古驰高管承认曾降质提价，就相关言论致歉",
+            "startTime": 1798560000000,
+            "oldPoint": 17,
+            "pro": 0.94,
+            "hE": 72,
+            "tags": [
+              "Gucci",
+              "致歉",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "otherEventId",
+            "name": "其他",
+            "hE": 334
+          }
+        ]
+      },
+      {
+        "time": "2027-01-02 11",
+        "sumH": 8322,
+        "info": [
+          {
+            "eventId": "676677a9cc12533d10180644",
+            "img": "1794275654403.png",
+            "pointPro": 100,
+            "firstType": "娱乐",
+            "name": "综艺《后会友期》",
+            "startTime": 1792598400000,
+            "oldPoint": 0,
+            "pro": 40.71,
+            "hE": 3389,
+            "tags": [
+              "芒果TV",
+              "综艺节目"
+            ]
+          },
+          {
+            "eventId": "14c6d63488cb8dcd10181186",
+            "img": "ScreenShot_2026-12-29_180921_173.png",
+            "pointPro": 99.96,
+            "firstType": "社会",
+            "name": "网传南大碎尸案告破",
+            "startTime": 1798473600000,
+            "oldPoint": 1,
+            "pro": 33.23,
+            "hE": 2766,
+            "tags": [
+              "南大碎尸案"
+            ]
+          },
+          {
+            "eventId": "e6a92c581d8a112710181189",
+            "img": "ScreenShot_2026-12-29_183033_369.png",
+            "pointPro": 99.93,
+            "firstType": "企业",
+            "name": "鸿茅药酒多个线上店铺商品链接下架",
+            "startTime": 1798473600000,
+            "oldPoint": 2,
+            "pro": 14.47,
+            "hE": 1204,
+            "tags": [
+              "鸿茅药酒",
+              "下架",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "0c083612ed07230010181198",
+            "img": "ScreenShot_2026-12-30_170529_847.png",
+            "pointPro": 99.89,
+            "firstType": "社会",
+            "name": "2027央视春晚四地分会场官宣",
+            "startTime": 1798473600000,
+            "oldPoint": 3,
+            "pro": 2.33,
+            "hE": 194,
+            "tags": [
+              "春晚"
+            ]
+          },
+          {
+            "eventId": "7cc158e4be9c317b10181157",
+            "img": "33.png",
+            "pointPro": 99.85,
+            "firstType": "社会",
+            "name": "央视起底“社保挂靠代缴”黑灰链条",
+            "startTime": 1797955200000,
+            "oldPoint": 39,
+            "pro": 2.06,
+            "hE": 171,
+            "tags": [
+              "社保"
+            ]
+          },
+          {
+            "eventId": "a6812590dd2b642410181202",
+            "img": "ScreenShot_2026-12-31_131742_472.png",
+            "pointPro": 99.81,
+            "firstType": "企业",
+            "name": "古驰高管承认曾降质提价，就相关言论致歉",
+            "startTime": 1798560000000,
+            "oldPoint": 9,
+            "pro": 1.38,
+            "hE": 115,
+            "tags": [
+              "Gucci",
+              "致歉",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "9148e751ab9211d010181195",
+            "img": "33.png",
+            "pointPro": 99.78,
+            "firstType": "社会",
+            "name": "50多家支付机构遭AI黑客入侵",
+            "startTime": 1798041600000,
+            "oldPoint": 8,
+            "pro": 1.28,
+            "hE": 106,
+            "tags": [
+              "黑客",
+              "AI",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "82ec9991db5b1e5b10181169",
+            "img": "ScreenShot_2026-12-25_171917_149.png",
+            "pointPro": 99.74,
+            "firstType": "企业",
+            "name": "好想来母公司万辰集团信披违规拟罚530万",
+            "startTime": 1798128000000,
+            "oldPoint": 57,
+            "pro": 1.06,
+            "hE": 88,
+            "tags": [
+              "好想来",
+              "万辰集团",
+              "罚款",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "d34544c157d90d6910181184",
+            "img": "33.png",
+            "pointPro": 99.7,
+            "firstType": "企业",
+            "name": "AI科技公司创始人黄斌香港坠楼身亡",
+            "startTime": 1798214400000,
+            "oldPoint": 52,
+            "pro": 0.8,
+            "hE": 66,
+            "tags": [
+              "坠楼"
+            ]
+          },
+          {
+            "eventId": "ca27e66d33bcda7b10180758",
+            "img": "1794887894738.png",
+            "pointPro": 99.67,
+            "firstType": "政务",
+            "name": "2026 APEC深圳峰会",
+            "startTime": 1794758400000,
+            "oldPoint": 7,
+            "pro": 0.54,
+            "hE": 45,
+            "tags": [
+              "APEC会议"
+            ]
+          },
+          {
+            "eventId": "otherEventId",
+            "name": "其他",
+            "hE": 178
+          }
+        ]
+      },
+      {
+        "time": "2027-01-02 12",
+        "sumH": 6944,
+        "info": [
+          {
+            "eventId": "14c6d63488cb8dcd10181186",
+            "img": "ScreenShot_2026-12-29_180921_173.png",
+            "pointPro": 100,
+            "firstType": "社会",
+            "name": "网传南大碎尸案告破",
+            "startTime": 1798473600000,
+            "oldPoint": 1,
+            "pro": 37.81,
+            "hE": 2626,
+            "tags": [
+              "南大碎尸案"
+            ]
+          },
+          {
+            "eventId": "676677a9cc12533d10180644",
+            "img": "1794275654403.png",
+            "pointPro": 99.95,
+            "firstType": "娱乐",
+            "name": "综艺《后会友期》",
+            "startTime": 1792598400000,
+            "oldPoint": 0,
+            "pro": 30.74,
+            "hE": 2135,
+            "tags": [
+              "芒果TV",
+              "综艺节目"
+            ]
+          },
+          {
+            "eventId": "e6a92c581d8a112710181189",
+            "img": "ScreenShot_2026-12-29_183033_369.png",
+            "pointPro": 99.9,
+            "firstType": "企业",
+            "name": "鸿茅药酒多个线上店铺商品链接下架",
+            "startTime": 1798473600000,
+            "oldPoint": 2,
+            "pro": 17.17,
+            "hE": 1193,
+            "tags": [
+              "鸿茅药酒",
+              "下架",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "0c083612ed07230010181198",
+            "img": "ScreenShot_2026-12-30_170529_847.png",
+            "pointPro": 99.85,
+            "firstType": "社会",
+            "name": "2027央视春晚四地分会场官宣",
+            "startTime": 1798473600000,
+            "oldPoint": 3,
+            "pro": 4.12,
+            "hE": 286,
+            "tags": [
+              "春晚"
+            ]
+          },
+          {
+            "eventId": "9148e751ab9211d010181195",
+            "img": "33.png",
+            "pointPro": 99.8,
+            "firstType": "社会",
+            "name": "50多家支付机构遭AI黑客入侵",
+            "startTime": 1798041600000,
+            "oldPoint": 6,
+            "pro": 3.37,
+            "hE": 234,
+            "tags": [
+              "黑客",
+              "AI",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "d0816ec012b10e5c10181047",
+            "img": "ScreenShot_2026-12-09_175010_181.png",
+            "pointPro": 99.75,
+            "firstType": "企业",
+            "name": "三台新车同位置断踏板，尊界V800陷信任危机",
+            "startTime": 1791388800000,
+            "oldPoint": 16,
+            "pro": 1.09,
+            "hE": 76,
+            "tags": [
+              "江淮汽车",
+              "懂车帝",
+              "尊界",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "0442e71d87c9974210180387",
+            "img": "22.png",
+            "pointPro": 99.7,
+            "firstType": "国际",
+            "name": "ChinaHaul持续走红",
+            "startTime": 1790784000000,
+            "oldPoint": 11,
+            "pro": 0.96,
+            "hE": 66,
+            "tags": [
+              "China Haul"
+            ]
+          },
+          {
+            "eventId": "3ab3aea85d183c4610180230",
+            "img": "1790576602110.png",
+            "pointPro": 99.65,
+            "firstType": "娱乐",
+            "name": "电影《老江湖》",
+            "startTime": 1787760000000,
+            "oldPoint": 39,
+            "pro": 0.81,
+            "hE": 56,
+            "tags": [
+              "电影"
+            ]
+          },
+          {
+            "eventId": "ca27e66d33bcda7b10180758",
+            "img": "1794887894738.png",
+            "pointPro": 99.6,
+            "firstType": "政务",
+            "name": "2026 APEC深圳峰会",
+            "startTime": 1794758400000,
+            "oldPoint": 9,
+            "pro": 0.78,
+            "hE": 54,
+            "tags": [
+              "APEC会议"
+            ]
+          },
+          {
+            "eventId": "1d3e4c24a8718be810181175",
+            "img": "11.png",
+            "pointPro": 99.55,
+            "firstType": "社会",
+            "name": "北京地铁22号线开通试运营",
+            "startTime": 1798214400000,
+            "oldPoint": 12,
+            "pro": 0.77,
+            "hE": 53,
+            "tags": [
+              "地铁",
+              "北京"
+            ]
+          },
+          {
+            "eventId": "otherEventId",
+            "name": "其他",
+            "hE": 165
+          }
+        ]
+      },
+      {
+        "time": "2027-01-02 13",
+        "sumH": 4616,
+        "info": [
+          {
+            "eventId": "14c6d63488cb8dcd10181186",
+            "img": "ScreenShot_2026-12-29_180921_173.png",
+            "pointPro": 100,
+            "firstType": "社会",
+            "name": "网传南大碎尸案告破",
+            "startTime": 1798473600000,
+            "oldPoint": 0,
+            "pro": 30.02,
+            "hE": 1385,
+            "tags": [
+              "南大碎尸案"
+            ]
+          },
+          {
+            "eventId": "676677a9cc12533d10180644",
+            "img": "1794275654403.png",
+            "pointPro": 99.95,
+            "firstType": "娱乐",
+            "name": "综艺《后会友期》",
+            "startTime": 1792598400000,
+            "oldPoint": 1,
+            "pro": 29.85,
+            "hE": 1378,
+            "tags": [
+              "芒果TV",
+              "综艺节目"
+            ]
+          },
+          {
+            "eventId": "e6a92c581d8a112710181189",
+            "img": "ScreenShot_2026-12-29_183033_369.png",
+            "pointPro": 99.91,
+            "firstType": "企业",
+            "name": "鸿茅药酒多个线上店铺商品链接下架",
+            "startTime": 1798473600000,
+            "oldPoint": 2,
+            "pro": 21.53,
+            "hE": 994,
+            "tags": [
+              "鸿茅药酒",
+              "下架",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "9148e751ab9211d010181195",
+            "img": "33.png",
+            "pointPro": 99.86,
+            "firstType": "社会",
+            "name": "50多家支付机构遭AI黑客入侵",
+            "startTime": 1798041600000,
+            "oldPoint": 4,
+            "pro": 7.58,
+            "hE": 350,
+            "tags": [
+              "黑客",
+              "AI",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "1d3e4c24a8718be810181175",
+            "img": "11.png",
+            "pointPro": 99.82,
+            "firstType": "社会",
+            "name": "北京地铁22号线开通试运营",
+            "startTime": 1798214400000,
+            "oldPoint": 9,
+            "pro": 4.57,
+            "hE": 211,
+            "tags": [
+              "地铁",
+              "北京"
+            ]
+          },
+          {
+            "eventId": "4dcd3c3251d8ab6c10178799",
+            "img": "ScreenShot_2026-05-21_100430_708.png",
+            "pointPro": 99.77,
+            "firstType": "体育",
+            "name": " 2026“苏超”开赛",
+            "startTime": 1775836800000,
+            "oldPoint": 11,
+            "pro": 1.95,
+            "hE": 90,
+            "tags": [
+              "苏超",
+              "足球"
+            ]
+          },
+          {
+            "eventId": "0c083612ed07230010181198",
+            "img": "ScreenShot_2026-12-30_170529_847.png",
+            "pointPro": 99.73,
+            "firstType": "社会",
+            "name": "2027央视春晚四地分会场官宣",
+            "startTime": 1798473600000,
+            "oldPoint": 3,
+            "pro": 1.86,
+            "hE": 86,
+            "tags": [
+              "春晚"
+            ]
+          },
+          {
+            "eventId": "5ed0be1066484aca10180222",
+            "img": "1790575629597.png",
+            "pointPro": 99.68,
+            "firstType": "娱乐",
+            "name": "电影《神探之痕迹》",
+            "startTime": 1789488000000,
+            "oldPoint": 13,
+            "pro": 1.41,
+            "hE": 65,
+            "tags": [
+              "电影"
+            ]
+          },
+          {
+            "eventId": "a6812590dd2b642410181202",
+            "img": "ScreenShot_2026-12-31_131742_472.png",
+            "pointPro": 99.64,
+            "firstType": "企业",
+            "name": "古驰高管承认曾降质提价，就相关言论致歉",
+            "startTime": 1798560000000,
+            "oldPoint": 62,
+            "pro": 0.81,
+            "hE": 38,
+            "tags": [
+              "Gucci",
+              "致歉",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "a43cae240b9aec4e10181201",
+            "img": "ScreenShot_2026-12-31_125806_108.png",
+            "pointPro": 99.59,
+            "firstType": "企业",
+            "name": "美团外卖、淘宝闪购各被罚200万元",
+            "startTime": 1798560000000,
+            "oldPoint": 15,
+            "pro": 0.07,
+            "hE": 3,
+            "tags": [
+              "美团",
+              "淘宝闪购",
+              "罚款",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "otherEventId",
+            "name": "其他",
+            "hE": 16
+          }
+        ]
+      },
+      {
+        "time": "2027-01-02 14",
+        "sumH": 1853,
+        "info": [
+          {
+            "eventId": "676677a9cc12533d10180644",
+            "img": "1794275654403.png",
+            "pointPro": 100,
+            "firstType": "娱乐",
+            "name": "综艺《后会友期》",
+            "startTime": 1792598400000,
+            "oldPoint": 1,
+            "pro": 29.72,
+            "hE": 551,
+            "tags": [
+              "芒果TV",
+              "综艺节目"
+            ]
+          },
+          {
+            "eventId": "14c6d63488cb8dcd10181186",
+            "img": "ScreenShot_2026-12-29_180921_173.png",
+            "pointPro": 99.94,
+            "firstType": "社会",
+            "name": "网传南大碎尸案告破",
+            "startTime": 1798473600000,
+            "oldPoint": 0,
+            "pro": 27.77,
+            "hE": 515,
+            "tags": [
+              "南大碎尸案"
+            ]
+          },
+          {
+            "eventId": "9148e751ab9211d010181195",
+            "img": "33.png",
+            "pointPro": 99.89,
+            "firstType": "社会",
+            "name": "50多家支付机构遭AI黑客入侵",
+            "startTime": 1798041600000,
+            "oldPoint": 3,
+            "pro": 13.99,
+            "hE": 259,
+            "tags": [
+              "黑客",
+              "AI",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "e6a92c581d8a112710181189",
+            "img": "ScreenShot_2026-12-29_183033_369.png",
+            "pointPro": 99.83,
+            "firstType": "企业",
+            "name": "鸿茅药酒多个线上店铺商品链接下架",
+            "startTime": 1798473600000,
+            "oldPoint": 2,
+            "pro": 10.12,
+            "hE": 188,
+            "tags": [
+              "鸿茅药酒",
+              "下架",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "ca27e66d33bcda7b10180758",
+            "img": "1794887894738.png",
+            "pointPro": 99.78,
+            "firstType": "政务",
+            "name": "2026 APEC深圳峰会",
+            "startTime": 1794758400000,
+            "oldPoint": 19,
+            "pro": 4.17,
+            "hE": 77,
+            "tags": [
+              "APEC会议"
+            ]
+          },
+          {
+            "eventId": "0442e71d87c9974210180387",
+            "img": "22.png",
+            "pointPro": 99.72,
+            "firstType": "国际",
+            "name": "ChinaHaul持续走红",
+            "startTime": 1790784000000,
+            "oldPoint": 25,
+            "pro": 2.82,
+            "hE": 52,
+            "tags": [
+              "China Haul"
+            ]
+          },
+          {
+            "eventId": "1d3e4c24a8718be810181175",
+            "img": "11.png",
+            "pointPro": 99.67,
+            "firstType": "社会",
+            "name": "北京地铁22号线开通试运营",
+            "startTime": 1798214400000,
+            "oldPoint": 4,
+            "pro": 2.4,
+            "hE": 44,
+            "tags": [
+              "地铁",
+              "北京"
+            ]
+          },
+          {
+            "eventId": "5ed0be1066484aca10180222",
+            "img": "1790575629597.png",
+            "pointPro": 99.61,
+            "firstType": "娱乐",
+            "name": "电影《神探之痕迹》",
+            "startTime": 1789488000000,
+            "oldPoint": 7,
+            "pro": 2.25,
+            "hE": 42,
+            "tags": [
+              "电影"
+            ]
+          },
+          {
+            "eventId": "0083aab558d1a03910179788",
+            "pointPro": 99.56,
+            "firstType": "体育",
+            "name": "央视聊球节目《豪门盛宴》",
+            "startTime": 1781193600000,
+            "oldPoint": 44,
+            "pro": 2.09,
+            "hE": 39,
+            "tags": [
+              "聊球节目"
+            ]
+          },
+          {
+            "eventId": "a43cae240b9aec4e10181201",
+            "img": "ScreenShot_2026-12-31_125806_108.png",
+            "pointPro": 99.5,
+            "firstType": "企业",
+            "name": "美团外卖、淘宝闪购各被罚200万元",
+            "startTime": 1798560000000,
+            "oldPoint": 9,
+            "pro": 2.07,
+            "hE": 38,
+            "tags": [
+              "美团",
+              "淘宝闪购",
+              "罚款",
+              "危机"
+            ]
+          },
+          {
+            "eventId": "otherEventId",
+            "name": "其他",
+            "hE": 48
+          }
+        ]
+      }
+    ]
+  },
+  "message": "操作成功",
+  "state": true
+}
